@@ -1,14 +1,11 @@
 {
   "req": {
-    "url": "https://pd-release-os-globalurlsvr.silverpalacegame.com/1.0/Release/query_client_url?branch=1.0&tag=Release&plat=Win64&env=Release&ver=1.0.0.0&region=glb_release",
-    "params": {
-      "branch": "1.0",
-      "tag": "Release",
-      "plat": "Win64",
-      "env": "Release",
-      "ver": "1.0.0.0",
-      "region": "glb_release"
-    }
+    "branch": "1.0",
+    "tag": "Release",
+    "plat": "Win64",
+    "env": "Release",
+    "ver": "1.0.0.0",
+    "region": "glb_release"
   },
   "rsp": {
     "ReqResult": "OK",

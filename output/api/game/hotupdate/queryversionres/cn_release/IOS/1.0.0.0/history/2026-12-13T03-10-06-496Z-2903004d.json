@@ -1,12 +1,9 @@
 {
   "req": {
-    "url": "https://pd-release-cn-hotupdate.happyelement.com.cn/1.0/Release/queryversionres?ver=1.0.0.0&env=Release&plat=IOS&region=cn_release",
-    "params": {
-      "ver": "1.0.0.0",
-      "env": "Release",
-      "plat": "IOS",
-      "region": "cn_release"
-    }
+    "ver": "1.0.0.0",
+    "env": "Release",
+    "plat": "IOS",
+    "region": "cn_release"
   },
   "rsp": {
     "ReqResult": "OK",

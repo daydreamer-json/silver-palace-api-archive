@@ -1,12 +1,9 @@
 {
   "req": {
-    "url": "https://pd-release-asia-hotupdate.silverpalacegame.com/1.0/Release/queryversionres?ver=1.0.0.0&env=Release&plat=IOS&region=glb_release",
-    "params": {
-      "ver": "1.0.0.0",
-      "env": "Release",
-      "plat": "IOS",
-      "region": "glb_release"
-    }
+    "ver": "1.0.0.0",
+    "env": "Release",
+    "plat": "IOS",
+    "region": "glb_release"
   },
   "rsp": {
     "ReqResult": "OK",
