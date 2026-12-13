@@ -4,7 +4,7 @@ import type { Config } from '../config.js';
 import { game as gameSchemas } from './schemas/index.js';
 
 export interface GameGetResult<T> {
-  readonly req: { readonly url: string; readonly params: Record<string, string> };
+  readonly req: Record<string, string>;
   readonly rsp: T;
 }
 
@@ -49,7 +49,7 @@ export class GameApi {
   ): Promise<GameGetResult<T>> {
     const url = `${baseUrl.replace(/\/+$/, '')}${endpointPath}?${new URLSearchParams(params).toString()}`;
     const json: unknown = await this.api.get(url).json();
-    return { req: { url, params }, rsp: dataSchema.parse(json) };
+    return { req: params, rsp: dataSchema.parse(json) };
   }
 
   public queryClientUrl(): Promise<GameGetResult<gameSchemas.QueryClientUrl>> {
