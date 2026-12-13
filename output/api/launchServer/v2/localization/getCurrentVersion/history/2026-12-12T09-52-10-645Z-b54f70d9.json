@@ -1,0 +1,14 @@
+{
+  "req": {
+    "appId": "silver",
+    "channelName": "he",
+    "clientIp": "169.254.0.1",
+    "launchPlatform": "official",
+    "platform": "pc"
+  },
+  "rsp": {
+    "cdnUrl": "https://sdk-static.elementagames.com/launch/localization/translations_silver_official-jp-release_official_v20261211001.xml",
+    "version": "v20261211001"
+  },
+  "updatedAt": "2026-12-12T18:52:10.641+09:00"
+}

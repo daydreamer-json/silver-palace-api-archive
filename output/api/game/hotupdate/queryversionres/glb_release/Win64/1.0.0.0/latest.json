@@ -1,0 +1,55 @@
+{
+  "req": {
+    "url": "https://pd-release-asia-hotupdate.silverpalacegame.com/1.0/Release/queryversionres?ver=1.0.0.0&env=Release&plat=Win64&region=glb_release",
+    "params": {
+      "ver": "1.0.0.0",
+      "env": "Release",
+      "plat": "Win64",
+      "region": "glb_release"
+    }
+  },
+  "rsp": {
+    "ReqResult": "OK",
+    "ErrorCode": "",
+    "Ext": "userid:",
+    "Data": [
+      {
+        "ver": "1.0.0.0",
+        "addr": "https://spcdnprod.silverpalacegame.com/",
+        "addrs": [
+          "https://spcdnprod.silverpalacegame.com/",
+          "https://spcdnob.elementagames.com/",
+          "https://spcdnob.silverpalacegame.com/"
+        ],
+        "enableAuth": false,
+        "hot_update": true,
+        "audit": false,
+        "hasPreDownload": false,
+        "totalsize": 255127,
+        "fileinfo": [
+          {
+            "filename": "pakchunk1-WindowsClient_8_P.pak",
+            "path": "",
+            "MD5": "202f1d91995da681091c81d9ec510ffc",
+            "full_md5": "202f1d91995da681091c81d9ec510ffc",
+            "size": 255127,
+            "language": "StartUp",
+            "hash": "6249955a2a7d733e",
+            "id": 0
+          }
+        ],
+        "zipinfo": [
+          {
+            "zip_name": "Normal-1.0.0.0-UrgentPatch-001.zip",
+            "path": "cli/res/20261207124104_S8KqUAu10FIK6pag/c211f0cdf9c47f1a9b6de0e0042cf093/hot-update-upload-o5tm_kd3/Normal-1.0.0.0-UrgentPatch-001.zip",
+            "version": "1.0.0.0",
+            "size": 255287,
+            "full_md5": "c211f0cdf9c47f1a9b6de0e0042cf093",
+            "paks": ["pakchunk1-WindowsClient_8_P.pak"]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedAt": "2026-12-13T12:10:03.839+09:00"
+}

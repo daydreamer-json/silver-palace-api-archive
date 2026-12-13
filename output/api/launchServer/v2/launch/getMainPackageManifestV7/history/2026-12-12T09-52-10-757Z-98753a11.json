@@ -1,0 +1,37 @@
+{
+  "req": {
+    "appId": "silver",
+    "clientIp": "169.254.0.1",
+    "launchPlatform": "official",
+    "udid": "6e298d21f3b065d96467a9608d8a85773e37"
+  },
+  "rsp": {
+    "mainPackageManifest": {
+      "manifestFileUrl": "glb_release/Win64/Release/1.0.0.0/20261209-101558-603/files/zip_manifest_55_encrypt.json",
+      "manifestFileMd5": "4fa484dc29dc9818a4b32f653d7c2c1e"
+    },
+    "mainPackageCdnNodes": [
+      "https://sppkgprod.silverpalacegame.com/",
+      "https://sppkgob.elementagames.com/",
+      "https://sppkgob.silverpalacegame.com/"
+    ],
+    "openCdnAuth": false,
+    "appId": "silver",
+    "region": "glb_release",
+    "env": "Release",
+    "launchPlatform": "official",
+    "cdnAuthMap": {
+      "https://spcdnprod.silverpalacegame.com": false,
+      "https://sppkgprod.silverpalacegame.com": false,
+      "https://spcdnob.elementagames.com": false,
+      "https://sppkgob.elementagames.com": false,
+      "https://sppkgob.silverpalacegame.com": false,
+      "https://spcdnob.silverpalacegame.com": false,
+      "https://sdk-static.elementagames.com": false,
+      "https://p7m2vn8h.elementagames.com": false
+    },
+    "useCdnSort": true,
+    "identityCheckCode": 0
+  },
+  "updatedAt": "2026-12-12T18:52:10.757+09:00"
+}

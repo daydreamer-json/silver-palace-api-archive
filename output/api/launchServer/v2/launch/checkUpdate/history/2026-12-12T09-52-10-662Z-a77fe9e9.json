@@ -1,0 +1,26 @@
+{
+  "req": {
+    "appId": "silver",
+    "channelName": "he",
+    "clientIp": "169.254.0.1",
+    "launchPlatform": "official",
+    "platform": "pc"
+  },
+  "rsp": {
+    "launchVersion": null,
+    "launchDownloadUrl": null,
+    "forceUpdateLauncher": null,
+    "identityCheckCode": 0,
+    "launchFirstLastMbMd5": null,
+    "launchFileSize": null,
+    "decompressedSize": null,
+    "transitionDaysRemaining": null,
+    "versionDesc": null,
+    "changeLog": null,
+    "publishTime": null,
+    "launchPlatform": "official",
+    "storeUpdate": false,
+    "curStoreVersion": null
+  },
+  "updatedAt": "2026-12-12T18:52:10.662+09:00"
+}

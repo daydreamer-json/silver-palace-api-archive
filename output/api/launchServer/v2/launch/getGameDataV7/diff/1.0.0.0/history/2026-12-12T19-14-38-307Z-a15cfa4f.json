@@ -1,0 +1,70 @@
+{
+  "req": {
+    "appId": "silver",
+    "baseVersion": "1.0.0.0",
+    "clientIp": "127.0.0.1",
+    "env": "",
+    "launchPlatform": "official",
+    "region": ""
+  },
+  "rsp": {
+    "mainPackageCdnNodes": [
+      "https://sppkgprod.silverpalacegame.com/",
+      "https://sppkgob.elementagames.com/",
+      "https://sppkgob.silverpalacegame.com/"
+    ],
+    "fullPackageManifest": {
+      "manifestFileUrl": "glb_release/Win64/Release/1.0.1.0/20261212-231229-972/files/zip_manifest_60_encrypt.json",
+      "manifestFileMd5": "62316717c3f14a06a1901e1605967081"
+    },
+    "fileListManifest": {
+      "manifestFileUrl": "glb_release/Win64/Release/1.0.1.0/20261212-231229-972/files/zip_manifest_61_encrypt.json",
+      "manifestFileMd5": "b0b7a899ea3d508a587c33f5b178fb10"
+    },
+    "diffManifest": {
+      "manifestFileUrl": "glb_release/Win64/Release/1.0.1.0/20261212-231229-972/files/zip_manifest_62_encrypt.json",
+      "manifestFileMd5": "5580fa16658ba989325faeef2f2593d6"
+    },
+    "openCdnAuth": false,
+    "version": {
+      "current": "1.0.1.0",
+      "client": "1.0.0.0",
+      "baseChain": "1",
+      "needUpdateMainPackage": true
+    },
+    "appId": "silver",
+    "region": "glb_release",
+    "env": "Release",
+    "launchPlatform": "official",
+    "updateStrategy": {
+      "type": "INCREMENTAL",
+      "mainPackageChanged": true,
+      "reason": "VERSION_CHANGED",
+      "description": "底包版本变化，有可用差量，增量更新"
+    },
+    "requiredDiskSpace": 29071023866,
+    "useCdnSort": true,
+    "cdnAuthMap": {
+      "https://spcdnprod.silverpalacegame.com": false,
+      "https://sppkgprod.silverpalacegame.com": false,
+      "https://spcdnob.elementagames.com": false,
+      "https://sppkgob.elementagames.com": false,
+      "https://sppkgob.silverpalacegame.com": false,
+      "https://spcdnob.silverpalacegame.com": false,
+      "https://sdk-static.elementagames.com": false,
+      "https://p7m2vn8h.elementagames.com": false
+    },
+    "launchGameParams": {
+      "oneTimeLaunchParams": {
+        "launchParams": ["--reset-cache", "--first-run"],
+        "updateTime": 1790754853763
+      },
+      "persistentLaunchParams": {
+        "launchParams": ["--enable-metrics", "--log-level=info"],
+        "updateTime": 1790754676768
+      }
+    },
+    "identityCheckCode": 0
+  },
+  "updatedAt": "2026-12-13T04:14:38.304+09:00"
+}

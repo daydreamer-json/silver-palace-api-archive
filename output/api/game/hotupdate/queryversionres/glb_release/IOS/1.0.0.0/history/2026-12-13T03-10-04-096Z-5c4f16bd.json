@@ -1,0 +1,55 @@
+{
+  "req": {
+    "url": "https://pd-release-asia-hotupdate.silverpalacegame.com/1.0/Release/queryversionres?ver=1.0.0.0&env=Release&plat=IOS&region=glb_release",
+    "params": {
+      "ver": "1.0.0.0",
+      "env": "Release",
+      "plat": "IOS",
+      "region": "glb_release"
+    }
+  },
+  "rsp": {
+    "ReqResult": "OK",
+    "ErrorCode": "",
+    "Ext": "userid:",
+    "Data": [
+      {
+        "ver": "1.0.0.0",
+        "addr": "https://spcdnprod.silverpalacegame.com",
+        "addrs": [
+          "https://spcdnprod.silverpalacegame.com",
+          "https://spcdnob.elementagames.com",
+          "https://spcdnob.silverpalacegame.com"
+        ],
+        "enableAuth": false,
+        "hot_update": true,
+        "audit": false,
+        "hasPreDownload": false,
+        "totalsize": 254875,
+        "fileinfo": [
+          {
+            "filename": "pakchunk1-iosclient_7_p.pak",
+            "path": "",
+            "MD5": "c21af58ec265a3918e9473021775ae0c",
+            "full_md5": "c21af58ec265a3918e9473021775ae0c",
+            "size": 254875,
+            "language": "StartUp",
+            "hash": "aea18ed68e7c13e5",
+            "id": 0
+          }
+        ],
+        "zipinfo": [
+          {
+            "zip_name": "Normal-1.0.0.0-UrgentPatch-001.zip",
+            "path": "cli/res/20261207123557_5Ihn4voanu2M88P8/5a64c9013e86ddefc5f7a3bf2748d37c/hot-update-upload-mhzz81wn/Normal-1.0.0.0-UrgentPatch-001.zip",
+            "version": "1.0.0.0",
+            "size": 255027,
+            "full_md5": "5a64c9013e86ddefc5f7a3bf2748d37c",
+            "paks": ["pakchunk1-iosclient_7_p.pak"]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedAt": "2026-12-13T12:10:04.096+09:00"
+}

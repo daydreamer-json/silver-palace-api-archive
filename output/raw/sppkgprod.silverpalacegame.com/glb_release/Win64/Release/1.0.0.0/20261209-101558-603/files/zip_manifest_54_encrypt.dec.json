@@ -1,0 +1,344 @@
+{
+  "version": "1.0.0.0",
+  "full_package": {
+    "chunk_count": 42,
+    "chunks": [
+      {
+        "offset": 0,
+        "size": 1073741824,
+        "full_md5": "aae31b9a055a1c80295008d5b309cfcb",
+        "file_name": "full_package_1.0.0.0.zip.001",
+        "index": 1,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/aae31b9a055a1c80295008d5b309cfcb/base/full_package_1.0.0.0.zip.001"
+      },
+      {
+        "offset": 1073741824,
+        "size": 1073741824,
+        "full_md5": "46437688ec5ed97df3b06b8c00c936e0",
+        "file_name": "full_package_1.0.0.0.zip.002",
+        "index": 2,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/46437688ec5ed97df3b06b8c00c936e0/base/full_package_1.0.0.0.zip.002"
+      },
+      {
+        "offset": 2147483648,
+        "size": 1073741824,
+        "full_md5": "192a4d46173be7cb2451338d9612ae1d",
+        "file_name": "full_package_1.0.0.0.zip.003",
+        "index": 3,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/192a4d46173be7cb2451338d9612ae1d/base/full_package_1.0.0.0.zip.003"
+      },
+      {
+        "offset": 3221225472,
+        "size": 1073741824,
+        "full_md5": "183a28c2ac72b67f7d52ee1f06375e82",
+        "file_name": "full_package_1.0.0.0.zip.004",
+        "index": 4,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/183a28c2ac72b67f7d52ee1f06375e82/base/full_package_1.0.0.0.zip.004"
+      },
+      {
+        "offset": 4294967296,
+        "size": 1073741824,
+        "full_md5": "ddaebd381c5650b53a3b8773765f2224",
+        "file_name": "full_package_1.0.0.0.zip.005",
+        "index": 5,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/ddaebd381c5650b53a3b8773765f2224/base/full_package_1.0.0.0.zip.005"
+      },
+      {
+        "offset": 5368709120,
+        "size": 1073741824,
+        "full_md5": "308033a0b53d4f1c505f67945d262730",
+        "file_name": "full_package_1.0.0.0.zip.006",
+        "index": 6,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/308033a0b53d4f1c505f67945d262730/base/full_package_1.0.0.0.zip.006"
+      },
+      {
+        "offset": 6442450944,
+        "size": 1073741824,
+        "full_md5": "e2e75abd5346ed81088dc14e9b885f8d",
+        "file_name": "full_package_1.0.0.0.zip.007",
+        "index": 7,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/e2e75abd5346ed81088dc14e9b885f8d/base/full_package_1.0.0.0.zip.007"
+      },
+      {
+        "offset": 7516192768,
+        "size": 1073741824,
+        "full_md5": "1cc8a3a2307d9e654da3b248db7115f7",
+        "file_name": "full_package_1.0.0.0.zip.008",
+        "index": 8,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/1cc8a3a2307d9e654da3b248db7115f7/base/full_package_1.0.0.0.zip.008"
+      },
+      {
+        "offset": 8589934592,
+        "size": 1073741824,
+        "full_md5": "02c008e85fdcb82109325c76eb957da6",
+        "file_name": "full_package_1.0.0.0.zip.009",
+        "index": 9,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/02c008e85fdcb82109325c76eb957da6/base/full_package_1.0.0.0.zip.009"
+      },
+      {
+        "offset": 9663676416,
+        "size": 1073741824,
+        "full_md5": "b68757cc5cab327a3215919ec84c0d9a",
+        "file_name": "full_package_1.0.0.0.zip.010",
+        "index": 10,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/b68757cc5cab327a3215919ec84c0d9a/base/full_package_1.0.0.0.zip.010"
+      },
+      {
+        "offset": 10737418240,
+        "size": 1073741824,
+        "full_md5": "48c8c30f1f21b055d61558e6de8facf3",
+        "file_name": "full_package_1.0.0.0.zip.011",
+        "index": 11,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/48c8c30f1f21b055d61558e6de8facf3/base/full_package_1.0.0.0.zip.011"
+      },
+      {
+        "offset": 11811160064,
+        "size": 1073741824,
+        "full_md5": "ae5dc59da984a9fd42e6aa9ff3bb3fb6",
+        "file_name": "full_package_1.0.0.0.zip.012",
+        "index": 12,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/ae5dc59da984a9fd42e6aa9ff3bb3fb6/base/full_package_1.0.0.0.zip.012"
+      },
+      {
+        "offset": 12884901888,
+        "size": 1073741824,
+        "full_md5": "9ea6956e8eb237f73b6b4c1214add939",
+        "file_name": "full_package_1.0.0.0.zip.013",
+        "index": 13,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/9ea6956e8eb237f73b6b4c1214add939/base/full_package_1.0.0.0.zip.013"
+      },
+      {
+        "offset": 13958643712,
+        "size": 1073741824,
+        "full_md5": "679d3368fa7f5fbd15007660d5f77e53",
+        "file_name": "full_package_1.0.0.0.zip.014",
+        "index": 14,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/679d3368fa7f5fbd15007660d5f77e53/base/full_package_1.0.0.0.zip.014"
+      },
+      {
+        "offset": 15032385536,
+        "size": 1073741824,
+        "full_md5": "13b2d09c001a6d6ec8f9c7d00c01c8d7",
+        "file_name": "full_package_1.0.0.0.zip.015",
+        "index": 15,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/13b2d09c001a6d6ec8f9c7d00c01c8d7/base/full_package_1.0.0.0.zip.015"
+      },
+      {
+        "offset": 16106127360,
+        "size": 1073741824,
+        "full_md5": "39f29aedffc28a7c4429aaa34c9df282",
+        "file_name": "full_package_1.0.0.0.zip.016",
+        "index": 16,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/39f29aedffc28a7c4429aaa34c9df282/base/full_package_1.0.0.0.zip.016"
+      },
+      {
+        "offset": 17179869184,
+        "size": 1073741824,
+        "full_md5": "69012634005377450cf42f746d33b5aa",
+        "file_name": "full_package_1.0.0.0.zip.017",
+        "index": 17,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/69012634005377450cf42f746d33b5aa/base/full_package_1.0.0.0.zip.017"
+      },
+      {
+        "offset": 18253611008,
+        "size": 1073741824,
+        "full_md5": "5f84f5bdef3905d433a8453ffe93ccd5",
+        "file_name": "full_package_1.0.0.0.zip.018",
+        "index": 18,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/5f84f5bdef3905d433a8453ffe93ccd5/base/full_package_1.0.0.0.zip.018"
+      },
+      {
+        "offset": 19327352832,
+        "size": 1073741824,
+        "full_md5": "10a2ccb0849e42b9e0753a5ea09c0867",
+        "file_name": "full_package_1.0.0.0.zip.019",
+        "index": 19,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/10a2ccb0849e42b9e0753a5ea09c0867/base/full_package_1.0.0.0.zip.019"
+      },
+      {
+        "offset": 20401094656,
+        "size": 1073741824,
+        "full_md5": "3c9efaf31a52f6ce5264b737845f7d64",
+        "file_name": "full_package_1.0.0.0.zip.020",
+        "index": 20,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/3c9efaf31a52f6ce5264b737845f7d64/base/full_package_1.0.0.0.zip.020"
+      },
+      {
+        "offset": 21474836480,
+        "size": 1073741824,
+        "full_md5": "460e8ec110d3ba1916498b175d7816c7",
+        "file_name": "full_package_1.0.0.0.zip.021",
+        "index": 21,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/460e8ec110d3ba1916498b175d7816c7/base/full_package_1.0.0.0.zip.021"
+      },
+      {
+        "offset": 22548578304,
+        "size": 1073741824,
+        "full_md5": "67ea4d306b9fa8338a96a1e7a9d8048b",
+        "file_name": "full_package_1.0.0.0.zip.022",
+        "index": 22,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/67ea4d306b9fa8338a96a1e7a9d8048b/base/full_package_1.0.0.0.zip.022"
+      },
+      {
+        "offset": 23622320128,
+        "size": 1073741824,
+        "full_md5": "5a982595c88afe3222384a834685f21c",
+        "file_name": "full_package_1.0.0.0.zip.023",
+        "index": 23,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/5a982595c88afe3222384a834685f21c/base/full_package_1.0.0.0.zip.023"
+      },
+      {
+        "offset": 24696061952,
+        "size": 1073741824,
+        "full_md5": "ee33574a0f015f67f8899e7fa12d5dd2",
+        "file_name": "full_package_1.0.0.0.zip.024",
+        "index": 24,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/ee33574a0f015f67f8899e7fa12d5dd2/base/full_package_1.0.0.0.zip.024"
+      },
+      {
+        "offset": 25769803776,
+        "size": 1073741824,
+        "full_md5": "fcd9e0c66d3eade9ef8aa6a122ef8a15",
+        "file_name": "full_package_1.0.0.0.zip.025",
+        "index": 25,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/fcd9e0c66d3eade9ef8aa6a122ef8a15/base/full_package_1.0.0.0.zip.025"
+      },
+      {
+        "offset": 26843545600,
+        "size": 1073741824,
+        "full_md5": "d127eacbb8e6645656ed81e1a398d5aa",
+        "file_name": "full_package_1.0.0.0.zip.026",
+        "index": 26,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/d127eacbb8e6645656ed81e1a398d5aa/base/full_package_1.0.0.0.zip.026"
+      },
+      {
+        "offset": 27917287424,
+        "size": 1073741824,
+        "full_md5": "93767d21df3da98f2c7faeb696505cb5",
+        "file_name": "full_package_1.0.0.0.zip.027",
+        "index": 27,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/93767d21df3da98f2c7faeb696505cb5/base/full_package_1.0.0.0.zip.027"
+      },
+      {
+        "offset": 28991029248,
+        "size": 1073741824,
+        "full_md5": "b282c657b2cc207b4f17dc6cb8b8e6d0",
+        "file_name": "full_package_1.0.0.0.zip.028",
+        "index": 28,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/b282c657b2cc207b4f17dc6cb8b8e6d0/base/full_package_1.0.0.0.zip.028"
+      },
+      {
+        "offset": 30064771072,
+        "size": 1073741824,
+        "full_md5": "515392b72c54a7ab4f42c0ee9ad7ad04",
+        "file_name": "full_package_1.0.0.0.zip.029",
+        "index": 29,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/515392b72c54a7ab4f42c0ee9ad7ad04/base/full_package_1.0.0.0.zip.029"
+      },
+      {
+        "offset": 31138512896,
+        "size": 1073741824,
+        "full_md5": "d58115cb41b5bdbef25ec81a63d174bd",
+        "file_name": "full_package_1.0.0.0.zip.030",
+        "index": 30,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/d58115cb41b5bdbef25ec81a63d174bd/base/full_package_1.0.0.0.zip.030"
+      },
+      {
+        "offset": 32212254720,
+        "size": 1073741824,
+        "full_md5": "d670bbc78c8afed1f33b47a484988368",
+        "file_name": "full_package_1.0.0.0.zip.031",
+        "index": 31,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/d670bbc78c8afed1f33b47a484988368/base/full_package_1.0.0.0.zip.031"
+      },
+      {
+        "offset": 33285996544,
+        "size": 1073741824,
+        "full_md5": "bb372ed66618137415eaae0dc62179b6",
+        "file_name": "full_package_1.0.0.0.zip.032",
+        "index": 32,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/bb372ed66618137415eaae0dc62179b6/base/full_package_1.0.0.0.zip.032"
+      },
+      {
+        "offset": 34359738368,
+        "size": 1073741824,
+        "full_md5": "c6fcdaf719480e1c0430657628ade70a",
+        "file_name": "full_package_1.0.0.0.zip.033",
+        "index": 33,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/c6fcdaf719480e1c0430657628ade70a/base/full_package_1.0.0.0.zip.033"
+      },
+      {
+        "offset": 35433480192,
+        "size": 1073741824,
+        "full_md5": "4bb09eda8585189feec28ef859281d17",
+        "file_name": "full_package_1.0.0.0.zip.034",
+        "index": 34,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/4bb09eda8585189feec28ef859281d17/base/full_package_1.0.0.0.zip.034"
+      },
+      {
+        "offset": 36507222016,
+        "size": 1073741824,
+        "full_md5": "acdfc60f8e33b00881938676656def56",
+        "file_name": "full_package_1.0.0.0.zip.035",
+        "index": 35,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/acdfc60f8e33b00881938676656def56/base/full_package_1.0.0.0.zip.035"
+      },
+      {
+        "offset": 37580963840,
+        "size": 1073741824,
+        "full_md5": "cc737c9f98f0d4d3827593bbb05faa5e",
+        "file_name": "full_package_1.0.0.0.zip.036",
+        "index": 36,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/cc737c9f98f0d4d3827593bbb05faa5e/base/full_package_1.0.0.0.zip.036"
+      },
+      {
+        "offset": 38654705664,
+        "size": 1073741824,
+        "full_md5": "39a80c2925f8042030f8bb2ce6dfa843",
+        "file_name": "full_package_1.0.0.0.zip.037",
+        "index": 37,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/39a80c2925f8042030f8bb2ce6dfa843/base/full_package_1.0.0.0.zip.037"
+      },
+      {
+        "offset": 39728447488,
+        "size": 1073741824,
+        "full_md5": "1353c50861f790b18d8183dc01cc28b1",
+        "file_name": "full_package_1.0.0.0.zip.038",
+        "index": 38,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/1353c50861f790b18d8183dc01cc28b1/base/full_package_1.0.0.0.zip.038"
+      },
+      {
+        "offset": 40802189312,
+        "size": 1073741824,
+        "full_md5": "fb015ea4001e7d9c3c9159301ee90c7f",
+        "file_name": "full_package_1.0.0.0.zip.039",
+        "index": 39,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/fb015ea4001e7d9c3c9159301ee90c7f/base/full_package_1.0.0.0.zip.039"
+      },
+      {
+        "offset": 41875931136,
+        "size": 1073741824,
+        "full_md5": "a64eca26606c30599b38e68b352ec756",
+        "file_name": "full_package_1.0.0.0.zip.040",
+        "index": 40,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/a64eca26606c30599b38e68b352ec756/base/full_package_1.0.0.0.zip.040"
+      },
+      {
+        "offset": 42949672960,
+        "size": 1073741824,
+        "full_md5": "96b7b5e276125e91a1c156fde9f18a7e",
+        "file_name": "full_package_1.0.0.0.zip.041",
+        "index": 41,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/96b7b5e276125e91a1c156fde9f18a7e/base/full_package_1.0.0.0.zip.041"
+      },
+      {
+        "offset": 44023414784,
+        "size": 705812264,
+        "full_md5": "23c8758ac6a61490bc41b0fc3f426645",
+        "file_name": "full_package_1.0.0.0.zip.042",
+        "index": 42,
+        "url": "cli/app/20261128100451_UyU36K2ksxoeyqq0/23c8758ac6a61490bc41b0fc3f426645/base/full_package_1.0.0.0.zip.042"
+      }
+    ]
+  }
+}

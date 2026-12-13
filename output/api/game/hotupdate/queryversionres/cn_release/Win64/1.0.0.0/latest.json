@@ -1,0 +1,55 @@
+{
+  "req": {
+    "url": "https://pd-release-cn-hotupdate.happyelement.com.cn/1.0/Release/queryversionres?ver=1.0.0.0&env=Release&plat=Win64&region=cn_release",
+    "params": {
+      "ver": "1.0.0.0",
+      "env": "Release",
+      "plat": "Win64",
+      "region": "cn_release"
+    }
+  },
+  "rsp": {
+    "ReqResult": "OK",
+    "ErrorCode": "",
+    "Ext": "userid:",
+    "Data": [
+      {
+        "ver": "1.0.0.0",
+        "addr": "https://spcdnprod.happyelement.com.cn",
+        "addrs": [
+          "https://spcdnprod.happyelement.com.cn",
+          "https://spcdnob.leyuansu.com",
+          "https://spcdnob.happyelement.cn"
+        ],
+        "enableAuth": false,
+        "hot_update": true,
+        "audit": false,
+        "hasPreDownload": false,
+        "totalsize": 255127,
+        "fileinfo": [
+          {
+            "filename": "pakchunk1-WindowsClient_8_P.pak",
+            "path": "",
+            "MD5": "90b9ce0af9dc56fafadf858b4d895091",
+            "full_md5": "90b9ce0af9dc56fafadf858b4d895091",
+            "size": 255127,
+            "language": "StartUp",
+            "hash": "d7beccd51b49293e",
+            "id": 0
+          }
+        ],
+        "zipinfo": [
+          {
+            "zip_name": "Normal-1.0.0.0-UrgentPatch-001.zip",
+            "path": "cli/res/20261207123355_ymRx70GwkPEJatAw/6298580a5fb3ca271d187f10a7dd43b9/hot-update-upload-umnjt2dz/Normal-1.0.0.0-UrgentPatch-001.zip",
+            "version": "1.0.0.0",
+            "size": 255287,
+            "full_md5": "6298580a5fb3ca271d187f10a7dd43b9",
+            "paks": ["pakchunk1-WindowsClient_8_P.pak"]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedAt": "2026-12-13T12:10:05.673+09:00"
+}

@@ -1,0 +1,67 @@
+{
+  "req": {
+    "appId": "silver",
+    "baseVersion": "",
+    "clientIp": "127.0.0.1",
+    "env": "",
+    "launchPlatform": "official",
+    "region": ""
+  },
+  "rsp": {
+    "mainPackageCdnNodes": [
+      "https://sppkgprod.silverpalacegame.com/",
+      "https://sppkgob.elementagames.com/",
+      "https://sppkgob.silverpalacegame.com/"
+    ],
+    "fullPackageManifest": {
+      "manifestFileUrl": "glb_release/Win64/Release/1.0.0.0/20261209-101558-603/files/zip_manifest_54_encrypt.json",
+      "manifestFileMd5": "23ed43b82c5024ca85fb2ce3ba58b2a9"
+    },
+    "fileListManifest": {
+      "manifestFileUrl": "glb_release/Win64/Release/1.0.0.0/20261209-101558-603/files/zip_manifest_55_encrypt.json",
+      "manifestFileMd5": "4fa484dc29dc9818a4b32f653d7c2c1e"
+    },
+    "diffManifest": null,
+    "openCdnAuth": false,
+    "appId": "silver",
+    "region": "glb_release",
+    "env": "Release",
+    "launchPlatform": "official",
+    "version": {
+      "current": "1.0.0.0",
+      "client": null,
+      "baseChain": "1",
+      "needUpdateMainPackage": true
+    },
+    "updateStrategy": {
+      "type": "FORCE_FULL",
+      "mainPackageChanged": true,
+      "reason": "NEW_INSTALL",
+      "description": "首次安装，全量下载"
+    },
+    "requiredDiskSpace": 123480309760,
+    "useCdnSort": true,
+    "cdnAuthMap": {
+      "https://spcdnprod.silverpalacegame.com": false,
+      "https://sppkgprod.silverpalacegame.com": false,
+      "https://spcdnob.elementagames.com": false,
+      "https://sppkgob.elementagames.com": false,
+      "https://sppkgob.silverpalacegame.com": false,
+      "https://spcdnob.silverpalacegame.com": false,
+      "https://sdk-static.elementagames.com": false,
+      "https://p7m2vn8h.elementagames.com": false
+    },
+    "launchGameParams": {
+      "oneTimeLaunchParams": {
+        "launchParams": ["--reset-cache", "--first-run"],
+        "updateTime": 1790754853763
+      },
+      "persistentLaunchParams": {
+        "launchParams": ["--enable-metrics", "--log-level=info"],
+        "updateTime": 1790754676768
+      }
+    },
+    "identityCheckCode": 0
+  },
+  "updatedAt": "2026-12-12T20:38:21.927+09:00"
+}
