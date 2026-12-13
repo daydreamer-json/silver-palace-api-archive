@@ -118,6 +118,7 @@ export class Archiver {
       category: 'api/launchServer/v2/launch/getGameDataV7',
       req: gameData.req,
       rsp: gameData.rsp,
+      rollbackField: 'launchGameParams',
     });
     logger.info(`api/launchServer/v2/launch/getGameDataV7: wrote=${String(gameDataSaved.wrote)}`);
 
@@ -171,6 +172,7 @@ export class Archiver {
           category: `api/launchServer/v2/launch/getGameDataV7/diff/${baseVersion}`,
           req: diffGameData.req,
           rsp: diffGameData.rsp,
+          rollbackField: 'launchGameParams',
         });
         logger.info(
           `api/launchServer/v2/launch/getGameDataV7 diff baseVersion=${baseVersion}: wrote=${String(saved.wrote)} diff=${diffManifest.manifestFileUrl}`,

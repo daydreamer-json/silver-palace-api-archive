@@ -1,4 +1,5 @@
 import { createHash, randomBytes } from 'node:crypto';
+import { rm } from 'node:fs/promises';
 import { isDeepStrictEqual } from 'node:util';
 import path from 'node:path';
 import ky, { HTTPError } from 'ky';
@@ -28,6 +29,75 @@ export function omitKeys(value: unknown, keys: readonly string[]): unknown {
   return Object.fromEntries(entries);
 }
 
+function fieldOf(value: unknown, field: string): unknown {
+  if (typeof value !== 'object' || value === null || Array.isArray(value)) return undefined;
+  return (value as Record<string, unknown>)[field];
+}
+
+// The server alternates some fields between null and a fixed value. When the
+// value returns to the pre-null one with rsp otherwise unchanged, drop the
+// transient null snapshot and restore the previous payload as latest.
+// shortcut: only the immediate predecessor is inspected, upgrade when
+// consecutive null snapshots with intervening changes need rolling back too.
+async function rollbackOnReturn(options: {
+  readonly dir: string;
+  readonly latestPath: string;
+  readonly indexPath: string;
+  readonly currentRsp: unknown;
+  readonly currentUpdatedAt: string;
+  readonly rsp: unknown;
+  readonly field: string;
+  readonly ignoreKeys: readonly string[];
+}): Promise<boolean> {
+  if (fieldOf(options.currentRsp, options.field) !== null) return false;
+  const candidateField = fieldOf(options.rsp, options.field);
+  if (candidateField === null || candidateField === undefined) return false;
+
+  const indexFile = Bun.file(options.indexPath);
+  if (!(await indexFile.exists())) return false;
+  const index = (await indexFile.json()) as HistoryIndexEntry[];
+  const currentTime = Date.parse(options.currentUpdatedAt);
+  if (Number.isNaN(currentTime)) return false;
+  // Index order is unreliable (mixed timezones broke the lexical sort), so
+  // entries are identified by parsed instant instead of array position.
+  const latestEntry = index.find((entry) => Date.parse(entry.updatedAt) === currentTime);
+  if (latestEntry === undefined) return false;
+  let prevEntry: HistoryIndexEntry | undefined;
+  for (const entry of index) {
+    if (entry.id === latestEntry.id) continue;
+    const time = Date.parse(entry.updatedAt);
+    if (Number.isNaN(time) || time >= currentTime) continue;
+    if (prevEntry === undefined || time > Date.parse(prevEntry.updatedAt)) prevEntry = entry;
+  }
+  if (prevEntry === undefined) return false;
+
+  const prevFile = Bun.file(path.join(options.dir, prevEntry.file));
+  if (!(await prevFile.exists())) return false;
+  const prevText = await prevFile.text();
+  let prevRsp: unknown;
+  try {
+    prevRsp = (JSON.parse(prevText) as { rsp: unknown }).rsp;
+  } catch {
+    return false;
+  }
+  if (!isDeepStrictEqual(fieldOf(prevRsp, options.field), candidateField)) return false;
+  if (!isDeepStrictEqual(omitKeys(prevRsp, options.ignoreKeys), omitKeys(options.rsp, options.ignoreKeys))) {
+    return false;
+  }
+
+  await rm(path.join(options.dir, latestEntry.file), { force: true });
+  await Bun.write(
+    options.indexPath,
+    JSON.stringify(
+      index.filter((entry) => entry.id !== latestEntry.id),
+      null,
+      2,
+    ),
+  );
+  await Bun.write(options.latestPath, prevText);
+  return true;
+}
+
 function historyId(): string {
   const timestamp = DateTime.utc().toFormat("yyyy-MM-dd'T'HH-mm-ss-SSS'Z'");
   return `${timestamp}-${randomBytes(4).toString('hex')}`;
@@ -42,6 +112,7 @@ export async function saveSnapshot<T>(options: {
   readonly req: unknown;
   readonly rsp: T;
   readonly ignoreKeys?: readonly string[] | undefined;
+  readonly rollbackField?: string | undefined;
 }): Promise<{ readonly wrote: boolean }> {
   const ignoreKeys = options.ignoreKeys ?? [];
   const dir = path.join(options.outputDir, options.category);
@@ -51,9 +122,25 @@ export async function saveSnapshot<T>(options: {
 
   const latestFile = Bun.file(latestPath);
   if (await latestFile.exists()) {
-    const current = (await latestFile.json()) as { rsp: unknown };
+    const current = (await latestFile.json()) as { rsp: unknown; updatedAt?: unknown };
     if (isDeepStrictEqual(omitKeys(current.rsp, ignoreKeys), omitKeys(options.rsp, ignoreKeys))) {
       return { wrote: false };
+    }
+    if (
+      options.rollbackField !== undefined &&
+      typeof current.updatedAt === 'string' &&
+      (await rollbackOnReturn({
+        dir,
+        latestPath,
+        indexPath,
+        currentRsp: current.rsp,
+        currentUpdatedAt: current.updatedAt,
+        rsp: options.rsp,
+        field: options.rollbackField,
+        ignoreKeys,
+      }))
+    ) {
+      return { wrote: true };
     }
   }
 
