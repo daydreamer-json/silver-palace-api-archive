@@ -1,0 +1,393 @@
+import { createHash } from 'node:crypto';
+import path from 'node:path';
+import PQueue from 'p-queue';
+import { GameApi } from './api/game.js';
+import { LaunchServerApi } from './api/launchServer.js';
+import { launchServer as launchServerSchemas } from './api/schemas/index.js';
+import type { Config } from './config.js';
+import { downloadRawFile, saveSnapshot } from './io.js';
+import logger from './logger.js';
+import { decryptAes192Cbc } from './lys.js';
+
+export interface ArchiverOptions {
+  readonly outputDir: string;
+}
+
+interface ManifestTarget {
+  readonly ref: launchServerSchemas.ManifestRef;
+  readonly nodes: readonly string[];
+}
+
+function md5Hex(data: Buffer): string {
+  return createHash('md5').update(data).digest('hex');
+}
+
+function compareVersionsDesc(a: string, b: string): number {
+  const partsA = a.split('.').map((part) => Number.parseInt(part, 10) || 0);
+  const partsB = b.split('.').map((part) => Number.parseInt(part, 10) || 0);
+  const length = Math.max(partsA.length, partsB.length);
+  for (let i = 0; i < length; i++) {
+    const diff = (partsB[i] ?? 0) - (partsA[i] ?? 0);
+    if (diff !== 0) return diff;
+  }
+  return 0;
+}
+
+const CLIENT_URL_CATEGORY = 'api/game/globalurlsvr/query_client_url';
+const HOTUPDATE_PLATS = ['Win64', 'Android', 'IOS'] as const;
+// HotUpdateUrl is read from the query_client_url latest snapshot (see
+// collectHotUpdateTargets); only the area -> region mapping lives here.
+// The overseas areas share one backend (fuzz-verified), so ASIA represents glb_release.
+const HOTUPDATE_TARGETS = [
+  { area: 'ASIA', region: 'glb_release' },
+  { area: 'CN', region: 'cn_release' },
+] as const;
+
+function extractHotUpdateUrl(value: unknown, area: string): string | undefined {
+  if (typeof value !== 'object' || value === null) return undefined;
+  const rsp: unknown = (value as { rsp?: unknown }).rsp;
+  if (typeof rsp !== 'object' || rsp === null) return undefined;
+  const data: unknown = (rsp as { Data?: unknown }).Data;
+  if (typeof data !== 'object' || data === null) return undefined;
+  const urls: unknown = (data as { urls?: unknown }).urls;
+  if (typeof urls !== 'object' || urls === null) return undefined;
+  const areaEntry: unknown = (urls as Record<string, unknown>)[area];
+  if (typeof areaEntry !== 'object' || areaEntry === null) return undefined;
+  const areaUrls: unknown = (areaEntry as { urls?: unknown }).urls;
+  if (typeof areaUrls !== 'object' || areaUrls === null) return undefined;
+  const hotUpdateUrl: unknown = (areaUrls as { HotUpdateUrl?: unknown }).HotUpdateUrl;
+  return typeof hotUpdateUrl === 'string' && hotUpdateUrl !== '' ? hotUpdateUrl : undefined;
+}
+
+function extractVersionCurrent(value: unknown): string | undefined {
+  if (typeof value !== 'object' || value === null) return undefined;
+  const rsp: unknown = (value as { rsp?: unknown }).rsp;
+  if (typeof rsp !== 'object' || rsp === null) return undefined;
+  const version: unknown = (rsp as { version?: unknown }).version;
+  if (typeof version !== 'object' || version === null) return undefined;
+  const current: unknown = (version as { current?: unknown }).current;
+  return typeof current === 'string' && current !== '' ? current : undefined;
+}
+
+export class Archiver {
+  private readonly queue: PQueue;
+
+  public constructor(
+    private readonly config: Config,
+    private readonly options: ArchiverOptions,
+  ) {
+    this.queue = new PQueue({ concurrency: config.threadCount.network });
+  }
+
+  public async run(): Promise<void> {
+    const { outputDir } = this.options;
+    const api = new LaunchServerApi(this.config);
+    const gameApi = new GameApi(this.config);
+
+    const localization = await api.localizationGetCurrentVersion();
+    const localizationSaved = await saveSnapshot({
+      outputDir,
+      category: 'api/launchServer/v2/localization/getCurrentVersion',
+      req: localization.req,
+      rsp: localization.rsp,
+    });
+    logger.info(`api/launchServer/v2/localization/getCurrentVersion: wrote=${String(localizationSaved.wrote)}`);
+
+    const checkUpdate = await api.launchCheckUpdate();
+    const checkUpdateSaved = await saveSnapshot({
+      outputDir,
+      category: 'api/launchServer/v2/launch/checkUpdate',
+      req: checkUpdate.req,
+      rsp: checkUpdate.rsp,
+    });
+    logger.info(`api/launchServer/v2/launch/checkUpdate: wrote=${String(checkUpdateSaved.wrote)}`);
+
+    const template = await api.templateGetCurrentVersionV2();
+    const templateSaved = await saveSnapshot({
+      outputDir,
+      category: 'api/launchServer/v2/template/getCurrentVersionV2',
+      req: template.req,
+      rsp: template.rsp,
+      ignoreKeys: ['serverCurrentTimeMs'],
+    });
+    logger.info(`api/launchServer/v2/template/getCurrentVersionV2: wrote=${String(templateSaved.wrote)}`);
+
+    const gameData = await api.launchGetGameDataV7();
+    const gameDataSaved = await saveSnapshot({
+      outputDir,
+      category: 'api/launchServer/v2/launch/getGameDataV7',
+      req: gameData.req,
+      rsp: gameData.rsp,
+    });
+    logger.info(`api/launchServer/v2/launch/getGameDataV7: wrote=${String(gameDataSaved.wrote)}`);
+
+    const diffGameDatas = await this.archiveDiffGameData(api, gameData.rsp.version?.current);
+
+    const changelog = await api.launchGetLaunchChangelog();
+    const changelogSaved = await saveSnapshot({
+      outputDir,
+      category: 'api/launchServer/v2/launch/getLaunchChangelog',
+      req: changelog.req,
+      rsp: changelog.rsp,
+    });
+    logger.info(`api/launchServer/v2/launch/getLaunchChangelog: wrote=${String(changelogSaved.wrote)}`);
+
+    const mainPackage = await api.launchGetMainPackageManifestV7();
+    const mainPackageSaved = await saveSnapshot({
+      outputDir,
+      category: 'api/launchServer/v2/launch/getMainPackageManifestV7',
+      req: mainPackage.req,
+      rsp: mainPackage.rsp,
+    });
+    logger.info(`api/launchServer/v2/launch/getMainPackageManifestV7: wrote=${String(mainPackageSaved.wrote)}`);
+
+    await this.archiveClientUrl(gameApi);
+    await this.archiveHotUpdates(gameApi, gameData.rsp.version?.current);
+
+    await this.archiveManifests(gameData.rsp, mainPackage.rsp, diffGameDatas);
+  }
+
+  // Probe every known old version (ak-endfield style): only versions that
+  // still offer a diffManifest produce a new snapshot, so bases outside the
+  // server's incremental window never accumulate duplicate snapshots.
+  private async archiveDiffGameData(
+    api: LaunchServerApi,
+    currentVersion: string | undefined,
+  ): Promise<launchServerSchemas.GameData[]> {
+    const versions = await this.collectKnownBaseVersions(currentVersion);
+    logger.info(`api/launchServer/v2/launch/getGameDataV7 diff probe: ${String(versions.length)} known base versions`);
+
+    const results: launchServerSchemas.GameData[] = [];
+    for (const baseVersion of versions) {
+      try {
+        const diffGameData = await api.launchGetGameDataV7(baseVersion);
+        const diffManifest = diffGameData.rsp.diffManifest;
+        if (diffManifest === undefined || diffManifest === null) {
+          logger.info(`api/launchServer/v2/launch/getGameDataV7 diff baseVersion=${baseVersion}: no diffManifest`);
+          continue;
+        }
+        const saved = await saveSnapshot({
+          outputDir: this.options.outputDir,
+          category: `api/launchServer/v2/launch/getGameDataV7/diff/${baseVersion}`,
+          req: diffGameData.req,
+          rsp: diffGameData.rsp,
+        });
+        logger.info(
+          `api/launchServer/v2/launch/getGameDataV7 diff baseVersion=${baseVersion}: wrote=${String(saved.wrote)} diff=${diffManifest.manifestFileUrl}`,
+        );
+        results.push(diffGameData.rsp);
+      } catch (error) {
+        logger.warn(
+          `getGameDataV7 diff probe failed baseVersion=${baseVersion}: ${error instanceof Error ? error.message : String(error)}`,
+        );
+      }
+    }
+    return results;
+  }
+
+  private async archiveClientUrl(api: GameApi): Promise<void> {
+    try {
+      const clientUrl = await api.queryClientUrl();
+      const saved = await saveSnapshot({
+        outputDir: this.options.outputDir,
+        category: CLIENT_URL_CATEGORY,
+        req: clientUrl.req,
+        rsp: clientUrl.rsp,
+      });
+      logger.info(`${CLIENT_URL_CATEGORY}: wrote=${String(saved.wrote)}`);
+    } catch (error) {
+      logger.warn(`query_client_url failed: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+
+  // Probe every known game version (from getGameDataV7 history + current) on both
+  // hotupdate backends. Only responses that actually offer a patch are stored;
+  // versions without a registered patch return Data:[] and are logged only, so
+  // empty categories never accumulate.
+  private async archiveHotUpdates(api: GameApi, currentVersion: string | undefined): Promise<void> {
+    const targets = await this.collectHotUpdateTargets();
+    if (targets.length === 0) {
+      logger.warn('queryversionres skipped: no HotUpdateUrl found in query_client_url latest');
+      return;
+    }
+    const versions = await this.collectKnownBaseVersions(currentVersion, true);
+    logger.info(
+      `api/game/hotupdate/queryversionres probe: ${String(versions.length)} known versions x ${String(targets.length)} regions x ${String(HOTUPDATE_PLATS.length)} plats`,
+    );
+
+    for (const target of targets) {
+      for (const plat of HOTUPDATE_PLATS) {
+        for (const ver of versions) {
+          try {
+            const result = await api.queryVersionRes({ baseUrl: target.baseUrl, region: target.region, plat, ver });
+            const data = result.rsp.Data;
+            if (result.rsp.ReqResult !== 'OK' || data === undefined || data === null || data.length === 0) {
+              logger.info(
+                `queryversionres region=${target.region} plat=${plat} ver=${ver}: no patch (ReqResult=${result.rsp.ReqResult ?? ''})`,
+              );
+              continue;
+            }
+            const category = `api/game/hotupdate/queryversionres/${target.region}/${plat}/${ver}`;
+            const saved = await saveSnapshot({
+              outputDir: this.options.outputDir,
+              category,
+              req: result.req,
+              rsp: result.rsp,
+            });
+            logger.info(`${category}: wrote=${String(saved.wrote)}`);
+          } catch (error) {
+            logger.warn(
+              `queryversionres failed region=${target.region} plat=${plat} ver=${ver}: ${error instanceof Error ? error.message : String(error)}`,
+            );
+          }
+        }
+      }
+    }
+  }
+
+  private async collectHotUpdateTargets(): Promise<Array<{ region: string; baseUrl: string }>> {
+    const latestPath = path.join(this.options.outputDir, CLIENT_URL_CATEGORY, 'latest.json');
+    if (!(await Bun.file(latestPath).exists())) return [];
+    let latest: unknown;
+    try {
+      latest = (await Bun.file(latestPath).json()) as unknown;
+    } catch (error) {
+      logger.warn(
+        `failed to read query_client_url latest from ${latestPath}: ${error instanceof Error ? error.message : String(error)}`,
+      );
+      return [];
+    }
+    const targets: Array<{ region: string; baseUrl: string }> = [];
+    for (const target of HOTUPDATE_TARGETS) {
+      const baseUrl = extractHotUpdateUrl(latest, target.area);
+      if (baseUrl === undefined) {
+        logger.warn(`query_client_url latest has no HotUpdateUrl for area=${target.area}`);
+        continue;
+      }
+      targets.push({ region: target.region, baseUrl: baseUrl.replace(/\/+$/, '') });
+    }
+    return targets;
+  }
+
+  private async collectKnownBaseVersions(
+    currentVersion: string | undefined,
+    includeCurrent = false,
+  ): Promise<string[]> {
+    const dir = path.join(this.options.outputDir, 'api/launchServer/v2/launch/getGameDataV7');
+    const files: string[] = [];
+    const latestPath = path.join(dir, 'latest.json');
+    if (await Bun.file(latestPath).exists()) files.push(latestPath);
+
+    const historyDir = path.join(dir, 'history');
+    if (await Bun.file(path.join(historyDir, 'index.json')).exists()) {
+      for await (const name of new Bun.Glob('*.json').scan({ cwd: historyDir, onlyFiles: true })) {
+        if (name !== 'index.json') files.push(path.join(historyDir, name));
+      }
+    }
+
+    const versions = new Set<string>();
+    for (const file of files) {
+      try {
+        const current = extractVersionCurrent((await Bun.file(file).json()) as unknown);
+        if (current !== undefined) versions.add(current);
+      } catch (error) {
+        logger.warn(
+          `failed to read known version from ${file}: ${error instanceof Error ? error.message : String(error)}`,
+        );
+      }
+    }
+    if (currentVersion !== undefined) {
+      if (includeCurrent) versions.add(currentVersion);
+      else versions.delete(currentVersion);
+    }
+    return [...versions].toSorted(compareVersionsDesc);
+  }
+
+  private async archiveManifests(
+    gameData: launchServerSchemas.GameData,
+    mainPackage: launchServerSchemas.MainPackageManifest,
+    diffGameDatas: readonly launchServerSchemas.GameData[] = [],
+  ): Promise<void> {
+    const byUrl = new Map<string, { ref: launchServerSchemas.ManifestRef; nodes: Set<string> }>();
+    const add = (ref: launchServerSchemas.ManifestRef, nodes: readonly string[]): void => {
+      const existing = byUrl.get(ref.manifestFileUrl);
+      if (existing === undefined) {
+        byUrl.set(ref.manifestFileUrl, { ref, nodes: new Set(nodes) });
+      } else {
+        for (const node of nodes) existing.nodes.add(node);
+      }
+    };
+    add(gameData.fullPackageManifest, gameData.mainPackageCdnNodes);
+    add(gameData.fileListManifest, gameData.mainPackageCdnNodes);
+    if (gameData.diffManifest !== undefined && gameData.diffManifest !== null) {
+      add(gameData.diffManifest, gameData.mainPackageCdnNodes);
+    }
+    add(mainPackage.mainPackageManifest, mainPackage.mainPackageCdnNodes);
+    for (const diffGameData of diffGameDatas) {
+      if (diffGameData.diffManifest !== undefined && diffGameData.diffManifest !== null) {
+        add(diffGameData.diffManifest, diffGameData.mainPackageCdnNodes);
+      }
+    }
+
+    const targets: ManifestTarget[] = [...byUrl.values()].map(({ ref, nodes }) => ({ ref, nodes: [...nodes] }));
+    await Promise.all(
+      targets.map(async (target) => {
+        await this.queue.add(async () => this.archiveManifest(target));
+      }),
+    );
+  }
+
+  private async archiveManifest(target: ManifestTarget): Promise<void> {
+    const { ref, nodes } = target;
+    let rawPath: string | undefined;
+    for (const node of nodes) {
+      const url = `${node.replace(/\/+$/, '')}/${ref.manifestFileUrl.replace(/^\/+/, '')}`;
+      const downloaded = await downloadRawFile(url, this.options.outputDir, {
+        userAgent: this.config.network.userAgent.minimum,
+        timeout: this.config.network.timeout,
+        retryCount: this.config.network.retryCount,
+      });
+      if (await Bun.file(downloaded.localPath).exists()) {
+        rawPath = downloaded.localPath;
+        break;
+      }
+      logger.warn(`manifest not found on node: ${url}`);
+    }
+    if (rawPath === undefined) {
+      logger.warn(`manifest skipped (no node succeeded): ${ref.manifestFileUrl}`);
+      return;
+    }
+
+    const rawBytes = Buffer.from(await Bun.file(rawPath).arrayBuffer());
+    const actualMd5 = md5Hex(rawBytes);
+    if (actualMd5 !== ref.manifestFileMd5) {
+      logger.warn(`manifest md5 mismatch: ${ref.manifestFileUrl} got=${actualMd5} expected=${ref.manifestFileMd5}`);
+    }
+
+    const derivedPath = rawPath.endsWith('.json')
+      ? `${rawPath.slice(0, -'.json'.length)}.dec.json`
+      : `${rawPath}.dec.json`;
+    if (await Bun.file(derivedPath).exists()) {
+      logger.info(`manifest dec exists: ${path.basename(derivedPath)}`);
+      return;
+    }
+
+    try {
+      const envelope: unknown = JSON.parse(rawBytes.toString('utf8'));
+      const encryptData =
+        typeof envelope === 'object' && envelope !== null && 'encryptData' in envelope
+          ? (envelope as { encryptData: unknown }).encryptData
+          : undefined;
+      if (typeof encryptData !== 'string') {
+        logger.warn(`manifest has no encryptData string: ${rawPath}`);
+        return;
+      }
+      const decrypted = decryptAes192Cbc(this.config, Buffer.from(encryptData, 'base64'));
+      const parsed: unknown = JSON.parse(decrypted.toString('utf8'));
+      await Bun.write(derivedPath, JSON.stringify(parsed, null, 2));
+      logger.info(`manifest decrypted: ${path.basename(derivedPath)}`);
+    } catch (error) {
+      logger.warn(`manifest dec failed: ${rawPath}: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+}
