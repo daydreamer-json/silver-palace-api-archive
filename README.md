@@ -20,7 +20,8 @@ The following APIs are currently being monitored.
   - `POST /api/v2/launch/getMainPackageManifestV7`
 - Game API
   - `GET /1.0/Release/query_client_url`
-  - `GET /1.0/Release/queryversionres` (hotupdate)
+  - `GET /1.0/Release/queryversionres` (hotupdate, unauthenticated probe)
+  - `GET /1.0/Release/queryversionres` (hotupdate, authenticated full manifest; requires `config/config_auth.yaml`, see below)
 - Raw
   - Game package manifests
   - Game package diff manifests
@@ -43,6 +44,21 @@ bun run lint
 bun run fmt
 bun run fmt:output
 ```
+
+### Authenticated hotupdate archive (optional)
+
+With login tokens in `config/config_auth.yaml` (gitignored; see
+`config/config_auth.example.yaml`), the archiver also renews the tokens via
+`fetchCurrentToken` and archives the authenticated `queryversionres` full
+manifest per region/platform. Tokens are bound to the issuing
+device/platform (and CN uses a separate account service), so
+`account.hotupdateTargets` can restrict probing to the combinations the
+configured tokens actually work for; unconfigured combinations are not
+requested at all. Token values in saved requests and the account
+id in `Ext` are always replaced with `<REDACTED>`. In CI, pass the YAML
+content as the `CONFIG_AUTH_YAML` secret. Without the file the authenticated
+archive is skipped. Tokens are rotated by password login (`safeLogin`, not
+used by the archiver), so re-seed the file after logging in elsewhere.
 
 ## Cloning the Repository
 

@@ -15,6 +15,14 @@ export interface QueryVersionResParams {
   readonly ver: string;
 }
 
+export interface QueryVersionResAuthParams extends QueryVersionResParams {
+  readonly udid: string;
+  readonly channelToken: string;
+  readonly heiToken: string;
+}
+
+export const REDACTED = '<REDACTED>';
+
 // Plain GET game APIs (no lys encryption). `platform` is intentionally not sent:
 // both endpoints ignore it (fuzz-verified).
 const CLIENT_URL_PATH = '/1.0/Release/query_client_url';
@@ -68,5 +76,32 @@ export class GameApi {
       { ver: options.ver, env: 'Release', plat: options.plat, region: options.region },
       gameSchemas.QueryVersionResSchema,
     );
+  }
+
+  // Authenticated variant: returns the full hotupdate manifest (all versions'
+  // zips) instead of the unauthenticated Data:[]. The returned req has the
+  // tokens and udid replaced with <REDACTED> so callers can archive it verbatim
+  // (udid is not a credential and the server ignores its value, but it is a
+  // persistent device identifier that should not land in the public archive).
+  public async queryVersionResAuth(
+    options: QueryVersionResAuthParams,
+  ): Promise<GameGetResult<gameSchemas.QueryVersionRes>> {
+    const params: Record<string, string> = {
+      ver: options.ver,
+      env: 'Release',
+      plat: options.plat,
+      region: options.region,
+      udid: options.udid,
+      app_id: 'silver',
+      channel_name: 'email',
+      channel_token: options.channelToken,
+      hei_token: options.heiToken,
+      auth_ver: 'V3',
+    };
+    const result = await this.get(options.baseUrl, QUERY_VERSION_RES_PATH, params, gameSchemas.QueryVersionResSchema);
+    return {
+      req: { ...params, udid: REDACTED, channel_token: REDACTED, hei_token: REDACTED },
+      rsp: result.rsp,
+    };
   }
 }

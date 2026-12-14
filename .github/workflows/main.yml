@@ -29,6 +29,15 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      - name: Write account auth config (optional)
+        env:
+          CONFIG_AUTH_YAML: ${{ secrets.CONFIG_AUTH_YAML }}
+        run: |
+          if [ -n "$CONFIG_AUTH_YAML" ]; then
+            mkdir -p config
+            printf '%s' "$CONFIG_AUTH_YAML" > config/config_auth.yaml
+          fi
+
       - name: Run archive script
         uses: nick-fields/retry@v3
         with:

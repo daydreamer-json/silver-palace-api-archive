@@ -5,11 +5,14 @@ import type { LogLevelString } from './logger.js';
 
 const DEFAULT_SERVER_PUB_KEY_LAUNCH =
   'MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQ8VBykKJbU402qE1GM6+3Z7D4P+PDhuzi9ibuJzpNXCtsThy+I4c5DQhzA9OkjWq3QU+4TFoXU3f4lluzsACPg==';
+const DEFAULT_SERVER_PUB_KEY_ACCOUNT =
+  'MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEkd8yy112w3su3dipez5r14KmsZ1U7Yz4lWB6KOwQgbSg5i2/c6c1qwPaVvNngZq5TNw6itYAlIn7U5MrLcT5GQ==';
 const DEFAULT_SIGN_KEY_HEX = '646e4d7756546c4b627a464a656a4e556345566d626c5250556b68744e30566f';
 const DEFAULT_AES192_KEY_HEX = '76733055394a6f31497a33547045666e544f52486d374568';
 const DEFAULT_AES192_IV_HEX = '31614f524667357443324154354d424d';
 const DEFAULT_LAUNCH_SERVER_BASE = 'aHR0cHM6Ly9sYXVuY2gtc2VydmVyLW9iLnNpbHZlcnBhbGFjZWdhbWUuY29t';
 const DEFAULT_GLOBAL_URL_SVR_BASE = 'aHR0cHM6Ly9wZC1yZWxlYXNlLW9zLWdsb2JhbHVybHN2ci5zaWx2ZXJwYWxhY2VnYW1lLmNvbQ==';
+const DEFAULT_ACCOUNT_LOGIN_BASE = 'aHR0cHM6Ly9sb2dpbi5lbGVtZW50YWdhbWVzLmNvbS92Mw==';
 const DEFAULT_UDID = '00b5ee286d80b849cbf5dac7276cca5df64a';
 
 const LogLevelSchema = z.enum(['trace', 'debug', 'info', 'warn', 'error', 'fatal']);
@@ -18,12 +21,14 @@ const hex = (length: number) => z.string().regex(new RegExp(`^[0-9a-fA-F]{${leng
 
 const LysCipherSchema = z.object({
   serverPubKeyLaunch: z.string().min(1).default(DEFAULT_SERVER_PUB_KEY_LAUNCH),
+  serverPubKeyAccount: z.string().min(1).default(DEFAULT_SERVER_PUB_KEY_ACCOUNT),
   signKeyHex: hex(64).default(DEFAULT_SIGN_KEY_HEX),
   aes192KeyHex: hex(48).default(DEFAULT_AES192_KEY_HEX),
   aes192IvHex: hex(32).default(DEFAULT_AES192_IV_HEX),
 });
 const defaultLysCipher = (): z.infer<typeof LysCipherSchema> => ({
   serverPubKeyLaunch: DEFAULT_SERVER_PUB_KEY_LAUNCH,
+  serverPubKeyAccount: DEFAULT_SERVER_PUB_KEY_ACCOUNT,
   signKeyHex: DEFAULT_SIGN_KEY_HEX,
   aes192KeyHex: DEFAULT_AES192_KEY_HEX,
   aes192IvHex: DEFAULT_AES192_IV_HEX,
@@ -37,11 +42,20 @@ const ConfigFileSchema = z.object({
         .object({
           launchServer: z.string().min(1).default(DEFAULT_LAUNCH_SERVER_BASE),
           globalUrlSvr: z.string().min(1).default(DEFAULT_GLOBAL_URL_SVR_BASE),
+          accountLogin: z.string().min(1).default(DEFAULT_ACCOUNT_LOGIN_BASE),
         })
-        .default({ launchServer: DEFAULT_LAUNCH_SERVER_BASE, globalUrlSvr: DEFAULT_GLOBAL_URL_SVR_BASE }),
+        .default({
+          launchServer: DEFAULT_LAUNCH_SERVER_BASE,
+          globalUrlSvr: DEFAULT_GLOBAL_URL_SVR_BASE,
+          accountLogin: DEFAULT_ACCOUNT_LOGIN_BASE,
+        }),
     })
     .default({
-      base: { launchServer: DEFAULT_LAUNCH_SERVER_BASE, globalUrlSvr: DEFAULT_GLOBAL_URL_SVR_BASE },
+      base: {
+        launchServer: DEFAULT_LAUNCH_SERVER_BASE,
+        globalUrlSvr: DEFAULT_GLOBAL_URL_SVR_BASE,
+        accountLogin: DEFAULT_ACCOUNT_LOGIN_BASE,
+      },
     }),
   network: z
     .object({
@@ -91,13 +105,14 @@ export interface Config {
   readonly cipher: {
     readonly lys: {
       readonly serverPubKeyLaunch: string;
+      readonly serverPubKeyAccount: string;
       readonly signKeyHex: string;
       readonly aes192KeyHex: string;
       readonly aes192IvHex: string;
     };
   };
   readonly api: {
-    readonly base: { readonly launchServer: string; readonly globalUrlSvr: string };
+    readonly base: { readonly launchServer: string; readonly globalUrlSvr: string; readonly accountLogin: string };
   };
   readonly network: {
     readonly userAgent: { readonly minimum: string };
@@ -124,6 +139,7 @@ function toConfig(file: ConfigFile): Config {
     cipher: {
       lys: {
         serverPubKeyLaunch: file.cipher.lys.serverPubKeyLaunch,
+        serverPubKeyAccount: file.cipher.lys.serverPubKeyAccount,
         signKeyHex: file.cipher.lys.signKeyHex,
         aes192KeyHex: file.cipher.lys.aes192KeyHex,
         aes192IvHex: file.cipher.lys.aes192IvHex,
@@ -133,6 +149,7 @@ function toConfig(file: ConfigFile): Config {
       base: {
         launchServer: decodeBase64(file.api.base.launchServer),
         globalUrlSvr: decodeBase64(file.api.base.globalUrlSvr),
+        accountLogin: decodeBase64(file.api.base.accountLogin),
       },
     },
     network: {

@@ -20,17 +20,23 @@ function sha256(data: Buffer): Buffer {
   return createHash('sha256').update(data).digest();
 }
 
+export interface LysSessionOptions {
+  readonly serverPubKeyB64?: string;
+  readonly service?: string;
+}
+
 // One ephemeral EC P-256 session per run: ECDH shared X -> SHA256 -> AES-256-GCM key.
 export class LysSession {
   public readonly clientPubB64: string;
+  public readonly service: string;
   private readonly key: Buffer;
   private readonly signKey: Buffer;
 
-  public constructor(config: Config) {
+  public constructor(config: Config, options: LysSessionOptions = {}) {
     const lys = config.cipher.lys;
     const { privateKey, publicKey } = generateKeyPairSync('ec', { namedCurve: 'prime256v1' });
     const serverPub = createPublicKey({
-      key: Buffer.from(lys.serverPubKeyLaunch, 'base64'),
+      key: Buffer.from(options.serverPubKeyB64 ?? lys.serverPubKeyLaunch, 'base64'),
       format: 'der',
       type: 'spki',
     });
@@ -38,6 +44,7 @@ export class LysSession {
     this.key = sha256(shared);
     this.clientPubB64 = publicKey.export({ type: 'spki', format: 'der' }).toString('base64');
     this.signKey = Buffer.from(lys.signKeyHex, 'hex');
+    this.service = options.service ?? LYS_SERVICE;
   }
 
   // Wire format: nonce(12B) || ciphertext || tag(16B)
@@ -62,7 +69,7 @@ export class LysSession {
 
   public sign(timestamp: string, nonce: string, ciphertextRaw: Buffer): string {
     const bodyHash = createHash('sha256').update(ciphertextRaw).digest('hex');
-    const message = `${LYS_SERVICE}\n${timestamp}\n${nonce}\n${bodyHash}`;
+    const message = `${this.service}\n${timestamp}\n${nonce}\n${bodyHash}`;
     return createHmac('sha256', this.signKey).update(message, 'utf8').digest('hex');
   }
 

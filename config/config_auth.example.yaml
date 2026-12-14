@@ -1,0 +1,16 @@
+# Copy to config_auth.yaml (gitignored) or pass as the CONFIG_AUTH_YAML
+# GitHub secret. Tokens come from account_login_poc's cache.json after login.
+account:
+  channelToken: "<channelToken: ~256 chars>"
+  heiToken: "<heiToken: ~192 chars>"
+  # Optional. Restricts authenticated hotupdate probing to these
+  # region+plat pairs (tokens are bound to the issuing device/platform;
+  # other combinations only yield empty/failed responses). Omit to probe
+  # all known targets. CN typically needs a CN account.
+  # hotupdateTargets:
+  #   - region: glb_release
+  #     plat: Win64
+  # Optional only if the tokens were issued with launch.udid from
+  # config.yaml. Tokens are bound to the udid used at login; renewing with a
+  # different udid fails with PASSPORT_DEVICE_NOT_TRUSTED_ERROR(1028).
+  # udid: "<36 hex chars>"

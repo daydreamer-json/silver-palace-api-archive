@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import ky, { type KyInstance } from 'ky';
 import type { ZodType } from 'zod';
 import type { Config } from '../config.js';
+import { REDACTED } from './game.js';
 import { LYS_SERVICE, LysSession } from '../lys.js';
 import { envelope as envelopeSchemas, launchServer as launchServerSchemas } from './schemas/index.js';
 
@@ -91,7 +92,9 @@ export class LaunchServerApi {
     }
     const plainRsp = this.session.decrypt(Buffer.from(envelope.data, 'base64'));
     const rspJson: unknown = JSON.parse(plainRsp.toString('utf8'));
-    return { req, rsp: dataSchema.parse(rspJson) };
+    // udid is a persistent device identifier; never archive its real value.
+    const archivedReq = 'udid' in req ? { ...req, udid: REDACTED } : req;
+    return { req: archivedReq, rsp: dataSchema.parse(rspJson) };
   }
 
   public localizationGetCurrentVersion(): Promise<PostResult<launchServerSchemas.Localization>> {

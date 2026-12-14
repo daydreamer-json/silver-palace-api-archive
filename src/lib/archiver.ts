@@ -1,10 +1,12 @@
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import PQueue from 'p-queue';
-import { GameApi } from './api/game.js';
+import { AccountApi } from './api/account.js';
+import { GameApi, REDACTED } from './api/game.js';
 import { LaunchServerApi } from './api/launchServer.js';
 import { launchServer as launchServerSchemas } from './api/schemas/index.js';
 import type { Config } from './config.js';
+import { loadAccountAuth } from './configAuth.js';
 import { downloadRawFile, saveSnapshot } from './io.js';
 import logger from './logger.js';
 import { decryptAes192Cbc } from './lys.js';
@@ -20,6 +22,10 @@ interface ManifestTarget {
 
 function md5Hex(data: Buffer): string {
   return createHash('md5').update(data).digest('hex');
+}
+
+function authSkipWarn(message: string): void {
+  logger.warn(`queryversionres-auth skipped: ${message}`);
 }
 
 function compareVersionsDesc(a: string, b: string): number {
@@ -144,6 +150,7 @@ export class Archiver {
 
     await this.archiveClientUrl(gameApi);
     await this.archiveHotUpdates(gameApi, gameData.rsp.version?.current);
+    await this.archiveHotUpdatesAuth(gameApi, gameData.rsp.version?.current);
 
     await this.archiveManifests(gameData.rsp, mainPackage.rsp, diffGameDatas);
   }
@@ -243,6 +250,103 @@ export class Archiver {
             );
           }
         }
+      }
+    }
+  }
+
+  // Authenticated hotupdate manifest: with valid login tokens queryversionres
+  // returns the full manifest (all versions' zips) regardless of ver within a
+  // known series, so probing the current version once per region/plat is
+  // enough. Tokens come from config_auth.yaml (gitignored / CI secret) and are
+  // renewed via fetchCurrentToken (sliding 30-day expiry). Any failure here
+  // only skips this section; the rest of the archive must not be affected.
+  private async archiveHotUpdatesAuth(api: GameApi, currentVersion: string | undefined): Promise<void> {
+    if (currentVersion === undefined) {
+      authSkipWarn('no current game version from getGameDataV7');
+      return;
+    }
+    const auth = await loadAccountAuth();
+    if (auth === null) {
+      logger.info('queryversionres-auth skipped: config/config_auth.yaml not found');
+      return;
+    }
+    const targets = await this.collectHotUpdateTargets();
+    if (targets.length === 0) {
+      authSkipWarn('no HotUpdateUrl found in query_client_url latest');
+      return;
+    }
+
+    let channelToken: string;
+    let heiToken: string;
+    try {
+      const tokens = await new AccountApi(this.config, auth).fetchCurrentToken();
+      if (
+        tokens.loginStatus !== 'LOGIN_SUCCESS' ||
+        tokens.channelToken === undefined ||
+        tokens.heiToken === undefined
+      ) {
+        authSkipWarn(`fetchCurrentToken did not return usable tokens (loginStatus=${tokens.loginStatus ?? ''})`);
+        return;
+      }
+      channelToken = tokens.channelToken;
+      heiToken = tokens.heiToken;
+      logger.info(`queryversionres-auth: tokens renewed (expireTime=${String(tokens.expireTime ?? '')})`);
+    } catch (error) {
+      authSkipWarn(`fetchCurrentToken failed: ${error instanceof Error ? error.message : String(error)}`);
+      return;
+    }
+
+    const udid = auth.udid ?? this.config.launch.udid;
+    // Tokens are bound to the issuing device/platform, so probing other
+    // region/plat combinations only yields empty or failed responses (and
+    // needless failed requests). Restrict to the configured pairs if given.
+    const requested = auth.hotupdateTargets;
+    const pairs = targets.flatMap((target) => {
+      const plats =
+        requested === undefined
+          ? HOTUPDATE_PLATS
+          : [...new Set(requested.filter((pair) => pair.region === target.region).map((pair) => pair.plat))];
+      return plats.map((plat) => ({ target, plat }));
+    });
+    if (pairs.length === 0) {
+      authSkipWarn('no hotupdate target matches config_auth hotupdateTargets');
+      return;
+    }
+    logger.info(`queryversionres-auth probe: ${pairs.map((pair) => `${pair.target.region}/${pair.plat}`).join(', ')}`);
+    for (const { target, plat } of pairs) {
+      try {
+        const result = await api.queryVersionResAuth({
+          baseUrl: target.baseUrl,
+          region: target.region,
+          plat,
+          ver: currentVersion,
+          udid,
+          channelToken,
+          heiToken,
+        });
+        const data = result.rsp.Data;
+        if (result.rsp.ReqResult !== 'OK' || data === undefined || data === null || data.length === 0) {
+          logger.info(
+            `queryversionres-auth region=${target.region} plat=${plat} ver=${currentVersion}: no manifest (ReqResult=${result.rsp.ReqResult ?? ''})`,
+          );
+          continue;
+        }
+        // Ext carries the account's sdkUid ("userid:<sdkUid>"); never archive it.
+        if (typeof result.rsp.Ext === 'string') {
+          result.rsp.Ext = result.rsp.Ext.replace(/^userid:.*$/, `userid:${REDACTED}`);
+        }
+        const category = `api/game/hotupdate/queryversionres-auth/${target.region}/${plat}`;
+        const saved = await saveSnapshot({
+          outputDir: this.options.outputDir,
+          category,
+          req: result.req,
+          rsp: result.rsp,
+        });
+        logger.info(`${category}: wrote=${String(saved.wrote)} manifestVer=${data[0]?.ver ?? ''}`);
+      } catch (error) {
+        logger.warn(
+          `queryversionres-auth failed region=${target.region} plat=${plat}: ${error instanceof Error ? error.message : String(error)}`,
+        );
       }
     }
   }
