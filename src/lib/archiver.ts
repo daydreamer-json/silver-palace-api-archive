@@ -217,6 +217,13 @@ export class Archiver {
   private async archiveClientUrl(api: GameApi): Promise<void> {
     try {
       const clientUrl = await api.queryClientUrl();
+      // Data.area is the server's guess of the caller's region from the
+      // source IP, so it flips between local runs and CI runners (e.g.
+      // ASIA vs NA) and would churn a new snapshot on every flip. Drop it;
+      // the per-area URL map below it is the stable, meaningful payload.
+      if (clientUrl.rsp.Data !== undefined && clientUrl.rsp.Data !== null) {
+        delete clientUrl.rsp.Data.area;
+      }
       const saved = await saveSnapshot({
         outputDir: this.options.outputDir,
         category: CLIENT_URL_CATEGORY,
