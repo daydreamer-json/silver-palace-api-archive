@@ -784,83 +784,6 @@
           "redDotPush": false
         },
         {
-          "noticeId": 577,
-          "contentList": [
-            {
-              "languageType": "zh_CN",
-              "shortTitle": "修复与优化说明",
-              "noticeContent": "<Title1>修复与优化说明</>\n<img id=\"announcement_31_CN\"/>\n<Text>亲爱的侦探：</>\n<Text>为了给您带来更好的游戏体验，项目组将持续对游戏内出现的各类问题进行修复和调整。感谢侦探的理解与支持。</>\n\n<Text>■12月14日更新内容</>\n<Text>I. 修复了特定情况下，主线任务「重案追踪」剧情副本中出现白屏现象的问题。</>\n<Text>II. 修复了「角色」界面及「动机切换」界面内，侦探名称显示异常的问题。</>\n<Text>III. 修复了「临河区」区域内，特定操作会导致角色异常掉落至地图外的问题。</>\n<Text>IV. 修复了「作战范式」-「基础训练」内，战斗教学过程中无法正常退出关卡的问题。</>\n<Text>V. 修复了「邮件」系统内，「领取全部」功能失效的问题。\n<Text>VI. 修复了获得角色「咯噔队长」或「古科」后，未解锁「事务所名片」内对应角色肖像的问题。\n<Text>VII. 修复了「角色」界面内，角色身份「灰姑娘」未正常显示的问题。\n\n<Text>感谢侦探一直以来的关注和支持。</>\n<Text>《白银之城》项目组</>"
-            },
-            {
-              "languageType": "en_US",
-              "shortTitle": "Fixes and Optimizations",
-              "noticeContent": "<Title1>Fixes and Optimizations</>\n<img id=\"announcement_31_EN\"/>\n<Text>Dear Detective,</>\n<Text>To provide you with a better gaming experience, the developers will continue to fix and adjust various issues encountered in the game. We apologize for any inconvenience this may cause and thank you for your understanding, Detectives.</>\n\n<Text>■ 12/14 Update Details</>\n<Text>I. Fixed an issue that caused a white screen to appear in the story domain for the main quest \"Major Case\" under certain circumstances.</>\n<Text>II. Fixed an issue that caused the Detective's name to display incorrectly in the \"Character\" and \"Switch Motive\" interfaces.</>\n<Text>III. Fixed an issue in Riverside where certain actions could cause characters to fall out of the map.</>\n<Text>IV. Fixed an issue in Combat Approaches > Basic Training that prevented players from exiting the stage properly during the combat tutorial.</>\n<Text>V. Fixed an issue that caused the Claim All function in the Mail system to stop working.</>\n<Text>VI. Fixed an issue where obtaining the characters Captain Kaboom or Gucia did not unlock their corresponding portraits on the S.T.A.T.S Business Card.</>\n<Text>VII. Fixed an issue where Cinderella's Character Identity was not displayed correctly in the Character interface.</>\n\n<Text>Thank you for your continued support.</>\n<Text>Silver Palace Project Team</>"
-            },
-            {
-              "languageType": "ja_JP",
-              "shortTitle": "修正・改善のお知らせ",
-              "noticeContent": "<Title1>修正・改善のお知らせ</>\n<img id=\"announcement_31_JP\"/>\n<Text>ご利用いただきありがとうございます。</>\n<Text>より快適にゲームをお楽しみいただくため、ゲーム内で発生している各種不具合の修正および改善を随時進めてまいります。ご不便をおかけしますが、ご理解のほどよろしくお願いいたします。</>\n\n<Text>■12月14日更新内容</>\n<Text>I. 特定の状況下で、メインストーリー「重大事件」のステージ内で画面が真っ白になる不具合を修正しました。</>\n<Text>II. 「キャラクター」画面および「モーティヴ切り替え」画面において、探偵の名前が正しく表示されない不具合を修正しました。</>\n<Text>III. 「リバーブロック」エリアにおいて、特定の操作を行うとキャラクターがマップ外に落下する不具合を修正しました。</>\n<Text>IV. 「作戦体系」-「基礎訓練」において、チュートリアル中にステージから正常に退出できない不具合を修正しました。</>\n<Text>V. 「メール」において、「すべて受け取る」機能が使用できない不具合を修正しました。</>\n<Text>VI. キャラクター「クランク隊長」または「グシア」を獲得した後、「事務所の名刺」に該当キャラクターのアイコンが解放されない不具合を修正しました。</>\n<Text>VII. 「キャラクター」画面において、「シンデレラ」のアイデンティティが正しく表示されない不具合を修正しました。</>\n\n<Text>日頃より『白銀の城』をご応援いただき、誠にありがとうございます。</>\n<Text>『白銀の城』開発チーム</>"
-            },
-            {
-              "languageType": "ko_KR",
-              "shortTitle": "수정사항 및 최적화 안내",
-              "noticeContent": "<Title1>수정사항 및 최적화 안내</>\n<img id=\"announcement_31_KR\"/>\n<Text>To. 탐정님,</>\n<Text>보다 나은 게임 체험을 제공하기 위해 제작팀은 게임 내 발생한 각종 문제에 대한 수정 및 조정을 지속적으로 진행할 예정입니다. 이로 인해 불편을 끼쳐 드려 죄송하며, 너른 양해 부탁드립니다.</>\n\n<Text>■ 12월 14일 업데이트 내용</>\n<Text>가. 특정 상황에서 메인 임무 「중대 사건」의 스토리 던전 진입 시 화면이 하얗게 표시되는 문제 수정.</>\n<Text>나. 「캐릭터」 및 「동기 교체」 화면에서 탐정 이름이 비정상적으로 표시되는 문제 수정.</>\n<Text>다. 「리버사이드구」에서 특정 조작 시 캐릭터가 맵 밖으로 떨어지는 문제 수정.</>\n<Text>라. 「전투 방식」-「기초 훈련」의 전투 튜토리얼 도중 스테이지에서 나갈 수 없는 문제 수정.</>\n<Text>마. 「우편」의 「모두 수령」 기능이 작동하지 않는 문제 수정.</>\n<Text>바. 「덜커덩 팀장」 또는 「구시아」 획득 후, 「사무소 명함」에서 해당하는 캐릭터의 초상화가 해제되지 않는 문제 수정.</>\n<Text>사. 「캐릭터」 화면에서 「신데렐라」의 신분이 정상적으로 표시되지 않는 문제 수정.</>\n\n<Text>탐정님께서 보내주신 관심과 성원에 감사드립니다.</>\n<Text><실버 팰리스> 운영팀</>"
-            },
-            {
-              "languageType": "zh_TW",
-              "shortTitle": "修復與改良調整說明",
-              "noticeContent": "<Title1>修復與改良調整說明</>\n<img id=\"announcement_31_TW_CN\"/>\n<Text>親愛的偵探：</>\n<Text>為了向您帶來更好的遊戲體驗，製作團隊將持續對遊戲內出現的各類問題進行修復和調整。期間造成的不便，敬請偵探諒解。</>\n\n<Text>■ 12月14日更新內容</>\n<Text>I. 修正了在特定情況下，主線任務「重案追蹤」的劇情副本中會出現白畫面的問題。</>\n<Text>II. 修正了「角色」及「動機切換」介面中偵探名稱顯示異常的問題。</>\n<Text>III. 修正了在「臨河區」進行特定操作時，角色會掉出地圖的問題。</>\n<Text>IV. 修正了在「作戰典範」→「基礎訓練」的戰鬥教學過程中無法正常退出關卡的問題。</>\n<Text>V. 修正了「信件」系統中「領取全部」功能失效的問題。</>\n<Text>VI. 修正了獲得角色「咯噔隊長」或「古科」後，「事務所名片」中對應的角色肖像無法隨之解鎖的問題。</>\n<Text>VII. 修正了「角色」介面中「灰姑娘」的角色身分未正常顯示的問題。</>\n\n<Text>感謝偵探一直以來的關注和支持。</>\n<Text>《白銀之城》開發團隊</>"
-            },
-            {
-              "languageType": "id_ID",
-              "shortTitle": "Perbaikan dan Optimalisasi",
-              "noticeContent": "<Title1>Perbaikan dan Optimalisasi</>\n<img id=\"announcement_31_IN\"/>\n<Text>Dear Detektif:</>\n<Text>Demi memberikan pengalaman bermain yang lebih baik, tim pengembang akan terus memperbaiki dan menyesuaikan berbagai masalah yang ditemukan dalam game. Kami mohon maaf atas ketidaknyamanan yang ditimbulkan.</>\n\n<Text>■ Detail Pembaruan 14 Desember</>\n<Text>I. Memperbaiki masalah munculnya layar putih dalam domain Misi Utama \"Kasus Besar\" pada kondisi tertentu.</>\n<Text>II. Memperbaiki masalah nama Detektif yang tidak ditampilkan dengan normal pada layar \"karakter\" dan \"penggantian Motive\".</>\n<Text>III. Memperbaiki masalah karakter yang jatuh ke peta lain saat melakukan operasi tertentu di dalam area Riverside.</>\n<Text>IV. Memperbaiki masalah tidak bisa keluar dari stage saat mengikuti Tutorial Pertempuran di \"Pola Tempur\" - \"Pelatihan Dasar\".</>\n<Text>V. Memperbaiki masalah fitur \"Ambil Semua\" yang tidak berfungsi dalam sistem Mail.</>\n<Text>VI. Memperbaiki masalah potret karakter dalam Kartu Nama S.T.A.T.S yang tidak terbuka setelah memperoleh Captain Kaboom atau Gucia.</>\n<Text>VII. Memperbaiki masalah tampilan identitas karakter Cinderella yang tidak sesuai pada layar \"Karakter\".</>\n\n<Text>Terima kasih atas perhatian dan dukungan Detektif selama ini.</>\n<Text>Tim Proyek Silver Palace</>"
-            },
-            {
-              "languageType": "th_TH",
-              "shortTitle": "แจ้งการแก้ไขและปรับปรุง",
-              "noticeContent": "<Title1>แจ้งการแก้ไขและปรับปรุง</>\n<img id=\"announcement_31_TH\"/>\n<Text>เรียน คุณนักสืบที่รัก:</>\n<Text>เพื่อมอบประสบการณ์การเล่นที่ดียิ่งขึ้น ทีมงานจะดำเนินการแก้ไขและปรับปรุงปัญหาต่าง ๆ ภายในเกมอย่างต่อเนื่อง ขออภัยในความไม่สะดวกที่เกิดขึ้นระหว่างดำเนินการ</>\n\n<Text>■ เนื้อหาการอัปเดต วันที่ 14 ธันวาคม</>\n<Text>I. แก้ไขปัญหาที่หน้าจอแสดงเป็นสีขาวในดันเจี้ยนเนื้อเรื่องของภารกิจหลัก \"ติดตามคดีใหญ่\" ภายใต้เงื่อนไขบางประการ</>\n<Text>II. แก้ไขปัญหาที่ชื่อนักสืบแสดงผิดปกติในหน้า \"ตัวละคร\" และหน้า \"สลับแรงจูงใจ\"</>\n<Text>III. แก้ไขปัญหาที่การดำเนินการบางอย่างในพื้นที่ \"โซน Riverside\" ทำให้ตัวละครตกออกนอกแผนที่</>\n<Text>IV. แก้ไขปัญหาที่ไม่สามารถออกจากด่านได้ตามปกติระหว่างการสอนต่อสู้ใน \"รูปแบบการต่อสู้\" - \"ฝึกฝนขั้นพื้นฐาน\"</>\n<Text>V. แก้ไขปัญหาที่ฟังก์ชัน \"รับทั้งหมด\" ในระบบ \"จดหมาย\" ไม่ทำงาน</>\n<Text>VI. แก้ไขปัญหาที่รูปโปรไฟล์ของตัวละครใน \"นามบัตรสำนักงานนักสืบ\" ไม่ปลดล็อกหลังจากได้รับตัวละคร \"หัวหน้าหน่วย Kaboom\" หรือ \"Gucia\"</>\n<Text>VII. แก้ไขปัญหาที่บทบาทตัวละครของ \"ซินเดอเรลลา\" ในหน้า \"ตัวละคร\" แสดงไม่ถูกต้อง</>\n\n<Text>ขอขอบคุณคุณนักสืบที่ติดตามและสนับสนุนเรามาโดยตลอด</>\n<Text>ทีมงาน Silver Palace</>"
-            },
-            {
-              "languageType": "de_DE",
-              "shortTitle": "Hinweise zu Fehlerbehebungen und Optimierungen",
-              "noticeContent": "<Title1>Hinweise zu Fehlerbehebungen und Optimierungen</>\n<img id=\"announcement_31_DE\"/>\n<Text>Liebe Detektive,</>\n<Text>um Ihnen ein besseres Spielerlebnis zu bieten, wird das Entwicklerteam auftretende Probleme im Spiel weiterhin beheben und entsprechende Anpassungen vornehmen. Wir bitten um Verständnis für die dadurch entstehenden Unannehmlichkeiten.</>\n\n<Text>■ Details zum Update vom 14.12.</>\n<Text>I. Ein Fehler wurde behoben, durch den der Bildschirm in der Story-Domäne der Hauptquest „Schwere Fälle“ unter bestimmten Umständen weiß wurde.</>\n<Text>II. Ein Fehler wurde behoben, durch den der Name des Detektivs in den Menüs „Charakter“ und „Motiv wechseln“ falsch angezeigt wurde.</>\n<Text>III. Ein Fehler im Uferquartier wurde behoben, durch den Charaktere bei bestimmten Aktionen aus der Karte fallen konnten.</>\n<Text>IV. Ein Fehler unter „Kampfansätze > Grundtraining“ wurde behoben, durch den Spieler das Level während des Kampf-Tutorials nicht wie vorgesehen verlassen konnten.</>\n<Text>V. Ein Fehler wurde behoben, durch den die Funktion „Alles erhalten“ im Postfach nicht mehr genutzt werden konnte.</>\n<Text>VI. Ein Fehler wurde behoben, durch den beim Erhalt von Kapitänin Kaboom oder Gucia das jeweilige Porträt auf der S.T.A.T.S.-Visitenkarte nicht freigeschaltet wurde.</>\n<Text>VII. Ein Fehler wurde behoben, durch den Cinderellas Charakteridentität im Menü „Charakter“ nicht korrekt angezeigt wurde.</>\n\n<Text>Vielen Dank für Ihre anhaltende Aufmerksamkeit und Unterstützung.</>\n<Text>Ihr Silver-Palace-Team</>"
-            },
-            {
-              "languageType": "fr_FR",
-              "shortTitle": "Correctifs et améliorations",
-              "noticeContent": "<Title1>Correctifs et améliorations</>\n<img id=\"announcement_31_FR\"/>\n<Text>Détective,</>\n<Text>Nous continuerons à corriger les problèmes rencontrés dans le jeu et à effectuer des ajustements pour améliorer votre expérience. Merci de votre compréhension pour la gêne occasionnée pendant ces interventions.</>\n\n<Text>■ Contenu de la mise à jour du 14/12</>\n<Text>I. Correction d'un problème qui pouvait entraîner l'apparition d'un écran blanc dans le domaine narratif de la quête des Affaires principales dans certaines circonstances.</>\n<Text>II. Correction d'un problème d'affichage du nom du détective dans les interfaces Personnage et Changer de Mobile.</>\n<Text>III. Correction d'un problème qui pouvait faire tomber les personnages hors de la carte lors de certaines actions dans le quartier des Rives.</>\n<Text>IV. Correction d'un problème qui empêchait les joueurs de quitter correctement le niveau pendant le tutoriel de combat dans Stratégies de combat > Entraînement basique.</>\n<Text>V. Correction d'un problème qui empêchait la fonction Récupérer tout de la messagerie de fonctionner.</>\n<Text>VI. Correction d'un problème qui empêchait de débloquer le portrait de Capitaine Kaboom ou de Gucia sur la carte de visite de l'agence STATS lors de l'obtention du personnage correspondant.</>\n<Text>VII. Correction d'un problème d'affichage de l'identité de Cendrillon dans l'interface Personnage.</>\n\n<Text>Merci de votre soutien et de l'intérêt que vous portez au jeu.</>\n<Text>L'équipe de Silver Palace</>"
-            },
-            {
-              "languageType": "es_LA",
-              "shortTitle": "Correcciones y optimizaciones",
-              "noticeContent": "<Title1>Correcciones y optimizaciones</>\n<img id=\"announcement_31_ES\"/>\n<Text>Saludos, detective:</>\n<Text>Para mejorar la experiencia de juego, los desarrolladores seguirán trabajando para corregir y solucionar los distintos problemas que se presenten. Lamentamos las molestias que esto pueda ocasionar y les agradecemos su comprensión, detectives.</>\n\n<Text>■ Detalles de la actualización del 14/12</>\n<Text>I. Se corrigió un problema que, en determinadas circunstancias, hacía que apareciera una pantalla blanca en el dominio narrativo de la misión principal \"Caso importante\".</>\n<Text>II. Se corrigió un problema que provocaba que el nombre de tu detective se mostrara incorrectamente en las interfaces \"Personaje\" y \"Cambiar motivo\".</>\n<Text>III. Se corrigió un problema que hacía que los personajes pudieran caer fuera del mapa al realizar ciertas acciones en el Distrito Ribereño.</>\n<Text>IV. Se corrigió un problema en Estrategias de combate > Entrenamiento básico que impedía salir de la fase con normalidad durante el tutorial de combate.</>\n<Text>V. Se corrigió un problema que impedía el funcionamiento de la opción Reclamar todo del sistema de correo.</>\n<Text>VI. Se corrigió un problema por el que, al obtener a los personajes Capitana Kabún o Gucia, no se desbloqueaban sus retratos correspondientes en la Tarjeta de presentación de R. A. S. T. R. O.</>\n<Text>VII. Se corrigió un problema que impedía que la identidad de personaje de Cenicienta se mostrara correctamente en la interfaz de personajes.</>\n\n<Text>Gracias por tu constante apoyo.</>\n<Text>Equipo del proyecto de Silver Palace</>"
-            },
-            {
-              "languageType": "pt_BR",
-              "shortTitle": "Correções e otimizações",
-              "noticeContent": "<Title1>Correções e otimizações</>\n<img id=\"announcement_31_PT\"/>\n<Text>Olá, Detetive,</>\n<Text>Para oferecer uma experiência de jogo melhor, a equipe de desenvolvimento continuará corrigindo problemas e realizando ajustes no jogo. Pedimos desculpas por qualquer transtorno e agradecemos a compreensão, Detetives.</>\n\n<Text>■ 12/14 Update Details</>\n<Text>I. Fixed an issue that caused a white screen to appear in the story domain for the main quest \"Major Case\" under certain circumstances.</>\n<Text>II. Fixed an issue that caused the Detective's name to display incorrectly in the \"Character\" and \"Switch Motive\" interfaces.</>\n<Text>III. Fixed an issue in Riverside where certain actions could cause characters to fall out of the map.</>\n<Text>IV. Fixed an issue in Combat Approaches > Basic Training that prevented players from exiting the stage properly during the combat tutorial.</>\n<Text>V. Fixed an issue that caused the Claim All function in the Mail system to stop working.</>\n<Text>VI. Fixed an issue where obtaining the characters Captain Kaboom or Gucia did not unlock their corresponding portraits on the S.T.A.T.S Business Card.</>\n<Text>VII. Fixed an issue where Cinderella's Character Identity was not displayed correctly in the Character interface.</>\n\n<Text>Agradecemos seu apoio contínuo.</>\n<Text>Equipe de Desenvolvimento do Silver Palace</>"
-            },
-            {
-              "languageType": "ru_RU",
-              "shortTitle": "Исправления и улучшения",
-              "noticeContent": "<Title1>Исправления и улучшения</>\n<img id=\"announcement_31_RU\"/>\n<Text>Уважаемый Детектив!</>\n<Text>Чтобы сделать игру ещё лучше, разработчики продолжат исправлять возникающие проблемы и вносить необходимые изменения. Детективы, приносим извинения за возможные неудобства и благодарим за понимание.</>\n\n<Text>■ Сведения об обновлении 14 декабря</>\n<Text>I. Исправлена ошибка, из-за которой при определенных обстоятельствах в сюжетной области основного задания «Крупное дело» появлялся белый экран.</>\n<Text>II. Исправлена ошибка, из-за которой имя детектива неправильно отображалось в интерфейсах персонажа и смены мотива.</>\n<Text>III. Исправлена ошибка в Риверсайде, из-за которой при некоторых действиях персонажи могли выпасть за пределы карты.</>\n<Text>IV. Исправлена ошибка в разделе «Боевая тактика > Обычная тренировка», из-за которой во время обучения бою игроки не могли корректно покинуть этап.</>\n<Text>V. Исправлена ошибка, из-за которой в почте переставала работать функция «Получить все».</>\n<Text>VI. Исправлена ошибка, из-за которой после получения капитана Бабах или Гучи не открывались соответствующие портреты в визитке СТАТС.</>\n<Text>VII. Исправлена ошибка, из-за которой для Золушки неправильно отображался раздел «Основные данные» в интерфейсе персонажа.</>\n\n<Text>Благодарим за постоянную поддержку.</>\n<Text>Команда Silver Palace</>"
-            }
-          ],
-          "noticeType": 1,
-          "noticeTimerType": 1,
-          "pushTime": 1797268238988,
-          "endTimeType": 2,
-          "endTime": 1800828000000,
-          "loginForcePopup": 0,
-          "noticeStatus": 0,
-          "isDelete": 0,
-          "createTime": 1797254945210,
-          "updateTime": 1797268239490,
-          "priority": 8,
-          "redDotPush": false
-        },
-        {
           "noticeId": 576,
           "contentList": [
             {
@@ -936,9 +859,86 @@
           "updateTime": 1797268250759,
           "priority": 8,
           "redDotPush": false
+        },
+        {
+          "noticeId": 577,
+          "contentList": [
+            {
+              "languageType": "zh_CN",
+              "shortTitle": "修复与优化说明",
+              "noticeContent": "<Title1>修复与优化说明</>\n<img id=\"announcement_31_CN\"/>\n<Text>亲爱的侦探：</>\n<Text>为了给您带来更好的游戏体验，项目组将持续对游戏内出现的各类问题进行修复和调整。感谢侦探的理解与支持。</>\n\n<Text>■12月14日更新内容</>\n<Text>I. 修复了特定情况下，主线任务「重案追踪」剧情副本中出现白屏现象的问题。</>\n<Text>II. 修复了「角色」界面及「动机切换」界面内，侦探名称显示异常的问题。</>\n<Text>III. 修复了「临河区」区域内，特定操作会导致角色异常掉落至地图外的问题。</>\n<Text>IV. 修复了「作战范式」-「基础训练」内，战斗教学过程中无法正常退出关卡的问题。</>\n<Text>V. 修复了「邮件」系统内，「领取全部」功能失效的问题。\n<Text>VI. 修复了获得角色「咯噔队长」或「古科」后，未解锁「事务所名片」内对应角色肖像的问题。\n<Text>VII. 修复了「角色」界面内，角色身份「灰姑娘」未正常显示的问题。</>\n\n<Text>感谢侦探一直以来的关注和支持。</>\n<Text>《白银之城》项目组</>"
+            },
+            {
+              "languageType": "en_US",
+              "shortTitle": "Fixes and Optimizations",
+              "noticeContent": "<Title1>Fixes and Optimizations</>\n<img id=\"announcement_31_EN\"/>\n<Text>Dear Detective,</>\n<Text>To provide you with a better gaming experience, the developers will continue to fix and adjust various issues encountered in the game. We apologize for any inconvenience this may cause and thank you for your understanding, Detectives.</>\n\n<Text>■ 12/14 Update Details</>\n<Text>I. Fixed an issue that caused a white screen to appear in the story domain for the main quest \"Major Case\" under certain circumstances.</>\n<Text>II. Fixed an issue that caused the Detective's name to display incorrectly in the \"Character\" and \"Switch Motive\" interfaces.</>\n<Text>III. Fixed an issue in Riverside where certain actions could cause characters to fall out of the map.</>\n<Text>IV. Fixed an issue in Combat Approaches > Basic Training that prevented players from exiting the stage properly during the combat tutorial.</>\n<Text>V. Fixed an issue that caused the Claim All function in the Mail system to stop working.</>\n<Text>VI. Fixed an issue where obtaining the characters Captain Kaboom or Gucia did not unlock their corresponding portraits on the S.T.A.T.S Business Card.</>\n<Text>VII. Fixed an issue where Cinderella's Character Identity was not displayed correctly in the Character interface.</>\n\n<Text>Thank you for your continued support.</>\n<Text>Silver Palace Project Team</>"
+            },
+            {
+              "languageType": "ja_JP",
+              "shortTitle": "修正・改善のお知らせ",
+              "noticeContent": "<Title1>修正・改善のお知らせ</>\n<img id=\"announcement_31_JP\"/>\n<Text>ご利用いただきありがとうございます。</>\n<Text>より快適にゲームをお楽しみいただくため、ゲーム内で発生している各種不具合の修正および改善を随時進めてまいります。ご不便をおかけしますが、ご理解のほどよろしくお願いいたします。</>\n\n<Text>■12月14日更新内容</>\n<Text>I. 特定の状況下で、メインストーリー「重大事件」のステージ内で画面が真っ白になる不具合を修正しました。</>\n<Text>II. 「キャラクター」画面および「モーティヴ切り替え」画面において、探偵の名前が正しく表示されない不具合を修正しました。</>\n<Text>III. 「リバーブロック」エリアにおいて、特定の操作を行うとキャラクターがマップ外に落下する不具合を修正しました。</>\n<Text>IV. 「作戦体系」-「基礎訓練」において、チュートリアル中にステージから正常に退出できない不具合を修正しました。</>\n<Text>V. 「メール」において、「すべて受け取る」機能が使用できない不具合を修正しました。</>\n<Text>VI. キャラクター「クランク隊長」または「グシア」を獲得した後、「事務所の名刺」に該当キャラクターのアイコンが解放されない不具合を修正しました。</>\n<Text>VII. 「キャラクター」画面において、「シンデレラ」のアイデンティティが正しく表示されない不具合を修正しました。</>\n\n<Text>日頃より『白銀の城』をご応援いただき、誠にありがとうございます。</>\n<Text>『白銀の城』開発チーム</>"
+            },
+            {
+              "languageType": "ko_KR",
+              "shortTitle": "수정사항 및 최적화 안내",
+              "noticeContent": "<Title1>수정사항 및 최적화 안내</>\n<img id=\"announcement_31_KR\"/>\n<Text>To. 탐정님,</>\n<Text>보다 나은 게임 체험을 제공하기 위해 제작팀은 게임 내 발생한 각종 문제에 대한 수정 및 조정을 지속적으로 진행할 예정입니다. 이로 인해 불편을 끼쳐 드려 죄송하며, 너른 양해 부탁드립니다.</>\n\n<Text>■ 12월 14일 업데이트 내용</>\n<Text>가. 특정 상황에서 메인 임무 「중대 사건」의 스토리 던전 진입 시 화면이 하얗게 표시되는 문제 수정.</>\n<Text>나. 「캐릭터」 및 「동기 교체」 화면에서 탐정 이름이 비정상적으로 표시되는 문제 수정.</>\n<Text>다. 「리버사이드구」에서 특정 조작 시 캐릭터가 맵 밖으로 떨어지는 문제 수정.</>\n<Text>라. 「전투 방식」-「기초 훈련」의 전투 튜토리얼 도중 스테이지에서 나갈 수 없는 문제 수정.</>\n<Text>마. 「우편」의 「모두 수령」 기능이 작동하지 않는 문제 수정.</>\n<Text>바. 「덜커덩 팀장」 또는 「구시아」 획득 후, 「사무소 명함」에서 해당하는 캐릭터의 초상화가 해제되지 않는 문제 수정.</>\n<Text>사. 「캐릭터」 화면에서 「신데렐라」의 신분이 정상적으로 표시되지 않는 문제 수정.</>\n\n<Text>탐정님께서 보내주신 관심과 성원에 감사드립니다.</>\n<Text><실버 팰리스> 운영팀</>"
+            },
+            {
+              "languageType": "zh_TW",
+              "shortTitle": "修復與改良調整說明",
+              "noticeContent": "<Title1>修復與改良調整說明</>\n<img id=\"announcement_31_TW_CN\"/>\n<Text>親愛的偵探：</>\n<Text>為了向您帶來更好的遊戲體驗，製作團隊將持續對遊戲內出現的各類問題進行修復和調整。期間造成的不便，敬請偵探諒解。</>\n\n<Text>■ 12月14日更新內容</>\n<Text>I. 修正了在特定情況下，主線任務「重案追蹤」的劇情副本中會出現白畫面的問題。</>\n<Text>II. 修正了「角色」及「動機切換」介面中偵探名稱顯示異常的問題。</>\n<Text>III. 修正了在「臨河區」進行特定操作時，角色會掉出地圖的問題。</>\n<Text>IV. 修正了在「作戰典範」→「基礎訓練」的戰鬥教學過程中無法正常退出關卡的問題。</>\n<Text>V. 修正了「信件」系統中「領取全部」功能失效的問題。</>\n<Text>VI. 修正了獲得角色「咯噔隊長」或「古科」後，「事務所名片」中對應的角色肖像無法隨之解鎖的問題。</>\n<Text>VII. 修正了「角色」介面中「灰姑娘」的角色身分未正常顯示的問題。</>\n\n<Text>感謝偵探一直以來的關注和支持。</>\n<Text>《白銀之城》開發團隊</>"
+            },
+            {
+              "languageType": "id_ID",
+              "shortTitle": "Perbaikan dan Optimalisasi",
+              "noticeContent": "<Title1>Perbaikan dan Optimalisasi</>\n<img id=\"announcement_31_IN\"/>\n<Text>Dear Detektif:</>\n<Text>Demi memberikan pengalaman bermain yang lebih baik, tim pengembang akan terus memperbaiki dan menyesuaikan berbagai masalah yang ditemukan dalam game. Kami mohon maaf atas ketidaknyamanan yang ditimbulkan.</>\n\n<Text>■ Detail Pembaruan 14 Desember</>\n<Text>I. Memperbaiki masalah munculnya layar putih dalam domain Misi Utama \"Kasus Besar\" pada kondisi tertentu.</>\n<Text>II. Memperbaiki masalah nama Detektif yang tidak ditampilkan dengan normal pada layar \"karakter\" dan \"penggantian Motive\".</>\n<Text>III. Memperbaiki masalah karakter yang jatuh ke peta lain saat melakukan operasi tertentu di dalam area Riverside.</>\n<Text>IV. Memperbaiki masalah tidak bisa keluar dari stage saat mengikuti Tutorial Pertempuran di \"Pola Tempur\" - \"Pelatihan Dasar\".</>\n<Text>V. Memperbaiki masalah fitur \"Ambil Semua\" yang tidak berfungsi dalam sistem Mail.</>\n<Text>VI. Memperbaiki masalah potret karakter dalam Kartu Nama S.T.A.T.S yang tidak terbuka setelah memperoleh Captain Kaboom atau Gucia.</>\n<Text>VII. Memperbaiki masalah tampilan identitas karakter Cinderella yang tidak sesuai pada layar \"Karakter\".</>\n\n<Text>Terima kasih atas perhatian dan dukungan Detektif selama ini.</>\n<Text>Tim Proyek Silver Palace</>"
+            },
+            {
+              "languageType": "th_TH",
+              "shortTitle": "แจ้งการแก้ไขและปรับปรุง",
+              "noticeContent": "<Title1>แจ้งการแก้ไขและปรับปรุง</>\n<img id=\"announcement_31_TH\"/>\n<Text>เรียน คุณนักสืบที่รัก:</>\n<Text>เพื่อมอบประสบการณ์การเล่นที่ดียิ่งขึ้น ทีมงานจะดำเนินการแก้ไขและปรับปรุงปัญหาต่าง ๆ ภายในเกมอย่างต่อเนื่อง ขออภัยในความไม่สะดวกที่เกิดขึ้นระหว่างดำเนินการ</>\n\n<Text>■ เนื้อหาการอัปเดต วันที่ 14 ธันวาคม</>\n<Text>I. แก้ไขปัญหาที่หน้าจอแสดงเป็นสีขาวในดันเจี้ยนเนื้อเรื่องของภารกิจหลัก \"ติดตามคดีใหญ่\" ภายใต้เงื่อนไขบางประการ</>\n<Text>II. แก้ไขปัญหาที่ชื่อนักสืบแสดงผิดปกติในหน้า \"ตัวละคร\" และหน้า \"สลับแรงจูงใจ\"</>\n<Text>III. แก้ไขปัญหาที่การดำเนินการบางอย่างในพื้นที่ \"โซน Riverside\" ทำให้ตัวละครตกออกนอกแผนที่</>\n<Text>IV. แก้ไขปัญหาที่ไม่สามารถออกจากด่านได้ตามปกติระหว่างการสอนต่อสู้ใน \"รูปแบบการต่อสู้\" - \"ฝึกฝนขั้นพื้นฐาน\"</>\n<Text>V. แก้ไขปัญหาที่ฟังก์ชัน \"รับทั้งหมด\" ในระบบ \"จดหมาย\" ไม่ทำงาน</>\n<Text>VI. แก้ไขปัญหาที่รูปโปรไฟล์ของตัวละครใน \"นามบัตรสำนักงานนักสืบ\" ไม่ปลดล็อกหลังจากได้รับตัวละคร \"หัวหน้าหน่วย Kaboom\" หรือ \"Gucia\"</>\n<Text>VII. แก้ไขปัญหาที่บทบาทตัวละครของ \"ซินเดอเรลลา\" ในหน้า \"ตัวละคร\" แสดงไม่ถูกต้อง</>\n\n<Text>ขอขอบคุณคุณนักสืบที่ติดตามและสนับสนุนเรามาโดยตลอด</>\n<Text>ทีมงาน Silver Palace</>"
+            },
+            {
+              "languageType": "de_DE",
+              "shortTitle": "Hinweise zu Fehlerbehebungen und Optimierungen",
+              "noticeContent": "<Title1>Hinweise zu Fehlerbehebungen und Optimierungen</>\n<img id=\"announcement_31_DE\"/>\n<Text>Liebe Detektive,</>\n<Text>um Ihnen ein besseres Spielerlebnis zu bieten, wird das Entwicklerteam auftretende Probleme im Spiel weiterhin beheben und entsprechende Anpassungen vornehmen. Wir bitten um Verständnis für die dadurch entstehenden Unannehmlichkeiten.</>\n\n<Text>■ Details zum Update vom 14.12.</>\n<Text>I. Ein Fehler wurde behoben, durch den der Bildschirm in der Story-Domäne der Hauptquest „Schwere Fälle“ unter bestimmten Umständen weiß wurde.</>\n<Text>II. Ein Fehler wurde behoben, durch den der Name des Detektivs in den Menüs „Charakter“ und „Motiv wechseln“ falsch angezeigt wurde.</>\n<Text>III. Ein Fehler im Uferquartier wurde behoben, durch den Charaktere bei bestimmten Aktionen aus der Karte fallen konnten.</>\n<Text>IV. Ein Fehler unter „Kampfansätze > Grundtraining“ wurde behoben, durch den Spieler das Level während des Kampf-Tutorials nicht wie vorgesehen verlassen konnten.</>\n<Text>V. Ein Fehler wurde behoben, durch den die Funktion „Alles erhalten“ im Postfach nicht mehr genutzt werden konnte.</>\n<Text>VI. Ein Fehler wurde behoben, durch den beim Erhalt von Kapitänin Kaboom oder Gucia das jeweilige Porträt auf der S.T.A.T.S.-Visitenkarte nicht freigeschaltet wurde.</>\n<Text>VII. Ein Fehler wurde behoben, durch den Cinderellas Charakteridentität im Menü „Charakter“ nicht korrekt angezeigt wurde.</>\n\n<Text>Vielen Dank für Ihre anhaltende Aufmerksamkeit und Unterstützung.</>\n<Text>Ihr Silver-Palace-Team</>"
+            },
+            {
+              "languageType": "fr_FR",
+              "shortTitle": "Correctifs et améliorations",
+              "noticeContent": "<Title1>Correctifs et améliorations</>\n<img id=\"announcement_31_FR\"/>\n<Text>Détective,</>\n<Text>Nous continuerons à corriger les problèmes rencontrés dans le jeu et à effectuer des ajustements pour améliorer votre expérience. Merci de votre compréhension pour la gêne occasionnée pendant ces interventions.</>\n\n<Text>■ Contenu de la mise à jour du 14/12</>\n<Text>I. Correction d'un problème qui pouvait entraîner l'apparition d'un écran blanc dans le domaine narratif de la quête des Affaires principales dans certaines circonstances.</>\n<Text>II. Correction d'un problème d'affichage du nom du détective dans les interfaces Personnage et Changer de Mobile.</>\n<Text>III. Correction d'un problème qui pouvait faire tomber les personnages hors de la carte lors de certaines actions dans le quartier des Rives.</>\n<Text>IV. Correction d'un problème qui empêchait les joueurs de quitter correctement le niveau pendant le tutoriel de combat dans Stratégies de combat > Entraînement basique.</>\n<Text>V. Correction d'un problème qui empêchait la fonction Récupérer tout de la messagerie de fonctionner.</>\n<Text>VI. Correction d'un problème qui empêchait de débloquer le portrait de Capitaine Kaboom ou de Gucia sur la carte de visite de l'agence STATS lors de l'obtention du personnage correspondant.</>\n<Text>VII. Correction d'un problème d'affichage de l'identité de Cendrillon dans l'interface Personnage.</>\n\n<Text>Merci de votre soutien et de l'intérêt que vous portez au jeu.</>\n<Text>L'équipe de Silver Palace</>"
+            },
+            {
+              "languageType": "es_LA",
+              "shortTitle": "Correcciones y optimizaciones",
+              "noticeContent": "<Title1>Correcciones y optimizaciones</>\n<img id=\"announcement_31_ES\"/>\n<Text>Saludos, detective:</>\n<Text>Para mejorar la experiencia de juego, los desarrolladores seguirán trabajando para corregir y solucionar los distintos problemas que se presenten. Lamentamos las molestias que esto pueda ocasionar y les agradecemos su comprensión, detectives.</>\n\n<Text>■ Detalles de la actualización del 14/12</>\n<Text>I. Se corrigió un problema que, en determinadas circunstancias, hacía que apareciera una pantalla blanca en el dominio narrativo de la misión principal \"Caso importante\".</>\n<Text>II. Se corrigió un problema que provocaba que el nombre de tu detective se mostrara incorrectamente en las interfaces \"Personaje\" y \"Cambiar motivo\".</>\n<Text>III. Se corrigió un problema que hacía que los personajes pudieran caer fuera del mapa al realizar ciertas acciones en el Distrito Ribereño.</>\n<Text>IV. Se corrigió un problema en Estrategias de combate > Entrenamiento básico que impedía salir de la fase con normalidad durante el tutorial de combate.</>\n<Text>V. Se corrigió un problema que impedía el funcionamiento de la opción Reclamar todo del sistema de correo.</>\n<Text>VI. Se corrigió un problema por el que, al obtener a los personajes Capitana Kabún o Gucia, no se desbloqueaban sus retratos correspondientes en la Tarjeta de presentación de R. A. S. T. R. O.</>\n<Text>VII. Se corrigió un problema que impedía que la identidad de personaje de Cenicienta se mostrara correctamente en la interfaz de personajes.</>\n\n<Text>Gracias por tu constante apoyo.</>\n<Text>Equipo del proyecto de Silver Palace</>"
+            },
+            {
+              "languageType": "pt_BR",
+              "shortTitle": "Correções e otimizações",
+              "noticeContent": "<Title1>Correções e otimizações</>\n<img id=\"announcement_31_PT\"/>\n<Text>Olá, Detetive,</>\n<Text>Para oferecer uma experiência de jogo melhor, a equipe de desenvolvimento continuará corrigindo problemas e realizando ajustes no jogo. Pedimos desculpas por qualquer transtorno e agradecemos a compreensão, Detetives.</>\n\n<Text>■ 12/14 Update Details</>\n<Text>I. Fixed an issue that caused a white screen to appear in the story domain for the main quest \"Major Case\" under certain circumstances.</>\n<Text>II. Fixed an issue that caused the Detective's name to display incorrectly in the \"Character\" and \"Switch Motive\" interfaces.</>\n<Text>III. Fixed an issue in Riverside where certain actions could cause characters to fall out of the map.</>\n<Text>IV. Fixed an issue in Combat Approaches > Basic Training that prevented players from exiting the stage properly during the combat tutorial.</>\n<Text>V. Fixed an issue that caused the Claim All function in the Mail system to stop working.</>\n<Text>VI. Fixed an issue where obtaining the characters Captain Kaboom or Gucia did not unlock their corresponding portraits on the S.T.A.T.S Business Card.</>\n<Text>VII. Fixed an issue where Cinderella's Character Identity was not displayed correctly in the Character interface.</>\n\n<Text>Agradecemos seu apoio contínuo.</>\n<Text>Equipe de Desenvolvimento do Silver Palace</>"
+            },
+            {
+              "languageType": "ru_RU",
+              "shortTitle": "Исправления и улучшения",
+              "noticeContent": "<Title1>Исправления и улучшения</>\n<img id=\"announcement_31_RU\"/>\n<Text>Уважаемый Детектив!</>\n<Text>Чтобы сделать игру ещё лучше, разработчики продолжат исправлять возникающие проблемы и вносить необходимые изменения. Детективы, приносим извинения за возможные неудобства и благодарим за понимание.</>\n\n<Text>■ Сведения об обновлении 14 декабря</>\n<Text>I. Исправлена ошибка, из-за которой при определенных обстоятельствах в сюжетной области основного задания «Крупное дело» появлялся белый экран.</>\n<Text>II. Исправлена ошибка, из-за которой имя детектива неправильно отображалось в интерфейсах персонажа и смены мотива.</>\n<Text>III. Исправлена ошибка в Риверсайде, из-за которой при некоторых действиях персонажи могли выпасть за пределы карты.</>\n<Text>IV. Исправлена ошибка в разделе «Боевая тактика > Обычная тренировка», из-за которой во время обучения бою игроки не могли корректно покинуть этап.</>\n<Text>V. Исправлена ошибка, из-за которой в почте переставала работать функция «Получить все».</>\n<Text>VI. Исправлена ошибка, из-за которой после получения капитана Бабах или Гучи не открывались соответствующие портреты в визитке СТАТС.</>\n<Text>VII. Исправлена ошибка, из-за которой для Золушки неправильно отображался раздел «Основные данные» в интерфейсе персонажа.</>\n\n<Text>Благодарим за постоянную поддержку.</>\n<Text>Команда Silver Palace</>"
+            }
+          ],
+          "noticeType": 1,
+          "noticeTimerType": 1,
+          "pushTime": 1797269285329,
+          "endTimeType": 2,
+          "endTime": 1800828000000,
+          "loginForcePopup": 0,
+          "noticeStatus": 0,
+          "isDelete": 0,
+          "createTime": 1797254945210,
+          "updateTime": 1797269285828,
+          "priority": 8,
+          "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2026-12-14T17:15:40.140+00:00"
+  "updatedAt": "2026-12-14T17:30:44.580+00:00"
 }
