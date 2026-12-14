@@ -1,31 +1,31 @@
 {
   "req": {
     "appId": "silver",
-    "clientIp": "169.254.0.1",
+    "clientIp": "127.0.0.1",
     "launchPlatform": "official",
-    "udid": "6e298d21f3b065d96467a9608d8a85773e37"
+    "udid": "00b5ee286d80b849cbf5dac7276cca5df64a"
   },
   "rsp": {
-    "templateVersion": "v20261211001",
-    "cdnPath": "https://sdk-static.elementagames.com/launch/template-v2-zip/template_v2_8_v20261211001_1797043291824.zip",
-    "zipMd5": "809c4e3e8e0776cf81220666871bb91e",
-    "serverCurrentTimeMs": 1797069130677,
-    "templateId": 8,
+    "templateVersion": "v20261214001",
+    "cdnPath": "https://sdk-static.elementagames.com/launch/template-v2-zip/template_v2_11_v20261214001_1797223005197.zip",
+    "zipMd5": "3d530e7c0f3d641f51f01b3519094eef",
+    "serverCurrentTimeMs": 1797231647623,
+    "templateId": 11,
     "appId": "silver",
     "launchPlatform": "official",
-    "parentTemplateVersion": "v20261210003",
+    "parentTemplateVersion": "v20261211001",
     "minClientVersion": "1.0.0",
-    "templateName": "境外12语启动器_最终_改通行证盲盒灰姑娘动机卡图和标题",
-    "templateDesc": "草稿模板 (复制自: 境外12语启动器) (复制自: 境外12语启动器_最终)",
+    "templateName": "境外12语启动器_15点发布充值入口",
+    "templateDesc": "草稿模板 (复制自: 境外12语启动器) (复制自: 境外12语启动器_最终) (复制自: 境外12语启动器_最终_改通行证盲盒灰姑娘动机卡图和标题)",
     "supportedLangs": "zh_CN,zh_TW,en_US,ja_JP,ko_KR,th_TH,fr_FR,de_DE,es_LA,ru_RU,pt_BR,id_ID",
-    "zipFileName": "template_v2_8_v20261211001_1797043291824.zip",
+    "zipFileName": "template_v2_11_v20261214001_1797223005197.zip",
     "templateStatus": 2,
-    "createUser": "weiyi.wang",
-    "createTime": 1796958779000,
-    "updateTime": 1797043365000,
+    "createUser": "yalin.song",
+    "createTime": 1797222958000,
+    "updateTime": 1797231612000,
     "deleted": 0,
-    "manifestJsonHash": "65f6f1774b49f153e7d0e7176fbde46c70024735aab61bbbb277d8e2fce7f302",
+    "manifestJsonHash": "8cd44db8c8dd3aa048e7893ab97c20e074c887bbdc67d8a532825eb3e0312a92",
     "enabledModules": null
   },
-  "updatedAt": "2026-12-12T18:52:10.682+09:00"
+  "updatedAt": "2026-12-14T07:00:47.658+00:00"
 }
