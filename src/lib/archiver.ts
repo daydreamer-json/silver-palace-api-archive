@@ -389,10 +389,22 @@ export class Archiver {
     }
     logger.info(`queryversionres-auth probe: ${pairs.map((pair) => `${pair.target.region}/${pair.plat}`).join(', ')}`);
     // Known version series differ per plat (verified 2026-12-15): Win64 uses
-    // 1.0.1.*, Android/IOS use 1.0.0.*. A full manifest is returned for any
-    // known or older series, so fall back to 1.0.0.0 when the current (Win64)
-    // version is unknown to the plat's backend.
-    const verCandidates = [...new Set([currentVersion, '1.0.0.0'])];
+    // 1.0.1.*, Android/IOS use 1.0.0.*. Try the versions known from
+    // getGameDataV7 history newest-first until a manifest comes back; within
+    // a known series any fourth segment hits (and unknown series always
+    // miss), so one probe per distinct series prefix is enough.
+    const knownVersions = await this.collectKnownBaseVersions(currentVersion, true);
+    const verCandidates: string[] = [];
+    const seenSeries = new Set<string>();
+    for (const ver of knownVersions) {
+      const series = ver.split('.').slice(0, 3).join('.');
+      if (!seenSeries.has(series)) {
+        seenSeries.add(series);
+        verCandidates.push(ver);
+      }
+    }
+    if (verCandidates.length === 0) verCandidates.push(currentVersion);
+    logger.info(`queryversionres-auth ver candidates: ${verCandidates.join(', ')}`);
     for (const { target, plat } of pairs) {
       try {
         let result: Awaited<ReturnType<GameApi['queryVersionResAuth']>> | undefined;
