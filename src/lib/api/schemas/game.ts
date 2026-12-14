@@ -48,3 +48,38 @@ export const QueryVersionResSchema = loose({
   Data: z.array(QueryVersionResEntrySchema).nullable().optional(),
 });
 export type QueryVersionRes = z.infer<typeof QueryVersionResSchema>;
+
+export const NoticeContentSchema = loose({
+  languageType: z.string().optional(),
+  shortTitle: z.string().optional(),
+  noticeContent: z.string().optional(),
+});
+export type NoticeContent = z.infer<typeof NoticeContentSchema>;
+
+export const NoticeEntrySchema = loose({
+  noticeId: z.number().optional(),
+  contentList: z.array(NoticeContentSchema).optional(),
+  noticeType: z.number().optional(),
+  noticeTimerType: z.number().optional(),
+  pushTime: z.number().optional(),
+  endTimeType: z.number().optional(),
+  endTime: z.number().optional(),
+  loginForcePopup: z.number().optional(),
+  noticeStatus: z.number().optional(),
+  isDelete: z.number().optional(),
+  createTime: z.number().optional(),
+  updateTime: z.number().optional(),
+  priority: z.number().optional(),
+  redDotPush: z.boolean().optional(),
+});
+export type NoticeEntry = z.infer<typeof NoticeEntrySchema>;
+
+export const NoticeSchema = loose({
+  code: z.number().optional(),
+  ret: loose({
+    data: z.array(NoticeEntrySchema).nullable().optional(),
+  })
+    .nullable()
+    .optional(),
+});
+export type Notice = z.infer<typeof NoticeSchema>;

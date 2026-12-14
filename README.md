@@ -22,6 +22,7 @@ The following APIs are currently being monitored.
   - `GET /1.0/Release/query_client_url`
   - `GET /1.0/Release/queryversionres` (hotupdate, unauthenticated probe)
   - `GET /1.0/Release/queryversionres` (hotupdate, authenticated full manifest; requires `config/config_auth.yaml`, see below)
+  - `GET /1.0/Release` on notice hosts (all locales, unfiltered by show position)
 - Raw
   - Game package manifests
   - Game package diff manifests

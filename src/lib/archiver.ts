@@ -48,6 +48,9 @@ const HOTUPDATE_TARGETS = [
   { area: 'ASIA', region: 'glb_release' },
   { area: 'CN', region: 'cn_release' },
 ] as const;
+// Notice hosts per area from query_client_url. The four overseas areas
+// currently share one backend/content, CN is a separate backend.
+const NOTICE_AREAS = ['ASIA', 'EU', 'NA', 'HMT', 'CN'] as const;
 
 function extractHotUpdateUrl(value: unknown, area: string): string | undefined {
   if (typeof value !== 'object' || value === null) return undefined;
@@ -63,6 +66,22 @@ function extractHotUpdateUrl(value: unknown, area: string): string | undefined {
   if (typeof areaUrls !== 'object' || areaUrls === null) return undefined;
   const hotUpdateUrl: unknown = (areaUrls as { HotUpdateUrl?: unknown }).HotUpdateUrl;
   return typeof hotUpdateUrl === 'string' && hotUpdateUrl !== '' ? hotUpdateUrl : undefined;
+}
+
+function extractAnnouncementUrl(value: unknown, area: string): string | undefined {
+  if (typeof value !== 'object' || value === null) return undefined;
+  const rsp: unknown = (value as { rsp?: unknown }).rsp;
+  if (typeof rsp !== 'object' || rsp === null) return undefined;
+  const data: unknown = (rsp as { Data?: unknown }).Data;
+  if (typeof data !== 'object' || data === null) return undefined;
+  const urls: unknown = (data as { urls?: unknown }).urls;
+  if (typeof urls !== 'object' || urls === null) return undefined;
+  const areaEntry: unknown = (urls as Record<string, unknown>)[area];
+  if (typeof areaEntry !== 'object' || areaEntry === null) return undefined;
+  const areaUrls: unknown = (areaEntry as { urls?: unknown }).urls;
+  if (typeof areaUrls !== 'object' || areaUrls === null) return undefined;
+  const announcementUrl: unknown = (areaUrls as { AnnouncementUrl?: unknown }).AnnouncementUrl;
+  return typeof announcementUrl === 'string' && announcementUrl !== '' ? announcementUrl : undefined;
 }
 
 function extractVersionCurrent(value: unknown): string | undefined {
@@ -149,6 +168,7 @@ export class Archiver {
     logger.info(`api/launchServer/v2/launch/getMainPackageManifestV7: wrote=${String(mainPackageSaved.wrote)}`);
 
     await this.archiveClientUrl(gameApi);
+    await this.archiveNotices(gameApi);
     await this.archiveHotUpdates(gameApi, gameData.rsp.version?.current);
     await this.archiveHotUpdatesAuth(gameApi, gameData.rsp.version?.current);
 
@@ -207,6 +227,61 @@ export class Archiver {
     } catch (error) {
       logger.warn(`query_client_url failed: ${error instanceof Error ? error.message : String(error)}`);
     }
+  }
+
+  // Archive the notice list per area. The endpoint is unauthenticated and
+  // deterministic, so saveSnapshot dedupe works as-is. language/showPosition
+  // are omitted by the API client (see NOTICE_PARAMS in api/game.ts).
+  private async archiveNotices(api: GameApi): Promise<void> {
+    const targets = await this.collectNoticeTargets();
+    if (targets.length === 0) {
+      logger.warn('notice skipped: no AnnouncementUrl found in query_client_url latest');
+      return;
+    }
+    for (const target of targets) {
+      try {
+        const result = await api.notice(target.baseUrl);
+        if (result.rsp.code !== 20000) {
+          logger.warn(`notice area=${target.area}: unexpected code ${String(result.rsp.code)}`);
+          continue;
+        }
+        const category = `api/game/notice/${target.area}`;
+        const saved = await saveSnapshot({
+          outputDir: this.options.outputDir,
+          category,
+          req: result.req,
+          rsp: result.rsp,
+        });
+        const notices = result.rsp.ret?.data?.length ?? 0;
+        logger.info(`${category}: wrote=${String(saved.wrote)} notices=${String(notices)}`);
+      } catch (error) {
+        logger.warn(`notice failed area=${target.area}: ${error instanceof Error ? error.message : String(error)}`);
+      }
+    }
+  }
+
+  private async collectNoticeTargets(): Promise<Array<{ area: string; baseUrl: string }>> {
+    const latestPath = path.join(this.options.outputDir, CLIENT_URL_CATEGORY, 'latest.json');
+    if (!(await Bun.file(latestPath).exists())) return [];
+    let latest: unknown;
+    try {
+      latest = (await Bun.file(latestPath).json()) as unknown;
+    } catch (error) {
+      logger.warn(
+        `failed to read query_client_url latest from ${latestPath}: ${error instanceof Error ? error.message : String(error)}`,
+      );
+      return [];
+    }
+    const targets: Array<{ area: string; baseUrl: string }> = [];
+    for (const area of NOTICE_AREAS) {
+      const baseUrl = extractAnnouncementUrl(latest, area);
+      if (baseUrl === undefined) {
+        logger.warn(`query_client_url latest has no AnnouncementUrl for area=${area}`);
+        continue;
+      }
+      targets.push({ area, baseUrl: baseUrl.replace(/\/+$/, '') });
+    }
+    return targets;
   }
 
   // Probe every known game version (from getGameDataV7 history + current) on both

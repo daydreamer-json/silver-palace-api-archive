@@ -28,6 +28,20 @@ export const REDACTED = '<REDACTED>';
 const CLIENT_URL_PATH = '/1.0/Release/query_client_url';
 const QUERY_VERSION_RES_PATH = '/1.0/Release/queryversionres';
 
+const NOTICE_PATH = '/1.0/Release';
+
+// Fuzz-verified (2026-12-15): areaType/channelFlag/platform are ignored by
+// the server; userPlatform must match exactly to include platform-targeted
+// notices. language and showPosition are intentionally omitted: without
+// language every locale's content is returned, and without showPosition the
+// full unfiltered notice set is returned.
+const NOTICE_PARAMS: Record<string, string> = {
+  areaType: '0',
+  userPlatform: 'windows_oversea_release',
+  channelFlag: 'official',
+  platform: 'Win64',
+};
+
 // branch/ver must match the game version in principle; fixed at 1.0 for now.
 const CLIENT_URL_PARAMS: Record<string, string> = {
   branch: '1.0',
@@ -76,6 +90,10 @@ export class GameApi {
       { ver: options.ver, env: 'Release', plat: options.plat, region: options.region },
       gameSchemas.QueryVersionResSchema,
     );
+  }
+
+  public notice(baseUrl: string): Promise<GameGetResult<gameSchemas.Notice>> {
+    return this.get(baseUrl, NOTICE_PATH, { ...NOTICE_PARAMS }, gameSchemas.NoticeSchema);
   }
 
   // Authenticated variant: returns the full hotupdate manifest (all versions'
