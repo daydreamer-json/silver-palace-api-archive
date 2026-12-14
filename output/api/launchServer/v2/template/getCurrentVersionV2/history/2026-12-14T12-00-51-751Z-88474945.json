@@ -1,0 +1,31 @@
+{
+  "req": {
+    "appId": "silver",
+    "clientIp": "127.0.0.1",
+    "launchPlatform": "official",
+    "udid": "00b5ee286d80b849cbf5dac7276cca5df64a"
+  },
+  "rsp": {
+    "templateVersion": "v20261214002",
+    "cdnPath": "https://sdk-static.elementagames.com/launch/template-v2-zip/template_v2_12_v20261214002_1797248940178.zip",
+    "zipMd5": "a9bf674bd8d4be91fa13b84d58dc7859",
+    "serverCurrentTimeMs": 1797249651711,
+    "templateId": 12,
+    "appId": "silver",
+    "launchPlatform": "official",
+    "parentTemplateVersion": "v20261214001",
+    "minClientVersion": "1.0.0",
+    "templateName": "境外12语启动器_追资源",
+    "templateDesc": "草稿模板 (复制自: 境外12语启动器) (复制自: 境外12语启动器_最终) (复制自: 境外12语启动器_最终_改通行证盲盒灰姑娘动机卡图和标题) (复制自: 境外12语启动器_15点发布充值入口)",
+    "supportedLangs": "zh_CN,zh_TW,en_US,ja_JP,ko_KR,th_TH,fr_FR,de_DE,es_LA,ru_RU,pt_BR,id_ID",
+    "zipFileName": "template_v2_12_v20261214002_1797248940178.zip",
+    "templateStatus": 2,
+    "createUser": "yalin.song",
+    "createTime": 1797248766000,
+    "updateTime": 1797249132000,
+    "deleted": 0,
+    "manifestJsonHash": "a45f4830ae02279b9a2875cfb974644a5fa1fbab9c8992e366a4f002f78adfc3",
+    "enabledModules": null
+  },
+  "updatedAt": "2026-12-14T12:00:51.748+00:00"
+}
