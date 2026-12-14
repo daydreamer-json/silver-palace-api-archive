@@ -388,24 +388,44 @@ export class Archiver {
       return;
     }
     logger.info(`queryversionres-auth probe: ${pairs.map((pair) => `${pair.target.region}/${pair.plat}`).join(', ')}`);
+    // Known version series differ per plat (verified 2026-12-15): Win64 uses
+    // 1.0.1.*, Android/IOS use 1.0.0.*. A full manifest is returned for any
+    // known or older series, so fall back to 1.0.0.0 when the current (Win64)
+    // version is unknown to the plat's backend.
+    const verCandidates = [...new Set([currentVersion, '1.0.0.0'])];
     for (const { target, plat } of pairs) {
       try {
-        const result = await api.queryVersionResAuth({
-          baseUrl: target.baseUrl,
-          region: target.region,
-          plat,
-          ver: currentVersion,
-          udid,
-          channelToken,
-          heiToken,
-        });
-        const data = result.rsp.Data;
-        if (result.rsp.ReqResult !== 'OK' || data === undefined || data === null || data.length === 0) {
+        let result: Awaited<ReturnType<GameApi['queryVersionResAuth']>> | undefined;
+        let hitVer: string | undefined;
+        for (const ver of verCandidates) {
+          const candidate = await api.queryVersionResAuth({
+            baseUrl: target.baseUrl,
+            region: target.region,
+            plat,
+            ver,
+            udid,
+            channelToken,
+            heiToken,
+          });
+          const candidateData = candidate.rsp.Data;
+          if (
+            candidate.rsp.ReqResult === 'OK' &&
+            candidateData !== undefined &&
+            candidateData !== null &&
+            candidateData.length > 0
+          ) {
+            result = candidate;
+            hitVer = ver;
+            break;
+          }
+        }
+        if (result === undefined || hitVer === undefined) {
           logger.info(
-            `queryversionres-auth region=${target.region} plat=${plat} ver=${currentVersion}: no manifest (ReqResult=${result.rsp.ReqResult ?? ''})`,
+            `queryversionres-auth region=${target.region} plat=${plat}: no manifest (tried ver=${verCandidates.join(',')})`,
           );
           continue;
         }
+        const data = result.rsp.Data ?? [];
         // Ext carries the account's sdkUid ("userid:<sdkUid>"); never archive it.
         if (typeof result.rsp.Ext === 'string') {
           result.rsp.Ext = result.rsp.Ext.replace(/^userid:.*$/, `userid:${REDACTED}`);
@@ -417,7 +437,7 @@ export class Archiver {
           req: result.req,
           rsp: result.rsp,
         });
-        logger.info(`${category}: wrote=${String(saved.wrote)} manifestVer=${data[0]?.ver ?? ''}`);
+        logger.info(`${category}: wrote=${String(saved.wrote)} manifestVer=${data[0]?.ver ?? ''} reqVer=${hitVer}`);
       } catch (error) {
         logger.warn(
           `queryversionres-auth failed region=${target.region} plat=${plat}: ${error instanceof Error ? error.message : String(error)}`,
