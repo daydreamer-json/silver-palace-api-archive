@@ -15,7 +15,6 @@
       "configured": true,
       "audit": false,
       "ea": false,
-      "area": "NA",
       "region": "glb_release",
       "urls": {
         "ASIA": {
@@ -91,5 +90,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-14T17:00:53.319+00:00"
+  "updatedAt": "2026-12-15T02:20:00.127+09:00"
 }
