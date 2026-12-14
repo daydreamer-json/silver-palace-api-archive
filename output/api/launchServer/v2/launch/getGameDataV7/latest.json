@@ -51,8 +51,17 @@
       "https://sdk-static.elementagames.com": false,
       "https://p7m2vn8h.elementagames.com": false
     },
-    "launchGameParams": null,
+    "launchGameParams": {
+      "oneTimeLaunchParams": {
+        "launchParams": ["--reset-cache", "--first-run"],
+        "updateTime": 1790754853763
+      },
+      "persistentLaunchParams": {
+        "launchParams": ["--enable-metrics", "--log-level=info"],
+        "updateTime": 1790754676768
+      }
+    },
     "identityCheckCode": 0
   },
-  "updatedAt": "2026-12-13T04:35:45.718+00:00"
+  "updatedAt": "2026-12-13T11:03:37.041+09:00"
 }
