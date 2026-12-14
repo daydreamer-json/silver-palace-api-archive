@@ -13981,9 +13981,7 @@
             "version": "1.0.0.1",
             "size": 922,
             "full_md5": "c7d7150f497c2f7ad619dc5d19e79089",
-            "paks": [
-              "pakchunk0-project-iosclient_0_p.pak"
-            ]
+            "paks": ["pakchunk0-project-iosclient_0_p.pak"]
           },
           {
             "zip_name": "BaseSpecial-1.0.0.10-001.zip",
@@ -14028,9 +14026,7 @@
             "version": "1.0.0.10",
             "size": 57546452,
             "full_md5": "3034928194a66405f2e89436850ab8bd",
-            "paks": [
-              "pakchunk500-shaderbytecode-iosclient.pak"
-            ]
+            "paks": ["pakchunk500-shaderbytecode-iosclient.pak"]
           },
           {
             "zip_name": "BaseSpecial-1.0.0.11-001.zip",
@@ -14346,9 +14342,7 @@
             "version": "1.0.0.10",
             "size": 2356346,
             "full_md5": "9fa97401244da5e0b469789cfe3f8e28",
-            "paks": [
-              "pakchunk0_scriptrelease-iosclient_1_P.pak"
-            ]
+            "paks": ["pakchunk0_scriptrelease-iosclient_1_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.10-Script_Release-002.zip",
@@ -14356,9 +14350,7 @@
             "version": "1.0.0.10",
             "size": 119826,
             "full_md5": "f0ed3238925434cda85f2fbdc251ec5c",
-            "paks": [
-              "pakchunk0-base-scriptrelease-iosclient_1_p.pak"
-            ]
+            "paks": ["pakchunk0-base-scriptrelease-iosclient_1_p.pak"]
           },
           {
             "zip_name": "Base-1.0.0.12-Script_Release-001.zip",
@@ -14366,9 +14358,7 @@
             "version": "1.0.0.12",
             "size": 39141,
             "full_md5": "b02abc64703fe83e4d39c429acdc4672",
-            "paks": [
-              "pakchunk0_scriptrelease-iosclient_3_P.pak"
-            ]
+            "paks": ["pakchunk0_scriptrelease-iosclient_3_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.13-Script_Release-001.zip",
@@ -14376,9 +14366,7 @@
             "version": "1.0.0.13",
             "size": 177286,
             "full_md5": "b1ad2bab89364fe9f8bbeda04c6dbf40",
-            "paks": [
-              "pakchunk0_scriptrelease-iosclient_4_P.pak"
-            ]
+            "paks": ["pakchunk0_scriptrelease-iosclient_4_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.13-Script_Release-002.zip",
@@ -14386,9 +14374,7 @@
             "version": "1.0.0.13",
             "size": 8052,
             "full_md5": "432951eb06f97e351a5129215e5ff3b4",
-            "paks": [
-              "pakchunk0-base-scriptrelease-iosclient_4_p.pak"
-            ]
+            "paks": ["pakchunk0-base-scriptrelease-iosclient_4_p.pak"]
           },
           {
             "zip_name": "Base-1.0.0.14-Script_Release-001.zip",
@@ -14396,9 +14382,7 @@
             "version": "1.0.0.14",
             "size": 97527,
             "full_md5": "6a214b99839ce24474a9110cdd7f23bb",
-            "paks": [
-              "pakchunk0_scriptrelease-iosclient_5_P.pak"
-            ]
+            "paks": ["pakchunk0_scriptrelease-iosclient_5_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.17-Script_Release-001.zip",
@@ -14406,9 +14390,7 @@
             "version": "1.0.0.17",
             "size": 740946,
             "full_md5": "bbfbbca97a328e37c011265be29a8e15",
-            "paks": [
-              "pakchunk0_scriptrelease-iosclient_7_P.pak"
-            ]
+            "paks": ["pakchunk0_scriptrelease-iosclient_7_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.17-Script_Release-002.zip",
@@ -14416,9 +14398,7 @@
             "version": "1.0.0.17",
             "size": 96289,
             "full_md5": "26a83d8086a69e6eb7463a5c3ff8fbd5",
-            "paks": [
-              "pakchunk0-base-scriptrelease-iosclient_7_p.pak"
-            ]
+            "paks": ["pakchunk0-base-scriptrelease-iosclient_7_p.pak"]
           },
           {
             "zip_name": "Base-1.0.0.20-Script_Release-001.zip",
@@ -14426,9 +14406,7 @@
             "version": "1.0.0.20",
             "size": 493990,
             "full_md5": "947e42141721f0e6cf73a346412e97a7",
-            "paks": [
-              "pakchunk0_scriptrelease-iosclient_8_P.pak"
-            ]
+            "paks": ["pakchunk0_scriptrelease-iosclient_8_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.20-Script_Release-002.zip",
@@ -14436,9 +14414,7 @@
             "version": "1.0.0.20",
             "size": 11165,
             "full_md5": "3b8e30cbbe1d6c4e4ebc26b8f58fc5ee",
-            "paks": [
-              "pakchunk0-base-scriptrelease-iosclient_8_p.pak"
-            ]
+            "paks": ["pakchunk0-base-scriptrelease-iosclient_8_p.pak"]
           },
           {
             "zip_name": "Base-1.0.0.21-Script_Release-001.zip",
@@ -14446,9 +14422,7 @@
             "version": "1.0.0.21",
             "size": 77717,
             "full_md5": "76362532698fd739b319c29fb247f721",
-            "paks": [
-              "pakchunk0_scriptrelease-iosclient_9_P.pak"
-            ]
+            "paks": ["pakchunk0_scriptrelease-iosclient_9_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.21-Script_Release-002.zip",
@@ -14456,9 +14430,7 @@
             "version": "1.0.0.21",
             "size": 6852,
             "full_md5": "d4241c02547d6def01bc5c5448de6c99",
-            "paks": [
-              "pakchunk0-base-scriptrelease-iosclient_9_p.pak"
-            ]
+            "paks": ["pakchunk0-base-scriptrelease-iosclient_9_p.pak"]
           },
           {
             "zip_name": "Base-1.0.0.25-Script_Release-001.zip",
@@ -14466,9 +14438,7 @@
             "version": "1.0.0.25",
             "size": 17820,
             "full_md5": "9cb68f55c8bd5abb718575812df04df6",
-            "paks": [
-              "pakchunk0_scriptrelease-iosclient_13_P.pak"
-            ]
+            "paks": ["pakchunk0_scriptrelease-iosclient_13_P.pak"]
           },
           {
             "zip_name": "Audio-1.0.0.20-chinese-001.zip",

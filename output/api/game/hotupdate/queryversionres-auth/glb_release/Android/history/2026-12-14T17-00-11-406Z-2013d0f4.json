@@ -19,9 +19,7 @@
       {
         "ver": "1.0.0.25",
         "addr": "https://spcdnprod.silverpalacegame.com",
-        "addrs": [
-          "https://spcdnprod.silverpalacegame.com"
-        ],
+        "addrs": ["https://spcdnprod.silverpalacegame.com"],
         "enableAuth": false,
         "hot_update": true,
         "audit": false,
@@ -20163,9 +20161,7 @@
             "version": "1.0.0.1",
             "size": 940,
             "full_md5": "4542a35cae77a00a81df512312e43a01",
-            "paks": [
-              "pakchunk0-Project-Android_ASTCClient_0_P.pak"
-            ]
+            "paks": ["pakchunk0-Project-Android_ASTCClient_0_P.pak"]
           },
           {
             "zip_name": "BaseSpecial-1.0.0.1-Shader-001.zip",
@@ -20756,9 +20752,7 @@
             "version": "1.0.0.10",
             "size": 2356300,
             "full_md5": "d5ca5304f3b82922e420439d589b771d",
-            "paks": [
-              "pakchunk0_ScriptRelease-Android_ASTCClient_1_P.pak"
-            ]
+            "paks": ["pakchunk0_ScriptRelease-Android_ASTCClient_1_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.10-Script_Release-002.zip",
@@ -20766,9 +20760,7 @@
             "version": "1.0.0.10",
             "size": 119844,
             "full_md5": "48b4497797360d0f284a6e08f1a13805",
-            "paks": [
-              "pakchunk0-Base-ScriptRelease-Android_ASTCClient_1_P.pak"
-            ]
+            "paks": ["pakchunk0-Base-ScriptRelease-Android_ASTCClient_1_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.12-Script_Release-001.zip",
@@ -20776,9 +20768,7 @@
             "version": "1.0.0.12",
             "size": 39207,
             "full_md5": "8c6e3048668c1f55422dadec09bd0e07",
-            "paks": [
-              "pakchunk0_ScriptRelease-Android_ASTCClient_4_P.pak"
-            ]
+            "paks": ["pakchunk0_ScriptRelease-Android_ASTCClient_4_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.13-Script_Release-001.zip",
@@ -20786,9 +20776,7 @@
             "version": "1.0.0.13",
             "size": 177304,
             "full_md5": "02bd1f5bf5ed4345c923586ac455b430",
-            "paks": [
-              "pakchunk0_ScriptRelease-Android_ASTCClient_5_P.pak"
-            ]
+            "paks": ["pakchunk0_ScriptRelease-Android_ASTCClient_5_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.13-Script_Release-002.zip",
@@ -20796,9 +20784,7 @@
             "version": "1.0.0.13",
             "size": 8070,
             "full_md5": "1b94e49f4f8110915c13093ce72cb51a",
-            "paks": [
-              "pakchunk0-Base-ScriptRelease-Android_ASTCClient_5_P.pak"
-            ]
+            "paks": ["pakchunk0-Base-ScriptRelease-Android_ASTCClient_5_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.14-Script_Release-001.zip",
@@ -20806,9 +20792,7 @@
             "version": "1.0.0.14",
             "size": 97545,
             "full_md5": "57a76ed5a6d5809a0112e34ffa2fbf6f",
-            "paks": [
-              "pakchunk0_ScriptRelease-Android_ASTCClient_6_P.pak"
-            ]
+            "paks": ["pakchunk0_ScriptRelease-Android_ASTCClient_6_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.17-Script_Release-001.zip",
@@ -20816,9 +20800,7 @@
             "version": "1.0.0.17",
             "size": 740980,
             "full_md5": "535a758e18a3687bef8e6b51d68e0405",
-            "paks": [
-              "pakchunk0_ScriptRelease-Android_ASTCClient_8_P.pak"
-            ]
+            "paks": ["pakchunk0_ScriptRelease-Android_ASTCClient_8_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.17-Script_Release-002.zip",
@@ -20826,9 +20808,7 @@
             "version": "1.0.0.17",
             "size": 96307,
             "full_md5": "7508c183c6873c8a51fce18e066ddf94",
-            "paks": [
-              "pakchunk0-Base-ScriptRelease-Android_ASTCClient_8_P.pak"
-            ]
+            "paks": ["pakchunk0-Base-ScriptRelease-Android_ASTCClient_8_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.20-Script_Release-001.zip",
@@ -20836,9 +20816,7 @@
             "version": "1.0.0.20",
             "size": 494040,
             "full_md5": "9c31d5a08b144c3ed2f010239100461d",
-            "paks": [
-              "pakchunk0_ScriptRelease-Android_ASTCClient_9_P.pak"
-            ]
+            "paks": ["pakchunk0_ScriptRelease-Android_ASTCClient_9_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.20-Script_Release-002.zip",
@@ -20846,9 +20824,7 @@
             "version": "1.0.0.20",
             "size": 11183,
             "full_md5": "d7a27392d955247dfc452b303139b50a",
-            "paks": [
-              "pakchunk0-Base-ScriptRelease-Android_ASTCClient_9_P.pak"
-            ]
+            "paks": ["pakchunk0-Base-ScriptRelease-Android_ASTCClient_9_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.21-Script_Release-001.zip",
@@ -20856,9 +20832,7 @@
             "version": "1.0.0.21",
             "size": 77737,
             "full_md5": "adb9c6f0492afe5784310a2b40e2abaa",
-            "paks": [
-              "pakchunk0_ScriptRelease-Android_ASTCClient_10_P.pak"
-            ]
+            "paks": ["pakchunk0_ScriptRelease-Android_ASTCClient_10_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.21-Script_Release-002.zip",
@@ -20866,9 +20840,7 @@
             "version": "1.0.0.21",
             "size": 6872,
             "full_md5": "9b70472fd65e1ef224052fc9a9b22533",
-            "paks": [
-              "pakchunk0-Base-ScriptRelease-Android_ASTCClient_10_P.pak"
-            ]
+            "paks": ["pakchunk0-Base-ScriptRelease-Android_ASTCClient_10_P.pak"]
           },
           {
             "zip_name": "Base-1.0.0.25-Script_Release-001.zip",
@@ -20876,9 +20848,7 @@
             "version": "1.0.0.25",
             "size": 17838,
             "full_md5": "d40420dba830515fde74cf0f1b55ee6c",
-            "paks": [
-              "pakchunk0_ScriptRelease-Android_ASTCClient_13_P.pak"
-            ]
+            "paks": ["pakchunk0_ScriptRelease-Android_ASTCClient_13_P.pak"]
           },
           {
             "zip_name": "Text-1.0.0.20-001.zip",
