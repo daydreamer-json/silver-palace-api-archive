@@ -1,0 +1,31 @@
+{
+  "req": {
+    "appId": "silver",
+    "clientIp": "127.0.0.1",
+    "launchPlatform": "official",
+    "udid": "<REDACTED>"
+  },
+  "rsp": {
+    "templateVersion": "v20261216001",
+    "cdnPath": "https://sdk-static.elementagames.com/launch/template-v2-zip/template_v2_15_v20261216001_1797420533112.zip",
+    "zipMd5": "5a6278dac7932fc9d02f21771e744025",
+    "serverCurrentTimeMs": 1797421231492,
+    "templateId": 15,
+    "appId": "silver",
+    "launchPlatform": "official",
+    "parentTemplateVersion": "v20261214002",
+    "minClientVersion": "1.0.0",
+    "templateName": "境外12语启动器_追资源_稳定剂",
+    "templateDesc": "草稿模板 (复制自: 境外12语启动器) (复制自: 境外12语启动器_最终) (复制自: 境外12语启动器_最终_改通行证盲盒灰姑娘动机卡图和标题) (复制自: 境外12语启动器_15点发布充值入口) (复制自: 境外12语启动器_追资源)",
+    "supportedLangs": "zh_CN,zh_TW,en_US,ja_JP,ko_KR,th_TH,fr_FR,de_DE,es_LA,ru_RU,pt_BR,id_ID",
+    "zipFileName": "template_v2_15_v20261216001_1797420533112.zip",
+    "templateStatus": 2,
+    "createUser": "weiyi.wang",
+    "createTime": 1797420074000,
+    "updateTime": 1797421030000,
+    "deleted": 0,
+    "manifestJsonHash": "f9c6e73bb8b3a4ce9ca8d7d963d640cc894f25a78fffb4d3320e3047fc723999",
+    "enabledModules": null
+  },
+  "updatedAt": "2026-12-16T11:40:31.519+00:00"
+}
