@@ -892,9 +892,31 @@
           "updateTime": 1797433108051,
           "priority": 5,
           "redDotPush": false
+        },
+        {
+          "noticeId": 578,
+          "contentList": [
+            {
+              "languageType": "zh_CN",
+              "shortTitle": "违规账号处罚公示",
+              "noticeContent": "<Title1> 违规账号处罚公示</>\n<img id=\"announcement_42_CN\"/>\n<img id=\"Line\"/>\n\n<Text> 亲爱的侦探：</>\n<Text>感谢您对《白银之城》的关注与支持。为了保障各位侦探的利益与账号信息安全，维护公平的游戏环境，《白银之城》项目组一直致力于打击破坏游戏公平性的行为。</>\n\n<Text>近期，我们监测到部分账号存在使用非法第三方软件（外挂）、利用及传播游戏内漏洞严重影响游戏公平性的行为，我们将视违规严重程度及违规次数，采取包括但不限于异常道具回收、账号限时封禁、账号永久封禁等处罚措施。 </>\n\n<Text>本次处罚账号列表如下：</>\n<hyperlink href=\"https://fcupload.happyelements.com/uploads/file/20261216/268fe8028002e9e97475645f36e90613.pdf\">违规账号一览-2026/12/16</>\n<hyperlink href=\"https://fcupload.happyelements.com/uploads/file/20261215/22771f3342fa6861227a25263be4beac.pdf\">违规账号一览-2026/12/14</>\n\n<Text>请侦探共同维护良好的游戏环境、拒绝账号交易、远离非法第三方软件，避免造成游戏账号及个人财产的损失。对于任何破坏游戏公平性的行为，我们将持续监测、严厉打击，并保留追究法律责任的权利。</>"
+            }
+          ],
+          "noticeType": 1,
+          "noticeTimerType": 2,
+          "pushTime": 1797435000000,
+          "endTimeType": 1,
+          "endTime": 0,
+          "loginForcePopup": 0,
+          "noticeStatus": 0,
+          "isDelete": 0,
+          "createTime": 1797265000264,
+          "updateTime": 1797434659241,
+          "priority": 0,
+          "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2026-12-16T15:25:54.230+00:00"
+  "updatedAt": "2026-12-16T15:30:48.336+00:00"
 }
