@@ -641,28 +641,6 @@
           "showPositions": [2]
         },
         {
-          "noticeId": 575,
-          "contentList": [
-            {
-              "languageType": "zh_CN",
-              "shortTitle": "游戏充值问题修复说明",
-              "noticeContent": "<Title1>游戏充值问题修复说明</>\n<img id=\"announcement_44_CN\"/>\n<Text>亲爱的侦探：</>\n\n<Text>2026/12/14 10:00 - 10:40（UTC+8）期间，由于网络波动，导致出现了以下问题。</>\n<Text> · 充值到账延迟</>\n<Text> · 充值未到账</>\n<Text> · 充值页面显示异常</>\n\n<Text>项目组已于2026/12/14 11:05（UTC+8）修复了相关问题。此前已支付未到账的订单正在陆续补发中，遇到充值未到账问题的侦探请耐心等待道具发货。</>\n\n<Text>若您的订单超过24小时仍未到账，您可以通过游戏内主菜单中的 -「设置」-「账户」-「联系客服」-「前往」按钮进入客服帮助中心提交反馈，或通过客服邮箱（silverpalace_kf@happyelements.com）联系我们，我们会在五个工作日内处理您的订单。</>\n\n<Text>对于此次给侦探带来的不便，我们深表歉意。感谢侦探的耐心等待和谅解。</>\n\n<Text>《白银之城》项目组</>"
-            }
-          ],
-          "noticeType": 2,
-          "noticeTimerType": 1,
-          "pushTime": 1797219010271,
-          "endTimeType": 1,
-          "endTime": 0,
-          "loginForcePopup": 0,
-          "noticeStatus": 0,
-          "isDelete": 0,
-          "createTime": 1797215371989,
-          "updateTime": 1797219010384,
-          "priority": 15,
-          "redDotPush": false
-        },
-        {
           "noticeId": 578,
           "contentList": [
             {
@@ -837,9 +815,31 @@
           "updateTime": 1797401428149,
           "priority": 8,
           "redDotPush": false
+        },
+        {
+          "noticeId": 575,
+          "contentList": [
+            {
+              "languageType": "zh_CN",
+              "shortTitle": "游戏充值问题修复说明",
+              "noticeContent": "<Title1>游戏充值问题修复说明</>\n<img id=\"announcement_44_CN\"/>\n<Text>亲爱的侦探：</>\n\n<Text>2026/12/14 10:00 - 10:40（UTC+8）期间，由于网络波动，导致出现了以下问题。</>\n<Text> · 充值到账延迟</>\n<Text> · 充值未到账</>\n<Text> · 充值页面显示异常</>\n\n<Text>项目组已于2026/12/14 11:05（UTC+8）修复了相关问题。此前已支付未到账的订单正在陆续补发中，遇到充值未到账问题的侦探请耐心等待道具发货。</>\n\n<Text>若您的订单超过24小时仍未到账，您可以通过游戏内主菜单中的 -「设置」-「账户」-「联系客服」-「前往」按钮进入客服帮助中心提交反馈，或通过客服邮箱（silverpalace_kf@happyelements.com）联系我们，我们会在五个工作日内处理您的订单。</>\n\n<Text>对于此次给侦探带来的不便，我们深表歉意。感谢侦探的耐心等待和谅解。</>\n\n<Text>《白银之城》项目组</>"
+            }
+          ],
+          "noticeType": 1,
+          "noticeTimerType": 1,
+          "pushTime": 1797416008536,
+          "endTimeType": 1,
+          "endTime": 0,
+          "loginForcePopup": 0,
+          "noticeStatus": 0,
+          "isDelete": 0,
+          "createTime": 1797215371989,
+          "updateTime": 1797416008661,
+          "priority": 0,
+          "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2026-12-16T06:10:38.301+00:00"
+  "updatedAt": "2026-12-16T10:15:40.874+00:00"
 }
