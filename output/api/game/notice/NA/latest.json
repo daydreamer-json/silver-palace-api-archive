@@ -1013,9 +1013,51 @@
           "updateTime": 1797421219265,
           "priority": 10,
           "redDotPush": false
+        },
+        {
+          "noticeId": 582,
+          "contentList": [
+            {
+              "languageType": "zh_CN",
+              "shortTitle": "白银之城官方周边",
+              "noticeContent": "<Title1>白银之城官方周边</>\n<img id=\"announcement_39_CN\"/>\n\n<Title2> 官方周边账号</>\n<img id=\"Line\"/>\n<Text> · 《白银之城》官方周边账号已上线各大平台，最新周边情报、惊喜福利陆续解锁中！</>\n<Text> · 欢迎各位侦探前往关注，获取更多周边资讯。</>\n\n<Title3>社媒账号直通车▼</>\n<Text> · X: </><hyperlink href=\"https://silverpalace.funovastore.com/en\">@SilverPalace_GOODS_EN </>\n<Text> · YouTube: </><hyperlink href=\"https://www.youtube.com/@SP_Store_EN\">@SP_Store_EN</"
+            },
+            {
+              "languageType": "en_US",
+              "shortTitle": "Silver Palace Official Goods",
+              "noticeContent": "<Title1>Silver Palace Official Goods</>\n<img id=\"announcement_39_EN\"/>\n\n<Title2> Official Goods Account</>\n<img id=\"Line\"/>\n<Text> · The Silver Palace Official Goods Store accounts are now live! The latest merch news, special offers, and more surprises are on the way.</>\n<Text> · Detectives, follow us for merch updates!</>\n\n<Title3>Silver Palace Official Goods Store▼</>\n<Text> · X: </><hyperlink href=\"https://x.com/SP_Store_EN\">@SP_Store_EN</>\n<Text> · YouTube: </><hyperlink href=\"https://www.youtube.com/@SP_Store_EN\">@SP_Store_EN</>"
+            },
+            {
+              "languageType": "ja_JP",
+              "shortTitle": "白銀の城 公式グッズ",
+              "noticeContent": "<Title1>白銀の城 公式グッズ</>\n<img id=\"announcement_39_JP\"/>\n\n<Title2>公式グッズアカウント</>\n<img id=\"Line\"/>\n<Text> · 『白銀の城』公式グッズアカウント開設！最新グッズ情報やお得なキャンペーンを続々お届け！</>\n<Text> · 探偵の皆さま、ぜひフォローして、最新情報をチェックしてくださいね！</>\n\n<Title3>公式グッズアカウント▼</>\n<Text> · X：</><hyperlink href=\"https://x.com/SP_Store_JP\">『白銀の城』公式グッズストア</>\n<Text> · YouTube：</><hyperlink href=\"https://www.youtube.com/@SP_Store_JP\">『白銀の城』公式グッズストア</>"
+            },
+            {
+              "languageType": "ko_KR",
+              "shortTitle": "실버 팰리스 공식 굿즈",
+              "noticeContent": "<Title1>실버 팰리스 공식 굿즈</>\n<img id=\"announcement_39_KR\"/>\n\n<Title2>공식 굿즈 계정</>\n<img id=\"Line\"/>\n<Text> · <실버 팰리스> 공식 굿즈 계정이 오픈되었습니다! 최신 굿즈 소식과 다양한 혜택이 하나씩 공개될 예정이니, 탐정 여러분의 많은 관심 부탁드립니다!</>\n<Text> · 팔로우하고 더 많은 굿즈 소식을 받아보세요~</>\n\n<Title3>공식 굿즈 계정▼</>\n<Text> · X：</><hyperlink href=\"https://x.com/SP_Store_KR\">실버 팰리스 공식 굿즈 스토어</>\n<Text> · YouTube：</><hyperlink href=\"https://www.youtube.com/@SP_Store_KR\">실버 팰리스 공식 굿즈 스토어</>"
+            },
+            {
+              "languageType": "zh_TW",
+              "shortTitle": "白銀之城官方周邊",
+              "noticeContent": "<Title1>白銀之城官方周邊</>\n<img id=\"announcement_39_TW_CN\"/>\n\n<Title2> 官方周邊商城</>\n<img id=\"Line\"/>\n<Text> · 白銀之城官方周邊帳號已上線！最新周邊消息將陸續揭曉。</>\n<Text> · 各位偵探，歡迎前往追蹤，掌握更多周邊資訊！</>\n\n<Title3>官方周邊商城傳送門▼</>\n<Text> · Facebook: </> <hyperlink href=\"https://www.facebook.com/SilverPalaceOfficialStoreCHT\">白銀之城二次曲百貨</>\n<Text> · YouTube: </><hyperlink href=\"https://www.youtube.com/@SP_Store_CHT\">@SP_Store_CHT</>"
+            }
+          ],
+          "noticeType": 2,
+          "noticeTimerType": 1,
+          "pushTime": 1797433135287,
+          "endTimeType": 2,
+          "endTime": 1801065540000,
+          "loginForcePopup": 0,
+          "noticeStatus": 0,
+          "isDelete": 0,
+          "createTime": 1797430818845,
+          "updateTime": 1797433135990,
+          "priority": 5,
+          "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2026-12-16T12:00:56.607+00:00"
+  "updatedAt": "2026-12-16T15:00:53.785+00:00"
 }

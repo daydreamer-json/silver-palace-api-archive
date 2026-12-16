@@ -387,28 +387,6 @@
           "redDotPush": false
         },
         {
-          "noticeId": 550,
-          "contentList": [
-            {
-              "languageType": "zh_CN",
-              "shortTitle": "白银之城官方周边",
-              "noticeContent": "<Title1>白银之城官方周边</>\n<img id=\"announcement_39_CN\"/>\n\n<Title2> 官方周边账号</>\n<img id=\"Line\"/>\n<Text> · 《白银之城》官方周边账号已上线各大平台，最新周边情报、惊喜福利陆续解锁中！</>\n<Text> · 欢迎各位侦探前往关注，获取更多周边资讯。</>\n\n<Title3>社媒账号直通车▼</>\n<Text> · 微博：</><hyperlink href=\"https://weibo.com/u/8250404509\">@白银之城二次曲百货</>\n<Text> · Bilibili：</><hyperlink href=\"https://space.bilibili.com/3747579831519812\">@白银之城二次曲百货</>\n<Text> · 抖音：</><hyperlink href=\"https://v.douyin.com/fh5C_aRBThs/\">@白银之城周边旗舰店</>"
-            }
-          ],
-          "noticeType": 2,
-          "noticeTimerType": 2,
-          "pushTime": 1797192000000,
-          "endTimeType": 2,
-          "endTime": 1801065600000,
-          "loginForcePopup": 0,
-          "noticeStatus": 0,
-          "isDelete": 0,
-          "createTime": 1796267472117,
-          "updateTime": 1797075071187,
-          "priority": 5,
-          "redDotPush": false
-        },
-        {
           "noticeId": 553,
           "contentList": [
             {
@@ -914,9 +892,31 @@
           "updateTime": 1797421217720,
           "priority": 10,
           "redDotPush": false
+        },
+        {
+          "noticeId": 550,
+          "contentList": [
+            {
+              "languageType": "zh_CN",
+              "shortTitle": "白银之城官方周边",
+              "noticeContent": "<Title1>白银之城官方周边</>\n<img id=\"announcement_39_CN\"/>\n\n<Title2> 官方周边账号</>\n<img id=\"Line\"/>\n<Text> · 《白银之城》官方周边账号已上线各大平台，最新周边情报、惊喜福利陆续解锁中！</>\n<Text> · 欢迎各位侦探前往关注，获取更多周边资讯。</>\n\n<Title3>社媒账号直通车▼</>\n<Text> · 微博：</><hyperlink href=\"https://weibo.com/u/8250404509\">@白银之城二次曲百货</>\n<Text> · Bilibili：</><hyperlink href=\"https://space.bilibili.com/3747579831519812\">@白银之城二次曲百货</>\n<Text> · 抖音：</><hyperlink href=\"https://v.douyin.com/fh5C_aRBThs/\">@白银之城周边旗舰店</>"
+            }
+          ],
+          "noticeType": 2,
+          "noticeTimerType": 1,
+          "pushTime": 1797433107931,
+          "endTimeType": 2,
+          "endTime": 1801065540000,
+          "loginForcePopup": 0,
+          "noticeStatus": 0,
+          "isDelete": 0,
+          "createTime": 1796267472117,
+          "updateTime": 1797433108051,
+          "priority": 5,
+          "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2026-12-16T12:01:00.318+00:00"
+  "updatedAt": "2026-12-16T15:00:56.140+00:00"
 }
