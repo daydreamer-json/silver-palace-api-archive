@@ -837,9 +837,86 @@
           "updateTime": 1797416008661,
           "priority": 0,
           "redDotPush": false
+        },
+        {
+          "noticeId": 580,
+          "contentList": [
+            {
+              "languageType": "zh_CN",
+              "shortTitle": "稳定剂特殊补给",
+              "noticeContent": "<Title1>稳定剂特殊补给</>\n<img id=\"announcement_44_CN\"/>\n\n<Text>一份来自斜角诊所的雀鸟邮政包裹。数支珍贵的稳定剂，正安稳地躺在层层衬垫之中。</>\n\n<Title2>◇【发放时间】</>\n<Text>◆ 2026/12/16 20:00（UTC+8）- 版本更新维护前</>\n\n<Title2>◇【发放条件】</>\n<Text>◆ 2027/1/25 5:59:59（UTC+8）前，创建游戏角色并解锁【邮件】功能。</>\n\n<Title2>◇【发放内容】</>\n<Text>◆ 「稳定剂」×10</>\n\n<Text>邮件有效期为30天，请各位侦探及时领取。</>\n\n<Text>追寻真相的旅途不会孤寂，愿这份礼物助你从容地拨开前路的迷雾。</>"
+            },
+            {
+              "languageType": "en_US",
+              "shortTitle": "Special Supplies: Stabiliser",
+              "noticeContent": "<Title1>Special Supplies: Stabiliser</>\n<img id=\"announcement_44_EN\"/>\n\n<Text>A parcel from the Corner Clinic, delivered by the Sparrow Post. Several precious vials of Stabiliser rest securely nestled amidst layers of cushioning.</>\n\n<Title2>◇ Distribution Period</>\n<Text>◆ 2026/12/16 20:00 (UTC+8) – until the commencement of version update maintenance</>\n\n<Title2>◇ Eligibility</>\n<Text>◆ Create a game character and unlock the Mail feature before 2027/01/25, 05:59:59 (UTC+8).</>\n\n<Title2>◇ Issued Items</>\n<Text>◆ Stabiliser ×10</>\n\n<Text>Please note that this mail will expire after 30 days. Please claim your gift in time.</>\n\n<Text>The pursuit of truth need not be a lonely one. May this little gift help you dispel the mist that lies ahead.</>"
+            },
+            {
+              "languageType": "ja_JP",
+              "shortTitle": "鎮静剤の特別補給",
+              "noticeContent": "<Title1>鎮静剤の特別補給</>\n<img id=\"announcement_44_JP\"/>\n\n<Text>コーナー・クリニックから届いた、スパロウ郵便局の小包。幾重にも緩衝材に包まれた中に、貴重な鎮静剤が数本、大切に収められている。</>\n\n<Title2>◇【配布期間】</>\n<Text>◆ 2026/12/16 21:00（JST）～バージョンアップに伴うメンテナンス開始前まで</>\n\n<Title2>◇【配布条件】</>\n<Text>◆ 2027/1/25 6:59:59（JST）までに、ゲーム内でキャラクターを作成し、【メール】機能を解放していること。</>\n\n<Title2>◇【配布内容】</>\n<Text>◆ 「鎮静剤」×10</>\n\n<Text>メールの有効期限は30日間です。期限内にお受け取りください。</>\n\n<Text>真実を追う旅は、決して孤独ではありません。この贈り物が、行く手を覆う霧を晴らす一助となりますように。</>"
+            },
+            {
+              "languageType": "ko_KR",
+              "shortTitle": "안정제 특별 보급",
+              "noticeContent": "<Title1>안정제 특별 보급</>\n<img id=\"announcement_44_KR\"/>\n\n<Text>모퉁이 진료소에서 온 버드 우체국 소포. 귀중한 안정제 몇 병이 완충재에 싸여 고이 담겨 있다.</>\n\n<Title2>◇ [지급 기간]</>\n<Text>◆ 2026년 12월 16일 21:00 (KST)부터 서버 업데이트 점검 전까지</>\n\n<Title2>◇ [지급 조건]</>\n<Text>◆ 2027년 1월 25일 06:59:59 (KST) 이전까지 게임 캐릭터 생성 및 [우편함] 기능 해제</>\n\n<Title2>◇ [지급 내용]</>\n<Text>◆ 「안정제」×10</>\n\n<Text>우편의 유효 기간은 30일입니다. 잊지 말고 수령해 주세요.</>\n\n<Text>진실을 좇는 여정은 외롭지 않을 것입니다. 이 선물이 당신 앞에 드리운 안개를 헤쳐 나가는 데 도움이 되길 바랍니다.</>"
+            },
+            {
+              "languageType": "zh_TW",
+              "shortTitle": "穩定劑特殊補給",
+              "noticeContent": "<Title1>穩定劑特殊補給</>\n<img id=\"announcement_44_TW_CN\"/>\n\n<Text>這是斜角診所透過雀鳥郵局寄來的包裹。幾枝珍貴的穩定劑安穩地躺在層層襯墊之中。</>\n\n<Title2>◇【發放時間】</>\n<Text>◆ 2026/12/16 20:00（UTC+8）至版本更新維護前</>\n\n<Title2>◇【發放條件】</>\n<Text>◆ 於2027/1/25 5:59:59（UTC+8）前創造遊戲角色並解鎖【信件】功能。</>\n\n<Title2>◇【發放內容】</>\n<Text>◆ 「穩定劑」×10</>\n\n<Text>信件有效期限為30天，請各位偵探及時領取。</>\n\n<Text>在追尋真相的路上，你並不孤單。願這份禮物能助你從容地撥開前方的迷霧。</>"
+            },
+            {
+              "languageType": "id_ID",
+              "shortTitle": "Suplai Khusus Stabiliser",
+              "noticeContent": "<Title1>Suplai Khusus Stabiliser</>\n<img id=\"announcement_44_IN\"/>\n\n<Text>Sebuah paket Sparrow Post dari The Corner Clinic. Di dalamnya, beberapa tabung stabiliser berharga tersimpan dengan aman di antara lapisan bantalan pelindung.</>\n\n<Title2>◇ Waktu Pengiriman</>\n<Text>◆ 16/12/2026 20:00 (UTC+8) hingga sebelum maintenance pembaruan versi</>\n\n<Title2>◇ Syarat Penerimaan</>\n<Text>◆ Telah membuat karakter dalam game dan membuka fitur Mail sebelum 25/01/2027 05:59:59 (UTC+8)</>\n\n<Title2>◇ Hadiah</>\n<Text>◆ Stabiliser ×10</>\n\n<Text>Mail berlaku selama 30 hari. Jangan lupa klaim hadiahnya sebelum masa berlakunya habis.</>\n\n<Text>Kamu tidak akan pernah sendiri dalam perjalanan mencari kebenaran. Semoga hadiah ini dapat membantumu melangkah dengan tenang menembus kabut yang menyelimuti jalanmu.</>"
+            },
+            {
+              "languageType": "th_TH",
+              "shortTitle": "เสบียงพิเศษ: ยาปรับสมดุล",
+              "noticeContent": "<Title1>เสบียงพิเศษ: ยาปรับสมดุล</>\n<img id=\"announcement_44_TH\"/>\n\n<Text>พัสดุไปรษณีย์ Sparrow ส่งจากคลินิก The Corner ภายในมียาปรับสมดุลล้ำค่าหลายหลอดวางอยู่ในวัสดุกันกระแทกที่ห่อไว้อย่างดีหลายชั้น</>\n\n<Title2>◇ [ระยะเวลาการแจก]</>\n<Text>◆ ตั้งแต่วันที่ 16 ธ.ค. 2026 เวลา 20:00 น. (UTC+8) จนถึงก่อนเริ่มปิดปรับปรุงเพื่ออัปเดตเวอร์ชัน</>\n\n<Title2>◇ [เงื่อนไขการรับ]</>\n<Text>◆ สร้างตัวละครในเกมและปลดล็อกฟังก์ชัน \"จดหมาย\" ก่อนเวลา 05:59:59 น. ของวันที่ 25 ม.ค. 2027 (UTC+8)</>\n\n<Title2>◇ [ของรางวัล]</>\n<Text>◆ \"ยาปรับสมดุล\" ×10</>\n\n<Text>จดหมายมีอายุ 30 วัน นักสืบทุกท่านอย่าลืมกดรับของรางวัลก่อนหมดอายุนะ</>\n\n<Text>บนเส้นทางแห่งการตามหาความจริง คุณจะไม่ต้องเดินอย่างเดียวดาย ขอให้ของขวัญชิ้นนี้ช่วยให้คุณก้าวผ่านหมอกแห่งปริศนาที่รออยู่เบื้องหน้าได้อย่างมั่นใจ</>"
+            },
+            {
+              "languageType": "de_DE",
+              "shortTitle": "Spezialvorräte: Stabilisator",
+              "noticeContent": "<Title1>Spezialvorräte: Stabilisator</>\n<img id=\"announcement_44_DE\"/>\n\n<Text>Ein Paket aus der Eckklinik, zugestellt von der Spatzenpost. Darin liegen einige kostbare Fläschchen mit Stabilisator, sicher zwischen mehreren Lagen Polstermaterial gebettet.</>\n\n<Title2>◇[Versandzeitraum]</>\n<Text>◆ 16.12.2026 20:00 (UTC+8) bis zum Beginn der Wartungsarbeiten für das Versionsupdate</>\n\n<Title2>◇[Voraussetzungen]</>\n<Text>◆ Sie müssen vor dem 25.01.2027 um 05:59:59 Uhr (UTC+8) einen Charakter im Spiel erstellt und die Postfunktion freigeschaltet haben.</>\n\n<Title2>◇[Versandte Gegenstände]</>\n<Text>◆ Stabilisator ×10</>\n\n<Text>Bitte beachten Sie, dass diese Nachricht nach 30 Tagen verfällt. Holen Sie Ihr Geschenk rechtzeitig ab.</>\n\n<Text>Den Weg zur Wahrheit müssen Sie nicht allein gehen. Möge dieses kleine Geschenk Ihnen helfen, den Nebel zu lichten, der vor Ihnen liegt.</>"
+            },
+            {
+              "languageType": "fr_FR",
+              "shortTitle": "Ravitaillement spécial : Stabilisant",
+              "noticeContent": "<Title1>Ravitaillement spécial : Stabilisant</>\n<img id=\"announcement_44_FR\"/>\n\n<Text>Un colis de la clinique du Coin, livré par la poste des Passereaux. Plusieurs précieuses fioles de stabilisant y reposent, bien à l'abri entre les couches de rembourrage.</>\n\n<Title2>◇ Période de distribution</>\n<Text>◆ du 16/12/2026 à 20:00 (UTC+8) jusqu'au début de la maintenance de mise à jour</>\n\n<Title2>◇ Conditions</>\n<Text>◆ créez un personnage et débloquez le système de courrier en jeu avant le 25/01/2027 à 05:59:59 (UTC+8).</>\n\n<Title2>◇ Contenu</>\n<Text>◆ Stabilisant ×10</>\n\n<Text>Ce courrier est valable 30 jours. Pensez à récupérer votre cadeau avant son expiration.</>\n\n<Text>La quête de la vérité ne se mène pas nécessairement en solitaire. Puisse ce modeste cadeau vous aider à dissiper la brume sur votre chemin.</>"
+            },
+            {
+              "languageType": "es_LA",
+              "shortTitle": "Suministros especiales: Estabilizante",
+              "noticeContent": "<Title1>Suministros especiales: Estabilizante</>\n<img id=\"announcement_44_ES\"/>\n\n<Text>Un paquete de la Clínica El Rincón, entregado por el Puesto Gorrión. En su interior, varios frascos de preciado Estabilizante están cuidadosamente protegidos entre capas de material acolchado.</>\n\n<Title2>◇ Período de distribución</>\n<Text>◆ 16/12/2026 20:00 (UTC+8) – hasta el inicio del mantenimiento para la actualización de la versión</>\n\n<Title2>◇ Requisitos</>\n<Text>◆ Crear un personaje en el juego y desbloquear la función de correo antes del 25/01/2027 a las 05:59:59 (UTC+8).</>\n\n<Title2>◇ Artículos entregados</>\n<Text>◆ Estabilizante ×10</>\n\n<Text>Ten en cuenta que este correo caducará después de 30 días. Asegúrate de reclamar tu regalo a tiempo.</>\n\n<Text>La búsqueda de la verdad no tiene por qué ser un camino solitario. Que este pequeño regalo te ayude a disipar la niebla que se cierne sobre tu camino.</>"
+            },
+            {
+              "languageType": "pt_BR",
+              "shortTitle": "Suprimentos Especiais: Estabilizador",
+              "noticeContent": "<Title1>Suprimentos Especiais: Estabilizador</>\n<img id=\"announcement_44_PT\"/>\n\n<Text>Uma encomenda da Clínica da Esquina, entregue pelo Correio do Pardal. Vários frascos preciosos de Estabilizador repousam em segurança entre camadas de material acolchoado.</>\n\n<Title2>◇ Período de distribuição</>\n<Text>◆ de 16/12/2026 às 20:00 (UTC+8) até o início da manutenção para atualização da versão</>\n\n<Title2>◇ Elegibilidade</>\n<Text>◆ Ter criado um personagem no jogo e desbloqueado a função de Correio antes de 25/01/2027, às 05:59:59 (UTC+8).</>\n\n<Title2>◇ Itens distribuídos</>\n<Text>◆ Estabilizador ×10</>\n\n<Text>Esta mensagem expirará em 30 dias. Resgate seu presente dentro do prazo.</>\n\n<Text>A jornada em busca da verdade não precisa ser solitária. Que este pequeno presente ajude você a dissipar a névoa que encobre o caminho à frente.</>"
+            },
+            {
+              "languageType": "ru_RU",
+              "shortTitle": "Припасы: стабилизатор",
+              "noticeContent": "<Title1>Припасы: стабилизатор</>\n<img id=\"announcement_44_RU\"/>\n\n<Text>Почтовая служба «Воробей» доставила посылку из клиники «На распутье». Внутри, между слоями мягкого наполнителя, покоятся несколько флаконов с драгоценным стабилизатором.</>\n\n<Title2>◇ Период рассылки</>\n<Text>◆ с 15:00 (UTC+3) 16 декабря 2026 года до начала технического обслуживания серверов для обновления</>\n\n<Title2>◇ Условия получения</>\n<Text>◆ создайте персонажа и разблокируйте внутриигровую почту до 00:59:59 (UTC+3) 25 января 2027 года.</>\n\n<Title2>◇ Содержимое письма</>\n<Text>◆ Стабилизатор ×10</>\n\n<Text>Письмо хранится 30 дней. Не забудьте забрать подарок до истечения этого срока.</>\n\n<Text>На пути к истине вы не одиноки. Пусть этот скромный подарок поможет рассеять туман, что клубится впереди.</>"
+            }
+          ],
+          "noticeType": 2,
+          "noticeTimerType": 2,
+          "pushTime": 1797422400000,
+          "endTimeType": 2,
+          "endTime": 1800827999000,
+          "loginForcePopup": 0,
+          "noticeStatus": 0,
+          "isDelete": 0,
+          "createTime": 1797415212405,
+          "updateTime": 1797421217720,
+          "priority": 10,
+          "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2026-12-16T10:15:40.874+00:00"
+  "updatedAt": "2026-12-16T12:01:00.318+00:00"
 }
