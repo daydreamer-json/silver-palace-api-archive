@@ -707,83 +707,6 @@
           "showPositions": [2]
         },
         {
-          "noticeId": 579,
-          "contentList": [
-            {
-              "languageType": "zh_CN",
-              "shortTitle": "违规账号处罚公示",
-              "noticeContent": "<Title1> 违规账号处罚公示</>\n<img id=\"announcement_42_CN\"/>\n<img id=\"Line\"/>\n\n<Text> 亲爱的侦探：</>\n<Text>感谢您对《白银之城》的关注与支持。为了保障各位侦探的利益与账号信息安全，维护公平的游戏环境，《白银之城》项目组一直致力于打击破坏游戏公平性的行为。</>\n\n<Text>近期，我们监测到部分账号存在使用非法第三方软件（外挂）、利用及传播游戏内漏洞严重影响游戏公平性的行为，我们将视违规严重程度及违规次数，采取包括但不限于异常道具回收、账号限时封禁、账号永久封禁等处罚措施。 </>\n\n<Text>本次处罚账号列表如下：<hyperlink href=\"https://silverpalace.elementagames.com/zh-cn/newsDetail?id=326\">违规账号一览</></>\n\n<Text>请侦探共同维护良好的游戏环境、拒绝账号交易、远离非法第三方软件，避免造成游戏账号及个人财产的损失。对于任何破坏游戏公平性的行为，我们将持续监测、严厉打击，并保留追究法律责任的权利。</>"
-            },
-            {
-              "languageType": "en_US",
-              "shortTitle": "Public Notice of Penalties for Violating Accounts",
-              "noticeContent": "<Title1>Public Notice of Penalties for Violating Accounts</>\n<img id=\"announcement_42_EN\"/>\n<img id=\"Line\"/>\n\n<Text> Dear Detective,</>\n<Text>Thank you for your interest and support for Silver Palace! To protect the interests and account security of all Detectives and maintain a fair gaming environment, the Silver Palace project team has always been committed to taking action against behaviour that undermines fair play.</>\n\n<Text>Recently, we have identified a number of accounts engaging in activities that severely compromise the fairness of the game, including the use of unauthorised third-party software (cheats) and the exploitation or distribution of in-game bugs and vulnerabilities. Depending on the severity and frequency of each violation, we will impose penalties including, but not limited to, the removal of illicitly obtained items, temporary account suspensions and permanent account bans.</>\n\n<Text>The list of accounts penalised in this enforcement action is as follows:<hyperlink href=\"https://silverpalace.elementagames.com/en-us/newsDetail?id=328\">List of Violating Accounts</></>\n\n<Text>We urge all Detectives to help maintain a fair and healthy gaming environment. Please refrain from buying or selling accounts and avoid using unauthorised third-party software, as such activities may result in the loss of your game account and personal property. We will continue to monitor and take firm action against any behaviour that compromises fair play. We also reserve the right to pursue legal action against those responsible.</>"
-            },
-            {
-              "languageType": "ja_JP",
-              "shortTitle": "違反行為に対する措置について",
-              "noticeContent": "<Title1>違反行為に対する措置について</>\n<img id=\"announcement_42_JP\"/>\n<img id=\"Line\"/>\n\n<Text> ご利用いただきありがとうございます。</>\n<Text>開発チームでは、皆さまの利益とアカウント情報の安全を守り、公平なゲーム環境を維持するため、ゲームの公平性を損なう行為の取り締まりに継続して取り組んでおります。</>\n\n<Text>このたび、一部のアカウントにおいて、不正な外部ツール（チートツール）の使用や、ゲーム内の不具合の悪用・拡散など、ゲームの公平性を著しく損なう行為を確認いたしました。違反の内容や回数に応じて、不正に入手したアイテムの回収、一定期間のアカウント停止、アカウントの永久停止などの措置を講じます。</>\n\n<Text>今回、措置の対象となったアカウントは以下のとおりです。<hyperlink href=\"https://silverpalace.elementagames.com/ja-jp/newsDetail?id=329\">措置対象アカウント一覧</></>\n\n<Text>アカウントや個人の財産を守るためにも、アカウントの売買や不正な外部ツールの使用はお控えください。皆さまが安心してプレイできる環境づくりに、ご協力をお願いいたします。ゲームの公平性を損なう行為に対しては、今後も監視を継続し、厳正に対処してまいります。また、必要に応じて法的措置を講じる場合があります。</>"
-            },
-            {
-              "languageType": "ko_KR",
-              "shortTitle": "규정 위반 계정 제재 내역 공지",
-              "noticeContent": "<Title1>규정 위반 계정 제재 내역 공지</>\n<img id=\"announcement_42_KR\"/>\n<img id=\"Line\"/>\n\n<Text>To. 탐정님,</>\n<Text><실버 팰리스>에 보내주신 관심과 성원에 감사드립니다. 탐정님들의 권익과 계정 정보를 보호하고 공정한 게임 환경을 유지하기 위해 <실버 팰리스> 운영팀은 게임의 공정성을 해치는 행위를 근절하고자 지속적으로 노력해 왔습니다.</>\n\n<Text>최근 모니터링을 통해 일부 계정에서 불법 외부 프로그램(핵) 사용, 게임 내 취약점 악용 및 유포 등 게임의 공정성을 심각하게 해치는 행위가 확인되었습니다. 이에 운영팀은 위반 행위의 심각성과 횟수에 따라 비정상적으로 획득한 아이템 회수, 계정 일시 이용 정지, 계정 영구 이용 정지 등의 제재 조치를 취할 예정입니다.</>\n\n<Text>이번 제재 대상 계정 목록은 다음과 같습니다:<hyperlink href=\"https://silverpalace.elementagames.com/ko-kr/newsDetail?id=330\">규정 위반 계정 목록 보기</></>\n\n<Text>건전한 게임 환경을 함께 만들어 갈 수 있도록 계정 거래 및 불법 외부 프로그램 사용을 삼가 주시고, 게임 계정과 개인 재산에 피해가 발생하지 않도록 유의해 주시기 바랍니다. 운영팀은 게임의 공정성을 해치는 모든 행위를 지속적으로 모니터링하고 엄중히 대응할 것이며, 법적 책임을 물을 권리 또한 보유하고 있습니다.</>"
-            },
-            {
-              "languageType": "zh_TW",
-              "shortTitle": "違規帳號懲處公告",
-              "noticeContent": "<Title1> 違規帳號懲處公告</>\n<img id=\"announcement_42_TW_CN\"/>\n<img id=\"Line\"/>\n\n<Text>親愛的偵探：</>\n<Text>感謝您對《白銀之城》的關注與支持。為保障各位偵探的權益與帳號資料安全，維護公平的遊戲環境，《白銀之城》團隊一直致力於打擊破壞遊戲公平性的行為。</>\n\n<Text>近期，我們偵測到部分帳號使用非法第三方軟體（外掛）、利用遊戲漏洞，或散布利用漏洞的方法，嚴重影響遊戲公平性。我們將視違規情節輕重及違規次數，採取包括但不限於回收異常取得的道具、帳號暫時停權、帳號永久停權等懲處措施。</>\n\n<Text>此次受處分的帳號名單如下：<hyperlink href=\"https://silverpalace.elementagames.com/zh-tw/newsDetail?id=327\">違規帳號一覽</></>\n\n<Text>請各位偵探共同維護良好的遊戲環境，拒絕帳號交易、遠離非法第三方軟體，以免失去遊戲帳號或蒙受財產損失。對於任何破壞遊戲公平性的行為，我們將持續監測並嚴厲打擊，並保留追究法律責任的權利。</>"
-            },
-            {
-              "languageType": "id_ID",
-              "shortTitle": "Pengumuman Sanksi Terhadap Akun Pelanggar",
-              "noticeContent": "<Title1> Pengumuman Sanksi Terhadap Akun Pelanggar</>\n<img id=\"announcement_42_IN\"/>\n<img id=\"Line\"/>\n\n<Text> Dear Detektif:</>\n<Text>Terima kasih atas perhatian dan dukungan Anda terhadap Silver Palace. Demi melindungi kepentingan para Detektif, menjamin keamanan informasi akun, dan menjaga lingkungan bermain yang adil, tim Silver Palace senantiasa berkomitmen untuk menindak segala tindakan yang merusak keadilan dalam game.</>\n\n<Text>Baru-baru ini, kami mendeteksi sejumlah akun yang menggunakan perangkat lunak pihak ketiga ilegal (cheat), sertamengeksploitasi dan menyebarluaskan celah dalam game yang berdampak serius terhadap keadilan dalam game. Berdasarkan tingkat keparahan dan frekuensi pelanggaran, kami akan menerapkan berbagai sanksi, termasuk tetapi tidak terbatas pada, penarikan kembali item yang tidak wajar, pemblokiran akun sementara, dan pemblokiran akun permanen.</>\n\n<Text>Berikut adalah daftar akun yang dikenai sanksi kali ini: <hyperlink href=\"https://silverpalace.elementagames.com/id-id/newsDetail?id=336\">Daftar Akun Pelanggar</></>\n\n<Text>Kami mengajak seluruh Detektif untuk bersama-sama menjaga lingkungan bermain yang sehat, menghindari transaksi jual beli akun, dan tidak menggunakan perangkat lunak pihak ketiga ilegal agar terhindar dari kerugian terkait akun game maupun aset pribadi. Kami akan terus memantau dan menindak tegas segala tindakan yang merusak keadilan dalam game, serta berhak meminta pertanggungjawaban secara hukum.</>"
-            },
-            {
-              "languageType": "th_TH",
-              "shortTitle": "ประกาศรายชื่อบัญชีที่ถูกลงโทษเนื่องจากละเมิดกฎ",
-              "noticeContent": "<Title1>ประกาศรายชื่อบัญชีที่ถูกลงโทษเนื่องจากละเมิดกฎ</>\n<img id=\"announcement_42_TH\"/>\n<img id=\"Line\"/>\n\n<Text>เรียนคุณนักสืบ</>\n<Text>ขอขอบคุณที่ให้ความสนใจและสนับสนุน Silver Palace เพื่อปกป้องผลประโยชน์และข้อมูลบัญชีของคุณนักสืบทุกคน รวมถึงรักษาสภาพแวดล้อมการเล่นที่เป็นธรรม ทีมงาน Silver Palace ดำเนินการอย่างต่อเนื่องเพื่อจัดการกับพฤติกรรมที่บั่นทอนความเป็นธรรมในเกม</>\n\n<Text>เมื่อเร็ว ๆ นี้ เราตรวจพบว่าบางบัญชีใช้โปรแกรมจากบุคคลที่สามที่ไม่ได้รับอนุญาต (โปรแกรมโกง) หรือใช้ประโยชน์จากช่องโหว่ในเกมและเผยแพร่ข้อมูลเกี่ยวกับช่องโหว่ดังกล่าว ซึ่งส่งผลกระทบอย่างร้ายแรงต่อความเป็นธรรมในการเล่น เราจะพิจารณาบทลงโทษตามความรุนแรงและจำนวนครั้งที่ละเมิด โดยอาจเรียกคืนไอเทมที่ได้มาโดยมิชอบ ระงับบัญชีชั่วคราว ระงับบัญชีถาวร หรือใช้มาตรการอื่นตามความเหมาะสม</>\n\n<Text>รายชื่อบัญชีที่ถูกลงโทษในครั้งนี้มีดังนี้<hyperlink href=\"https://silverpalace.elementagames.com/th-th/newsDetail?id=337\">รายชื่อบัญชีที่ละเมิดกฎ</></>\n\n<Text>ขอให้นักสืบทุกท่านร่วมกันรักษาสภาพแวดล้อมที่ดีในการเล่นเกม งดซื้อขายบัญชี และหลีกเลี่ยงการใช้โปรแกรมจากบุคคลที่สามที่ไม่ได้รับอนุญาต เพื่อป้องกันการสูญเสียบัญชีเกมและทรัพย์สินส่วนบุคคล ทีมงานจะเฝ้าระวังและดำเนินการอย่างเข้มงวดต่อพฤติกรรมใด ๆ ที่ส่งผลต่อความเป็นธรรมในเกม และขอสงวนสิทธิ์ในการดำเนินการตามกฎหมาย</>"
-            },
-            {
-              "languageType": "de_DE",
-              "shortTitle": "Bekanntmachung zu sanktionierten Konten",
-              "noticeContent": "<Title1> Bekanntmachung zu sanktionierten Konten</>\n<img id=\"announcement_42_DE\"/>\n<img id=\"Line\"/>\n\n<Text> Lieber Detektiv,</>\n<Text>vielen Dank für Ihr Interesse an Silver Palace und Ihre Unterstützung. Um die Interessen aller Detektive zu wahren, die Sicherheit ihrer Kontodaten zu gewährleisten und ein faires Spielumfeld zu erhalten, geht das Entwicklerteam von Silver Palace konsequent gegen Verhaltensweisen vor, die die Fairness im Spiel beeinträchtigen.</>\n\n<Text>In letzter Zeit haben wir bei einigen Konten Verstöße festgestellt, die die Fairness im Spiel erheblich beeinträchtigen, darunter die Verwendung unzulässiger Drittanbietersoftware (Cheats) sowie die Nutzung und Verbreitung von Exploits im Spiel. Je nach Schwere und Häufigkeit der Verstöße werden wir entsprechende Sanktionen verhängen. Dazu zählen unter anderem der Entzug unrechtmäßig erlangter Gegenstände sowie die vorübergehende oder dauerhafte Sperrung von Konten.</>\n\n<Text>Die Liste der diesmal sanktionierten Konten finden Sie hier: <hyperlink href=\"https://silverpalace.elementagames.com/de-de/newsDetail?id=331\">Liste der Konten mit Regelverstößen</></>\n\n<Text>Bitte tragen Sie dazu bei, ein positives Spielumfeld zu erhalten, verzichten Sie auf den Handel mit Konten und sehen Sie von der Verwendung unzulässiger Drittanbietersoftware ab, um den Verlust Ihres Spielkontos oder persönlichen Vermögens zu vermeiden. Wir werden auch weiterhin sämtliche Verhaltensweisen, die die Fairness im Spiel beeinträchtigen, überwachen und konsequent dagegen vorgehen. Zudem behalten wir uns das Recht vor, rechtliche Schritte einzuleiten.</>"
-            },
-            {
-              "languageType": "fr_FR",
-              "shortTitle": "Avis concernant les sanctions appliquées aux comptes en infraction",
-              "noticeContent": "<Title1>Sanctions appliquées aux comptes en infraction</>\n<img id=\"announcement_42_FR\"/>\n<img id=\"Line\"/>\n\n<Text>Détective,</>\n<Text>Merci de l'intérêt que vous portez à Silver Palace et de votre soutien. Nos équipes luttent depuis toujours contre les pratiques suceptibles de nuire à l'équité du jeu. Cela dans le but de protéger l'expérience de jeu de chaque joueur et d'assurer la sécurité des comptes de chacun.</>\n\n<Text>Nous avons récemment constaté que certains comptes s'adonnaient à la triche à l'aide de logiciels tiers non autorisés, ou à exploiter des failles du jeu ou diffuser des informations permettant de les exploiter. Ces pratiques nuisent gravement à l'équité du jeu. Selon la gravité et le nombre d'infractions commises, nous prendrons des mesures pouvant notamment aller du retrait des objets obtenus de manière irrégulière à la suspension temporaire ou au bannissement définitif du compte.</>\n\n<Text>Vous pouvez consulter la liste des comptes ayant déjà été sanctionnés : <hyperlink href=\"https://silverpalace.elementagames.com/fr-fr/newsDetail?id=332\">Voir les comptes en infraction</></>\n\n<Text>Ensemble, préservons un environnement de jeu équitable. N'achetez ni ne vendez de comptes et n'utilisez pas de logiciels tiers non autorisés : vous risqueriez de perdre l'accès à votre compte ou de subir des pertes. Nous continuerons à surveiller et à sanctionner fermement toute pratique portant atteinte à l'équité du jeu. Nous nous réservons le droit d'engager des poursuites judiciaires.</>"
-            },
-            {
-              "languageType": "es_LA",
-              "shortTitle": "Aviso público sobre las sanciones a cuentas infractoras",
-              "noticeContent": "<Title1>Aviso público sobre las sanciones a cuentas infractoras</>\n<img id=\"announcement_42_ES\"/>\n<img id=\"Line\"/>\n\n<Text> Saludos, detective:</>\n<Text>¡Gracias por tu interés y apoyo a Silver Palace! Para proteger los intereses y la seguridad de las cuentas de todos los detectives, así como mantener un entorno de juego justo, el equipo de Silver Palace siempre se ha comprometido a tomar medidas contra cualquier conducta que atente contra el juego limpio.</>\n\n<Text>Recientemente, hemos identificado varias cuentas involucradas en actividades que comprometen gravemente la equidad del juego, entre ellas el uso de software de terceros no autorizado (trampas) y la explotación o difusión de errores y vulnerabilidades del juego. En función de la gravedad y la frecuencia de cada infracción, aplicaremos sanciones que incluyen, entre otras, la retirada de artículos obtenidos de forma ilícita, la suspensión temporal de cuentas y el bloqueo permanente de cuentas.</>\n\n<Text>A continuación, se presenta la lista de cuentas sancionadas en esta ocasión:<hyperlink href=\"https://silverpalace.elementagames.com/es-es/newsDetail?id=333\">Lista de cuentas infractoras</></>\n\n<Text>Instamos a todos los detectives a contribuir al mantenimiento de un entorno de juego justo y saludable. Absténganse de comprar o vender cuentas y eviten utilizar software de terceros no autorizado, ya que estas actividades pueden ocasionar la pérdida de sus cuentas de juego y bienes personales. Seguiremos supervisando y tomando medidas contundentes contra cualquier conducta que comprometa el juego limpio. Asimismo, nos reservamos el derecho de emprender acciones legales contra los responsables.</>"
-            },
-            {
-              "languageType": "pt_BR",
-              "shortTitle": "Aviso de Penalidades para Contas Infratoras",
-              "noticeContent": "<Title1>Aviso de Penalidades para Contas Infratoras</>\n<img id=\"announcement_42_PT\"/>\n<img id=\"Line\"/>\n\n<Text>Olá, Detetive,</>\n<Text>Agradecemos pelo seu interesse e apoio a Silver Palace! Para proteger os interesses e a segurança das contas de todos os Detetives e manter um ambiente de jogo justo, a equipe de Silver Palace sempre esteve comprometida em tomar medidas contra comportamentos que prejudicam o jogo limpo.</>\n\n<Text>Recentemente, identificamos várias contas envolvidas em atividades que comprometem gravemente a justiça do jogo, incluindo o uso de softwares não autorizados de terceiros e a exploração ou distribuição de bugs e vulnerabilidades do jogo. Dependendo da gravidade e da frequência de cada violação, aplicaremos penalidades que incluem, mas não se limitam à remoção de itens obtidos ilicitamente, suspensões temporárias de conta e banimentos permanentes de conta.</>\n\n<Text>A lista de contas penalizadas nesta ação fiscalizadora é a seguinte: <hyperlink href=\"https://silverpalace.elementagames.com/pt-pt/newsDetail?id=334\">Lista de Contas Infratoras</></>\n\n<Text>Pedimos a todos os Detetives que ajudem a manter um ambiente de jogo justo e saudável. Evitem comprar ou vender contas e não utilizem softwares não autorizados de terceiros, pois tais atividades podem resultar na perda da sua conta de jogo e de bens pessoais. Continuaremos monitorando e tomando medidas firmes contra qualquer comportamento que comprometa o jogo limpo. Também nos reservamos o direito de tomar medidas legais contra os responsáveis.</>"
-            },
-            {
-              "languageType": "ru_RU",
-              "shortTitle": "Уведомление о блокировке учетных записей за нарушения",
-              "noticeContent": "<Title1>Уведомление о блокировке учетных записей за нарушения</>\n<img id=\"announcement_42_RU\"/>\n<img id=\"Line\"/>\n\n<Text>Привет, Детективы!</>\n<Text>Благодарим вас за интерес к Silver Palace и поддержку проекта! Стремясь защитить интересы всех Детективов, обеспечить безопасность их учетных записей и сохранить равные условия игры, команда Silver Palace ведет непрерывную борьбу с любыми нарушениями принципов честной игры.</>\n\n<Text>Недавно мы выявили ряд аккаунтов, владельцы которых совершали серьезные нарушения, в том числе использовали несанкционированное стороннее программное обеспечение (читы), эксплуатировали игровые уязвимости или распространяли информацию о них. В зависимости от тяжести и количества нарушений будут применяться различные меры наказания, включая, помимо прочего, изъятие неправомерно полученных предметов, временную или бессрочную блокировку аккаунтов.</>\n\n<Text>Список учетных записей, в отношении которых были приняты меры: <hyperlink href=\"https://silverpalace.elementagames.com/ru-ru/newsDetail?id=335\">Список учетных записей нарушителей</></>\n\n<Text>Призываем всех Детективов содействовать поддержанию честной и благоприятной игровой среды. Воздерживайтесь от покупки и продажи учетных записей, а также от использования несанкционированного стороннего программного обеспечения, поскольку подобные действия могут привести к утрате игровой учетной записи и личного имущества. Мы продолжим отслеживать и решительно пресекать любые действия, нарушающие принципы честной игры, и оставляем за собой право привлекать нарушителей к ответственности в установленном законом порядке.</>"
-            }
-          ],
-          "noticeType": 1,
-          "noticeTimerType": 1,
-          "pushTime": 1797266190771,
-          "endTimeType": 1,
-          "endTime": 0,
-          "loginForcePopup": 0,
-          "noticeStatus": 0,
-          "isDelete": 0,
-          "createTime": 1797265428898,
-          "updateTime": 1797266192734,
-          "priority": 0,
-          "redDotPush": false
-        },
-        {
           "noticeId": 576,
           "contentList": [
             {
@@ -1059,5 +982,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-16T15:00:53.785+00:00"
+  "updatedAt": "2026-12-16T15:25:51.858+00:00"
 }
