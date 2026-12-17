@@ -258,894 +258,894 @@
       "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Japanese-001/pakchunk3900-JapaneseChapter900-WindowsClient.utoc"
     },
     {
-      "guid": "a8f8c0d071c7014e9698505353db7433",
-      "key": "0x447068FC018C59BDF3789FC45A5F36A22256C32670131DC381A5AC931AE3DEB9",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk23000-KoreanChapter000Audio-WindowsClient.pak"
-    },
-    {
-      "guid": "9ac5efb7d328634690495578495b4b1d",
-      "key": "0xE4E8B9626403BF5084E60D64298642B50FE0CAAC184A166F0CA0445B170A04EF",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk23001-KoreanChapter001Audio-WindowsClient.pak"
-    },
-    {
-      "guid": "b023f031e5c693408b5af9f84cda9bff",
-      "key": "0xCD4E39EB0FAE510D36A7F0F8DF4BBD7DE84CAF40E5CEE8CC21D391202392AD56",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk23400-KoreanChapter400Audio-WindowsClient.pak"
-    },
-    {
-      "guid": "1014f3aa420a0949828236951a8336e6",
-      "key": "0xD95E67F89612006BD179BEEA26735A393223C5C94911FF949D1B1775DFD361DE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk23500-KoreanChapter500Audio-WindowsClient.pak"
-    },
-    {
-      "guid": "26b4946b35e627469137acc866682e88",
-      "key": "0x627C6A4D8FD0A5BBA4C3BBD0AA76843CF0B69333D1E48C1CF83C6342D9D97456",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk23700-KoreanChapter700Audio-WindowsClient.pak"
-    },
-    {
-      "guid": "a1c822eab70c82488668af4f0fce4337",
-      "key": "0xEB7E84CC906004A16AABB81AC27F90C2861033F1AE6B66520878B114560D6853",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk23800-KoreanChapter800Audio-WindowsClient.pak"
-    },
-    {
-      "guid": "4469a3158a3f3b44a0d0ee4021c70ae9",
-      "key": "0x9E2CF644DAB4525DBF6D9427A7AF2A0170DBF7F9EA5E2EF3B504278400705940",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk23900-KoreanChapter900Audio-WindowsClient.pak"
-    },
-    {
-      "guid": "59fe3e57dc29e240bb209a2628899dba",
-      "key": "0x8F1A431CF34DD787A37B4E3EF115356F85D580AD697AB87AC8F6C63529A81F7C",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk4001-KoreanChapter001-WindowsClient.utoc"
-    },
-    {
-      "guid": "72d02fc9cc4bb04c9664d9fbcfb50874",
-      "key": "0x60BE25908F066BFF0C690CED4A1414EC06D738D21BE902ED2A8A1DACBC4C67AC",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk4500-KoreanChapter500-WindowsClient.utoc"
-    },
-    {
-      "guid": "8aaf6bfc428be341945622e3ccafce78",
-      "key": "0x0357B9A92F2085EF77910464DC19D6CC82C5C1302E1ECAACBFB6091B9B7B2FC3",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk4800-KoreanChapter800-WindowsClient.utoc"
-    },
-    {
-      "guid": "ed732958f157e746a79ed64bcd398bf1",
-      "key": "0xD3A48A55467EC9D070C507AB0B8899DB99ABCF0FD6BDD3C52A648FC31EAF3190",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.0.20-Korean-001/pakchunk4900-KoreanChapter900-WindowsClient.utoc"
-    },
-    {
       "guid": "4612a45451770643a1935f6d4c96c709",
       "key": "0x27F0A5D1722B5DCB6B61BE47BE901BE0707AC5C512C0478DF4C25D6A05ECD21F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.3-Common-001/pakchunk9001-CommonChapter001-Act002-WindowsClient.utoc"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Common-001/pakchunk9001-CommonChapter001-Act002-WindowsClient.utoc"
     },
     {
       "guid": "21b37b5d70632540a12720cfe5c6fa63",
       "key": "0x39C47BA24AC3CC585925FA4ABD7532A1A78E2726CD1B9B650124DD0383E7254C",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.3-Common-001/pakchunk9001-CommonChapter001-Act005_Sec003_Cut20056-WindowsClient.utoc"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Common-001/pakchunk9001-CommonChapter001-Act005_Sec003_Cut20056-WindowsClient.utoc"
     },
     {
       "guid": "bb69899a69989946a251ca89379ae7a2",
       "key": "0x79D42B0B19F502D887AF2F7415A5663F0EDC9CE8C40CB9214298908134154785",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.3-Common-001/pakchunk9001-CommonChapter001-Act006-WindowsClient.utoc"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Common-001/pakchunk9001-CommonChapter001-Act006-WindowsClient.utoc"
     },
     {
       "guid": "2a2c07188d18de408123fabede042d36",
       "key": "0x024D03F7EBF4E8D0A616B8F162877247A700A1C9C9CCB93A30E73A27FB0739B1",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.3-Common-001/pakchunk9800-CommonChapter800-WindowsClient.utoc"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Common-001/pakchunk9800-CommonChapter800-WindowsClient.utoc"
     },
     {
       "guid": "1addabf8cc117348b1a36c3f0cd21149",
       "key": "0x23B0D38660DBCE0EC973B1D172B7CCCC0A3C79BB191204C3A2FE90297CAAE802",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.3-Common-001/pakchunk9900-CommonChapter900-WindowsClient.utoc"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Common-001/pakchunk9900-CommonChapter900-WindowsClient.utoc"
+    },
+    {
+      "guid": "a8f8c0d071c7014e9698505353db7433",
+      "key": "0x447068FC018C59BDF3789FC45A5F36A22256C32670131DC381A5AC931AE3DEB9",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk23000-KoreanChapter000Audio-WindowsClient.pak"
+    },
+    {
+      "guid": "9ac5efb7d328634690495578495b4b1d",
+      "key": "0xE4E8B9626403BF5084E60D64298642B50FE0CAAC184A166F0CA0445B170A04EF",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk23001-KoreanChapter001Audio-WindowsClient.pak"
+    },
+    {
+      "guid": "b023f031e5c693408b5af9f84cda9bff",
+      "key": "0xCD4E39EB0FAE510D36A7F0F8DF4BBD7DE84CAF40E5CEE8CC21D391202392AD56",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk23400-KoreanChapter400Audio-WindowsClient.pak"
+    },
+    {
+      "guid": "1014f3aa420a0949828236951a8336e6",
+      "key": "0xD95E67F89612006BD179BEEA26735A393223C5C94911FF949D1B1775DFD361DE",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk23500-KoreanChapter500Audio-WindowsClient.pak"
+    },
+    {
+      "guid": "26b4946b35e627469137acc866682e88",
+      "key": "0x627C6A4D8FD0A5BBA4C3BBD0AA76843CF0B69333D1E48C1CF83C6342D9D97456",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk23700-KoreanChapter700Audio-WindowsClient.pak"
+    },
+    {
+      "guid": "a1c822eab70c82488668af4f0fce4337",
+      "key": "0xEB7E84CC906004A16AABB81AC27F90C2861033F1AE6B66520878B114560D6853",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk23800-KoreanChapter800Audio-WindowsClient.pak"
+    },
+    {
+      "guid": "4469a3158a3f3b44a0d0ee4021c70ae9",
+      "key": "0x9E2CF644DAB4525DBF6D9427A7AF2A0170DBF7F9EA5E2EF3B504278400705940",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk23900-KoreanChapter900Audio-WindowsClient.pak"
+    },
+    {
+      "guid": "59fe3e57dc29e240bb209a2628899dba",
+      "key": "0x8F1A431CF34DD787A37B4E3EF115356F85D580AD697AB87AC8F6C63529A81F7C",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk4001-KoreanChapter001-WindowsClient.utoc"
+    },
+    {
+      "guid": "72d02fc9cc4bb04c9664d9fbcfb50874",
+      "key": "0x60BE25908F066BFF0C690CED4A1414EC06D738D21BE902ED2A8A1DACBC4C67AC",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk4500-KoreanChapter500-WindowsClient.utoc"
+    },
+    {
+      "guid": "8aaf6bfc428be341945622e3ccafce78",
+      "key": "0x0357B9A92F2085EF77910464DC19D6CC82C5C1302E1ECAACBFB6091B9B7B2FC3",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk4800-KoreanChapter800-WindowsClient.utoc"
+    },
+    {
+      "guid": "ed732958f157e746a79ed64bcd398bf1",
+      "key": "0xD3A48A55467EC9D070C507AB0B8899DB99ABCF0FD6BDD3C52A648FC31EAF3190",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Korean-001/pakchunk4900-KoreanChapter900-WindowsClient.utoc"
     },
     {
       "guid": "e43e27c91e35d743a6de11465b9608a6",
       "key": "0x185FA50CD50FFE530A019122991D45DC5EC35ED88BCDBDF1862209B314307AD4",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10000-ChineseChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10000-ChineseChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "d65624d5e7fc1144839ac7eea52d92f5",
       "key": "0xE9CAB2375AE1615E4EA67D430BD350DF0E34AF02355D5CA729F2DCE101413123",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10001-ChineseChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10001-ChineseChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "1cd95638c8e4e143aed0093819dbd702",
       "key": "0xCCB4F38B4C10873329D0E1032B6722DAAC71D4BEEF6EF5E445DD3640AD4A2A10",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10002-ChineseChapter002Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10002-ChineseChapter002Text-WindowsClient.pak"
     },
     {
       "guid": "1b791fc4ae3d8347a01ee675ddda7472",
       "key": "0x75AAA08E4B581E15D1BB64B0E10A16BE3BC9BA57D15A862F60DADF84DA47E5FF",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10300-ChineseChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10300-ChineseChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "bf2a3755b086a1429cbc7fb197639e0a",
       "key": "0xCBF93EB9452ACA8DECB092FAC571F11F6B02B2033D051665DD8C5ECBBF653786",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10400-ChineseChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10400-ChineseChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "b274296999c34a4889840684f286d734",
       "key": "0xDB6CF559758892519520E23BBF91EE77E5866E6F2A628DFCC188604E6D1A010E",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10500-ChineseChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10500-ChineseChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "65b3937f6309a744a99bf235a40200a2",
       "key": "0x03FB53FE60FF9A8107FADBC665C03CB7D803199706435D6A5DDD87EAA201397E",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10600-ChineseChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10600-ChineseChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "bd6aeecd4311814eb2e8dca4fc8287c8",
       "key": "0x2F015479800CD5C3991C40484D3F95BA467556E5453AC297AC1E4FCA7EAC031D",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10700-ChineseChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10700-ChineseChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "1b008e3c76481c44afb20b5d0b4385ca",
       "key": "0xD335402EBA5AF5C60EFF9B9B775208010382F58FA8224CCBE259BE79BBF981F6",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10702-ChineseChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10702-ChineseChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "681555b58855274d854465f7a1981855",
       "key": "0x83BEC5F87EC93FCD43F54BA0013F1311BD464DA8FA8F09C2D6BEAEFA78E46BD9",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10703-ChineseChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10703-ChineseChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "b52c29501885f2478c8f902baa00cb25",
       "key": "0xD6DAA4A7A0E3DD4364A7A99C4A66F655E88CE35DF63FD9A3E5BB55066B66A560",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10800-ChineseChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10800-ChineseChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "3ff46378079d994f9d2302ac9527e64b",
       "key": "0x4BEBCA76CEE45A2D37BF7C62B50DBA2DE8AD94BAA8AEB22318DA88B565DF6690",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10801-ChineseChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10801-ChineseChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "5636010598393b4c94ee98d8cc7a381c",
       "key": "0x8A4773DC3CA565129C77868FBF163F07A7BB658B9DF38A9AB4FF948B58557ADD",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10802-ChineseChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10802-ChineseChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "33fd8d0a37817844b650e8bd97efb076",
       "key": "0x85C8581C0D23C8661CC83542003351DF5D85F45DB61E33412A9923F3FAD481AD",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10900-ChineseChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10900-ChineseChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "5d234f383c344f4a94d2c28732489048",
       "key": "0x07B6BD1E6DF34CA63045EEFC5B2639F89888FD4D883CF95B59AAEB6AE11A9D17",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk10999-ChineseChapter999Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk10999-ChineseChapter999Text-WindowsClient.pak"
     },
     {
       "guid": "0b0f2d96c755cd44a4d2980a486c2919",
       "key": "0x1D394304E37E744D58C020C0DA2157F8A83625FD650A91653A6ACE859D3D9091",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11000-EnglishChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11000-EnglishChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "67a5197574f55a4cb2eff61e981e376b",
       "key": "0xEB052A71BC5C7722A4260D5028A423BA27FEB9EF06C84D4804D2CD3E914FF9EE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11001-EnglishChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11001-EnglishChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "73f2dfdf446e4c4ab2207aa46cf60615",
       "key": "0xA8B48FD0A5C1DC571962612C87BC55DC32A1CD6E57ED40AF9183288A3C701230",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11300-EnglishChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11300-EnglishChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "09d4170af53f944fb81fb35bea3efc98",
       "key": "0xF81C0C74F6BE368B96A319648EF9FB8D14E0FCC739C1C6E17BDF53208587AC8E",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11400-EnglishChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11400-EnglishChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "67f0c1e43dbf6b469263c2439cb61db5",
       "key": "0x6534DDB20C560B1373C324C986B2CEFCFA28E8B0CDBBB7A499652949E42635C4",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11500-EnglishChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11500-EnglishChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "29feb81676c80a4e809abc3c41b9c36c",
       "key": "0x05A99EC878225CC0A527281D24FF809CB313806EB6105166FA7862CFBBC2AD02",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11600-EnglishChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11600-EnglishChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "f0672508a7754d48ae4d75e77eb55156",
       "key": "0x6E831B4F2DE3B164DB131FE4E3EF0947F9F2DF70BF3F10E894244BCE290C0A9F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11700-EnglishChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11700-EnglishChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "492001d2e17b6e40a3c617b0252a8a4b",
       "key": "0x8B3350FB2941C2298DAD321CCC5FEC23098C871517A1EC172F8988DDBCD1EA2D",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11702-EnglishChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11702-EnglishChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "588af4163f682c4092f75756614d74d5",
       "key": "0x24396700FF34D2F2CD773C6F615A0082ADA55C5E95AD62ED5F3AD07B1E9D40E3",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11703-EnglishChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11703-EnglishChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "9a02a3085fb52048995745dd6abc7409",
       "key": "0x51745DE8301F909555B5B50058A6CDD5667CFFB983ED7C435DC92349C3B6865B",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11800-EnglishChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11800-EnglishChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "7a40307747e726409c518a47fd057301",
       "key": "0x3180D6E14C2062F8E9326B7A89B85A315CA8ED4FA892966F82BE6AAF38E246EE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11801-EnglishChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11801-EnglishChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "be1787bf37705f4389050ed7791e3788",
       "key": "0x42EB2BED1D806C3D8DED6324FCD97D57444A711D0DB01254AB9DC2CCFD2E2515",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11802-EnglishChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11802-EnglishChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "4ba5ece5f7297f489a434a50e84038a5",
       "key": "0x5ECC06EE2DDE9433C1179023D79D6DF9556F51ECBC32AE7FEBE145C0282F73FE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11900-EnglishChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11900-EnglishChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "05645f332330e34391cb5580d6e83161",
       "key": "0x1054758252E133A5A8067E378111D149C1CF527364DEB6CBDC65C8FBE2B7A27C",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk11999-EnglishChapter999Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk11999-EnglishChapter999Text-WindowsClient.pak"
     },
     {
       "guid": "d1a1771987c59f489cf9d4b3066aeaec",
       "key": "0x03A78E7BD304097DBCD917CCB200D1D8A41A0D21617BB84DFFF00B1F8E5EEDCE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12000-JapaneseChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12000-JapaneseChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "55a01db8da42ae46be0734aa1811611a",
       "key": "0xBBB5297428DE07986D1009D8621C5D5C6666D50C8C40F96440CA1CB7CCE839E1",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12001-JapaneseChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12001-JapaneseChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "8efc0a180d54764d9033dd1c758692de",
       "key": "0x865FA760022D1492FEF4EBC44B6D672287582FFADD595D3EBFE1B303BC9A1F7A",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12300-JapaneseChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12300-JapaneseChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "6e13fd70feaa5e42a21d9113cb4b4c7e",
       "key": "0x17B9F18E1C4706CEF7D4B7B41636C9CAF5A262F8A73CD617BC5A5980569B8F77",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12400-JapaneseChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12400-JapaneseChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "0ba70c613c4d124c96f4aef6864797d0",
       "key": "0x1B400D5F3DF3CD4DDCBCC2CC648FDA8DD6176D3508496C5F3B47A72163086910",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12500-JapaneseChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12500-JapaneseChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "bd25cb283c5af9498b114351119c600a",
       "key": "0x207C7564FE2A43D6463A67C454C628D1EF93F26FC30C864144D60744BB1DC6A4",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12600-JapaneseChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12600-JapaneseChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "3a4fdd56073e5d42afe81b1b0965f458",
       "key": "0xB10F7BD03BC0764FDC2327E15055312834CB3FF0151C1BE85E3946113FE5A3CB",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12700-JapaneseChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12700-JapaneseChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "d3d13651651d124b80ff7f8b45b1f8d0",
       "key": "0xC53B8A45F113A5FB4D602389EF17F57F63FB0CA114870A83C961F33C7A506051",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12702-JapaneseChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12702-JapaneseChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "19dba0229f01d8458303344ac9b31f1b",
       "key": "0x08625D0A0B559E76BC39ACAEF12DD2CB23B41C419362F24ED3F51F48F82D0887",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12703-JapaneseChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12703-JapaneseChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "9090f286761deb4ca7942605c34b9f57",
       "key": "0xA72ED13856A5A953A647D4613BC707ADEF878D06B70EAE95FD68519004D1114A",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12800-JapaneseChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12800-JapaneseChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "8d5bfe59215dad48abf231b5ad844043",
       "key": "0x390A037003BC9F396674227623025E2FE2C9F5A5F634636457721EA15DA81ADD",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12801-JapaneseChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12801-JapaneseChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "16e79c254c5a7946910d20ec046af1b1",
       "key": "0xCB9E44287E532C2916FDDAB764087CAE7C8487B9B1E4B5B3B08E405F48125A23",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12802-JapaneseChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12802-JapaneseChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "4cf8216b4755cc46acc715f408a38f46",
       "key": "0x76089D8332A2078EC3529FF63C5902C34BE746DA81DA2106EBF8CFB3460597A2",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12900-JapaneseChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12900-JapaneseChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "c5e961b2261e1a4ba4886ec391bbd3c6",
       "key": "0xC33DE37919F397B84B649114D158F4646A900193E2E16C19DDB5A1CC9FC93CAF",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk12999-JapaneseChapter999Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk12999-JapaneseChapter999Text-WindowsClient.pak"
     },
     {
       "guid": "b934ee2cd3b732499292679fb210cbaa",
       "key": "0x2DC449F286E15FE392B17B929416CC73A11B14846DC870FC1259F9FDF7A0EC19",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13000-KoreanChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13000-KoreanChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "d1e5498aa0b6834aad57ffc07e335942",
       "key": "0x317B407488D059E9AA18F56577E8F39DFEB69CF790630AFD14DD12A0FE4CDD6D",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13001-KoreanChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13001-KoreanChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "a2ed153535a91e47957e8e6d3c627f05",
       "key": "0xDACA84BC6D2DF6840A3B89B7DF26B72F52997E2F1FDCF9B6EB6FE1F8D6B0415C",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13300-KoreanChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13300-KoreanChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "71f8fdd359d49e4a9cacf841a8295608",
       "key": "0xA96540563449E58B2690F7DBB121B3288F0B73B8AFFD2152249FE8ABA397B402",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13400-KoreanChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13400-KoreanChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "9dd61b31c48e4b48bc2f00148aef5b5c",
       "key": "0x1D89CAE41063DE141C9C2FD04B407AAF93399548BBD8733FDE7FBABFB369436E",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13500-KoreanChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13500-KoreanChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "3b25ac0bfedc3c4898f3624b14e92949",
       "key": "0x5DE2C73FFB9F4208E5CB09E218D5034E6B5D6DE04CD8245C7D896AEC975653A7",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13600-KoreanChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13600-KoreanChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "ca8a79a8e0b2cf469476778ad3837c8b",
       "key": "0xB47EF2D016698930546537D59D33944FE9326FA20BDE69A5F30C1844D35925DB",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13700-KoreanChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13700-KoreanChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "b5cd71fbc1316f48ade94080ecefaf48",
       "key": "0x68E4429CA0F19C5079B8DE8DC57EED625798B685F6FB0DDB1148F0C2FA4FB7AD",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13702-KoreanChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13702-KoreanChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "7210d7e2ca57cb4fb2ce7578a689b5dc",
       "key": "0x0ADBA4D368D50ED7116CC2E4D8BAFC530F6EDA019C992177046CA9EDC15C9F5A",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13703-KoreanChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13703-KoreanChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "eb4de7dd3c86374391c0c154e143bb54",
       "key": "0xAA75D66F3ED77DF5292F7A9984C8EC885D2B5CEEF0972E06AE5923DE42E544C1",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13800-KoreanChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13800-KoreanChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "c44cde538289c448bdd1973f5bfc59f1",
       "key": "0x1F390F02FBD82CC76DB3C79D0109B5D45452045760811507672E7751281E9B08",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13801-KoreanChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13801-KoreanChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "8161edfa676ef74ba0e1b569002ca478",
       "key": "0x98AD8FC94F685F3CD84842C5D74ECDC3CCFF7501CAF5C48398FDCC0216349389",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13802-KoreanChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13802-KoreanChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "6a79b5766563f444a701466c9603044b",
       "key": "0xE0788BE1B2146720C1FA551531C6E04EC77040C27B56552D37EEEBE79471FBE8",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13900-KoreanChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13900-KoreanChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "f227124c0239d944840e9a404d291523",
       "key": "0xDD4D7E55AA3E44195C32467007CCB9D239C85BB995C19D52BCA3757A15045013",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk13999-KoreanChapter999Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk13999-KoreanChapter999Text-WindowsClient.pak"
     },
     {
       "guid": "27b86cb59aad5f4e9a4b7ae840836c33",
       "key": "0xFB5BF049A284F88003BBACF7389708725E3B8C27C04DC8C3010CE6875F94D844",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14000-ChineseTWChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14000-ChineseTWChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "089b380906d6fe4abc976ab0540c9654",
       "key": "0xE9A7E00FA75F9A484F7552F90DAC3EDD87172CE9C319E5E61E1C47305B8A6618",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14001-ChineseTWChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14001-ChineseTWChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "07247bb04c05504abad1fc4bc91d8077",
       "key": "0x40D2B4E5085F38F76C1F14E2D3E086A1780AA5170FF275852D0A238B5EA7FC70",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14300-ChineseTWChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14300-ChineseTWChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "32130c936569c84a80f60209af4b0d46",
       "key": "0x5848B3E9E161660BF1AD9B8FDE578691EB71E553FD4EC8164BF4254218098309",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14400-ChineseTWChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14400-ChineseTWChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "582c07ff7d6bce4b8f950027287e5c62",
       "key": "0x845E6AAC9E323E68F4BA69BC5EEF7CB3588ABAB652D1AAE683C5C791CBEE403B",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14500-ChineseTWChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14500-ChineseTWChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "345b81312e4b424581c346838015228e",
       "key": "0x6EA3450F3DFEA1025BDC722558F4E655851284FFB2FBE1E05B7CA91EC21EAE17",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14600-ChineseTWChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14600-ChineseTWChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "903f76505e199145b0c73a6f3c8dfc53",
       "key": "0x0FB55BB4BDFF5A8332F27D825A231461E870AFCE4AB4D521A5A92009E3AE7127",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14700-ChineseTWChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14700-ChineseTWChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "8df994db4b50e34f88daacf4aa64893e",
       "key": "0x8C93A578447021F4BA0986AB2BD4E8B4701E985A5CFDEB1E6AFAD478DBD0CB16",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14702-ChineseTWChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14702-ChineseTWChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "acca00e02745344bbfdb4a9669447267",
       "key": "0x887275BB52A55E2FC72775FF4CD30079491960A5DAAB0B1D34A1FAFF02A9F8C4",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14703-ChineseTWChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14703-ChineseTWChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "57363677c35f7646ad49aa91af7b1952",
       "key": "0x32DDEA29962FF62994184EFBDA5E3D9BE39F03F1BA5BDD212CE9577B4BE9B0C4",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14800-ChineseTWChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14800-ChineseTWChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "511b3efe50a6d240893a739eb6b6acb4",
       "key": "0xAD12A927D1CAE6B2E71EC89D1CB3F4B440677448143BD6EFE620C81B0C58DE1F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14801-ChineseTWChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14801-ChineseTWChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "90680c64de20524c897220f7bc2da995",
       "key": "0x13F3950C30D5DFF338921F8AC102AF8F101181A21A137894B7DFBFA043D57FC7",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14802-ChineseTWChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14802-ChineseTWChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "44b70697a447f8458ce7e0b362ea615b",
       "key": "0x1B2345BF710036485A0FBD6E6DCBCBA95A7C2303770DA8060F39A372D9D598F2",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14900-ChineseTWChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14900-ChineseTWChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "cbb3c6d0ffbd1740b1fd5aa0cd3d3b8b",
       "key": "0xEDCFB46F5F4B5BF1349485822E66596557BD18E36CCA8C65F583ED3E5C935FA9",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk14999-ChineseTWChapter999Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk14999-ChineseTWChapter999Text-WindowsClient.pak"
     },
     {
       "guid": "3530918b0cb14940beea8b3d8b2c2137",
       "key": "0x03BBAD27017D0427DAAC222E63E7A42ADE1ED3E8D86C086F2B1854C90B6AFFEF",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17000-PortugueseChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17000-PortugueseChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "499db3f8ad6fa040b43cf652d231b9ac",
       "key": "0xFCB72CEDF1D797D96CE920A7E999B8BB6C5BEF392C039F271D1EF9297DCC81D3",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17001-PortugueseChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17001-PortugueseChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "2a74895e05907740a2e006da04cf4c2f",
       "key": "0xF93CB9E39D13D1BED764D4E0CB9B424A9E4FF70B231D4E23B98E762D1C6E5FD2",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17300-PortugueseChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17300-PortugueseChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "b43337a253465a4c9ba8a607d194ed74",
       "key": "0x6CBF03EDFBAAA5F9392A0215A4A77401822DDBDE2CFC79E4994BC629647CEE92",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17400-PortugueseChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17400-PortugueseChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "9621f7e3163a144d8071d596549c207f",
       "key": "0xB32FD0B6486AADB990AE36EA68DE27A514A29A3F248C103434A4C5987DA07723",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17500-PortugueseChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17500-PortugueseChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "8035d2f77cb3d142a315dc84f4c16eae",
       "key": "0x6A8156CB0542FCEDC1B6E3C2DA1FC4171273D2D716C23927615242DBD487FE88",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17600-PortugueseChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17600-PortugueseChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "9c5930c9b297ac44b00003fefe915f31",
       "key": "0x8BF86DFB30100CBE52AADC480DEF47E6902DF8F071DD595246E247D71FB0D344",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17700-PortugueseChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17700-PortugueseChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "9895c193c8567a41b7e62f49b7f1c54b",
       "key": "0x31C409FEE199B66F85B4120EAA828E696F4F5B859B287356039E83847F56AA57",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17702-PortugueseChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17702-PortugueseChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "d3c69113e643ab46851d10e3752c95c7",
       "key": "0x7AFBDE4A8FCA4617F455A72063B0663CEFBF5060EC8BE13E00B8F08A7C8716FD",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17703-PortugueseChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17703-PortugueseChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "77ff4bc19c687045af19e60fbfae61bd",
       "key": "0x13CAD2D84D8D5FA3275D59A46F9325003F750704A1CADFF6B77BC43B4316EE79",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17800-PortugueseChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17800-PortugueseChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "818887ee91b8bf4b89cf4501f9734db8",
       "key": "0xCEA8BF5F1886F8BB9D0AFCF48B27B591F4F97C327FC01D55C2387A84DEE848BE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17801-PortugueseChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17801-PortugueseChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "66373941b3c54d4591ddbe87d42fda54",
       "key": "0xFC989FA88D1008F1F95775AF4F14EE8C476EB7046BBA57FAE162F51E4483F68A",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17802-PortugueseChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17802-PortugueseChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "4402314f199cbc439e066cacc9b45c80",
       "key": "0xC63936BAA5BAA2E3C7872789709F1D4DE80822F2E7E0667D2CE2736A98EE21DD",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk17900-PortugueseChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk17900-PortugueseChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "19886b8f0df88e48ad0402cd3dd15054",
       "key": "0x89ACA0CBF9C5D3C7684ED1F35D93286AEBAE7E23FA6E33C002C82076C27BB698",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18000-GermanChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18000-GermanChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "58db30408a525c4fbfe7c5267b4b4e0c",
       "key": "0xE145471AA229AE37C8F155A3476BE94F8524A3E67C217F9AD83B76C85543FB66",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18001-GermanChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18001-GermanChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "1fb5e2a48e43c346a86b270ed7a44d4e",
       "key": "0x2F99DBE7E9A3294C782DC3DA153121014B6D77590549A7A7BDD01382616BD94A",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18300-GermanChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18300-GermanChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "07080dde4879444c929bf3c57f8e09c4",
       "key": "0x87C780119C545258000D1BB8C42B0D2B51A74F8FDD8AF88BEE9D82768A071467",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18400-GermanChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18400-GermanChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "8dc63cbf7913c44a8e7e9f38946ea641",
       "key": "0x5C70796D9C0A85A03F457262983A3861D86D393F7E2362541CC35F8C54D70454",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18500-GermanChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18500-GermanChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "57b327ace43be440bcd13a2f95a23196",
       "key": "0xC4BEADDEB93D87FF633C225B5038E28F59B76621CFA1C73582513D5B153B9AFE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18600-GermanChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18600-GermanChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "26283ac4313e7443bb0006283173942d",
       "key": "0xC2C11FB9B4B1853B6DFE159ACCC7D81369F282D5BA83121AFF4F8EDDD5DDE75A",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18700-GermanChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18700-GermanChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "7a210e3525254b46b6262cfb90e93cf8",
       "key": "0x704264B9E4B2AF32AB0B0C1A74217C90AE27DA92AD0F8FBE9FE649A17B7C8156",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18702-GermanChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18702-GermanChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "9a935d695a65b347bd8eaf4915a3d72f",
       "key": "0x28984DACE348E5FAD915A4F8D83F8584732F309BA22392B0D274EF6A90864EC8",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18703-GermanChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18703-GermanChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "43fcb4c773d068478dc78fdf0ec8854b",
       "key": "0x9D01D96C77F8FBC7C95ECC5054ED721329521FA6BA628FC4DD08ABA50C7284B5",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18800-GermanChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18800-GermanChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "e1d3ca9e66ce12468bf108f6343f2537",
       "key": "0xE47AE9D9C29EE63E88500E322A51BE5FC2C0713292005B013809639DDFEC016E",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18801-GermanChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18801-GermanChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "0ba0725bc3cfb44e94a2f8279b51b833",
       "key": "0x7A83A721B4808E071A9907DB12233745E80F63386C78E990B22D8959370317D7",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18802-GermanChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18802-GermanChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "d929daf4d03cb54498703d4884481c95",
       "key": "0xC7D9D2E642CEE9A8191DF6A446A4EE039C2A4E712E16D45E6270D9816933579B",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk18900-GermanChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk18900-GermanChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "78375d055ec3ae4785c70fccfe8bd494",
       "key": "0x839E10FCB0426B3E6B28C7B0EAF11954BDDE59F388BC2D2F25D00CECB589424D",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19000-SpanishChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19000-SpanishChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "7746995769ff9f4a86095fcbc9b32d2d",
       "key": "0x5C41EA962D487888D86DD80941A62B29217A2334DF04AE201956CF78D97FD31E",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19001-SpanishChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19001-SpanishChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "eb9447b82078c1499e507d74dd9858f8",
       "key": "0xA33445271131F08742AC416BAE7F78C51233CB91D59422BC9B3D31C86B4C1111",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19300-SpanishChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19300-SpanishChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "510ab9f768f81b4bb6206bc95d839726",
       "key": "0x1730371D8BB67A280145D606A8345FDA00F6A2A2FEA6E06EC929C488D4EFE91B",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19400-SpanishChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19400-SpanishChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "ee89556dcc0f8d4f931db302b824f401",
       "key": "0xC254B560E9495A0C4DF3741A4E846B6D18EB6A3BD625BEBFCBE5B0761AC878F4",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19500-SpanishChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19500-SpanishChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "c8fd6807ec83d247b7e9590b7216b9b6",
       "key": "0x1DCC16A8C6B3C1C4CF7F4012BC7F16997483D77D37101250FBF79DBAE81DF080",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19600-SpanishChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19600-SpanishChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "81314a8476b84d4e8ad33a8c0ccf054d",
       "key": "0x9F9F1EC870ABF5522981A2C540AF12601B96680CB9216EB1E4B52BE19A124D7E",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19700-SpanishChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19700-SpanishChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "4cb31a04276ef6459f77646cd4c79e6b",
       "key": "0xC6AA38C95124EC6E00E14296B4DE9BB4253672D5F66046997CEF7F168BA7C1FD",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19702-SpanishChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19702-SpanishChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "feb19ea004f3a841a7e2c75237289808",
       "key": "0x23277C9420CF6DA2B60AC63B063564784B84F5D467E7F076654721F8DE34BF18",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19703-SpanishChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19703-SpanishChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "364e3dd3bcdcc14fb56163888e46029b",
       "key": "0x01042F24EAD3366B32AC56D190C2375C5562ACCDCEE35431B6545F8C54CE4D03",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19800-SpanishChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19800-SpanishChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "fc13b1146233924ba98b98640099f91b",
       "key": "0xB57AB940B6F08A89E55C3D3D2CC53530080E885024B847178BDE005FEB3CFD5A",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19801-SpanishChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19801-SpanishChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "ac4c6dff4b847342b66a2b5e0e2c8a02",
       "key": "0xDE933643AB76B1F713C48DF363002456D41B5BE4C072BE13304EC34AD8BCB21C",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19802-SpanishChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19802-SpanishChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "d07e1d06d272fa41bf8c60f0b6cc80cc",
       "key": "0xA1738FFFB536924864E168A0BEC8A034F89F81690A976975919A60E21D5A3A98",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk19900-SpanishChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk19900-SpanishChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "0c0ec5266cd9bb48877920fc61bfe5a9",
       "key": "0x75B2B48886D84113C5CAB48F2A6436137A6F9096DBD13EBDB1F651809AE8C7CE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30000-FrenchChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30000-FrenchChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "b35bb672c8a0a940a5d4cf424bd2084d",
       "key": "0x7F6C742FBCCE8D86322EC72E50A2CD34663CAC01F82B625D13DC8EB689D01F40",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30001-FrenchChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30001-FrenchChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "6c2bf12991696041a9f868a1913a886b",
       "key": "0x7CC444E40A70B4B47729810D914A72F1E522F9C4F4192A609E88D1CABFA8C512",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30300-FrenchChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30300-FrenchChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "7c9227ab28a8384b9aac14567c262438",
       "key": "0x5CB0BD56AD3F8D276527267F75A5F30A08A057D84EDA64DA661353F537BF1657",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30400-FrenchChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30400-FrenchChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "3ed903ddeed4db47a6d0ed380fa25f52",
       "key": "0x4313932FB610355261B007ED2270E1555B179DBADCFEA189AD1B8E51A37A187F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30500-FrenchChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30500-FrenchChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "589a0977677af4488ffe2d1cd3ee7806",
       "key": "0x80CD357B47B8CDB38FBE3997C57BDD985924C02E1BF993954D2E2711D57BA494",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30600-FrenchChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30600-FrenchChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "e60f60804ac6524aa1d32600e5dd16d3",
       "key": "0xC58F76B672EA6D76BE2E8EF61BE5A8B8BB514FE14CB164DB8648469EA05801D7",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30700-FrenchChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30700-FrenchChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "da3c4d6cba3e9645ad315a3b3131c003",
       "key": "0xD88C8C936412C5640547026AEEF2E93AE71E258758F58352E33A87DC3BB332F1",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30702-FrenchChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30702-FrenchChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "49bfc6d36769e4409f76355790a8ba84",
       "key": "0x67740378FEA5EA5B217104D67CEA8DA3FBA5D9BA798293ABA6F640F053A66953",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30703-FrenchChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30703-FrenchChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "2298f7e2b8953845b5b5c5ff1fec3f8c",
       "key": "0x274D1D91449F59506ACCC91C73EDD59FC26256B471C8E9B816D4DDFDB025AB52",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30800-FrenchChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30800-FrenchChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "0beb6053c5886d47b0509c54d23ae082",
       "key": "0x7EEE4C34BC2B9EEB6C02E3EDE538714CE1700F1E8F700C1212C80A622540D02B",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30801-FrenchChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30801-FrenchChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "579cf41269e9a74aa40f73a69c3ba652",
       "key": "0xC9BC55AC011D3E8721847F6467CC27EC3A0BFC92CEA975C9C88FDEA13E34F077",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30802-FrenchChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30802-FrenchChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "bb267e807eba4543b3029a1574faa039",
       "key": "0xD3BAB2612A66055CB20CF44C5D5A903C48B4F7A6FF1544A6897F4CD8068D8637",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk30900-FrenchChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk30900-FrenchChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "07f0acee7bd79f4ab5bbbd18d43f9d53",
       "key": "0xE844CB2FDA6F6151496B93EE45AC30AF3B46F6D249BAE008B8EFE6141720769E",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31000-IndonesianChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31000-IndonesianChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "9886ac5945db4b4e885aef958b7a2b36",
       "key": "0xF5BFCE6E6B99EC13E5B444496530523F33BA4E280DC4215B2AAB05F0FB7DDABF",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31001-IndonesianChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31001-IndonesianChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "5cc51cdcae53c84e8716a7928dbba8c0",
       "key": "0x4CBEAA403ACE739A6E3DBAF4DE79C4051F942D6B1AF2C9F4042064E734D43191",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31300-IndonesianChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31300-IndonesianChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "cf882789d81d0646a466231a2bf29e95",
       "key": "0xD81DB5D04F100EE1C3DCBA381984BC51FC825D04AE5628B4951FA3B643967C7C",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31400-IndonesianChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31400-IndonesianChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "181ecc40b46a7e44baac33295f165f95",
       "key": "0xE03F74F5A5BDB6AE49D26FFDB9019FCAE2B1BB8184462D06999800CDD80B6B7F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31500-IndonesianChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31500-IndonesianChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "9ae6056b99bab54588e0e5247d53fe80",
       "key": "0xE7199E6180A2796EDC4B5C415D9DC3D4CF2C035006D3B54C873372650BD3947C",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31600-IndonesianChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31600-IndonesianChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "475fb7aabf13fb4faf6f8bc5451cdda1",
       "key": "0xBAE0196054403A006E41F01753EE234C187C765D8BFF4834E79F5058B653C05C",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31700-IndonesianChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31700-IndonesianChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "4bac417d3b975f4fb15cef480c09af2b",
       "key": "0xA2DD39FDB67C45B35D18CFFB39B07786BE0C08B4770188719923595A50069026",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31702-IndonesianChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31702-IndonesianChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "bfb13051d3dfaa4184e7c008b23f3a96",
       "key": "0x86EB1D4F4FE507B9568351B331AD09E6E2926B6BE6B45954D392F53A9549C708",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31703-IndonesianChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31703-IndonesianChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "5de0bb6b7d769346999225323dbacaab",
       "key": "0xAB7446DD89FFFAA25112D6F7D61DED6F9A7E8BD706234A83F007A8A9B96C5094",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31800-IndonesianChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31800-IndonesianChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "5e1f32dab03bde4a983812cdce832d2b",
       "key": "0x75630C474BDC69D9180AE2A3318E0037BC3124110F8A23B5910CA307EC7904AC",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31801-IndonesianChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31801-IndonesianChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "f1b77fcb32c66e4f9fdf3746afaabfb0",
       "key": "0xD56846C90C54E594B45CA280C857A0DE659583C8D3E4B6B7887755FBD4024335",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31802-IndonesianChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31802-IndonesianChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "555a7a12b6e8a54b83456280b31061eb",
       "key": "0x46469D699A492711621ACDC4C555747F0CCD947DDD7BBF2119FAC5C55CC9E89F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk31900-IndonesianChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk31900-IndonesianChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "902ce1c931d3354d9e9f92129a53e713",
       "key": "0xD70AB49A1F9550F149C1D36E3B50EC7FCA333027A71D7FCAFC21F9E269D3D887",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32000-RussianChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32000-RussianChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "2d5277b57eec954580f3b1ca3345443d",
       "key": "0xC98486ADA2098A0FD85916E1FCB1DCECDB37CD44C0BDADE0BC8879615290C150",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32001-RussianChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32001-RussianChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "f0f9b36c3a2f804da7c8f3e79a3e8025",
       "key": "0x495FA70A314B0C87F54D7D4E1373DF607FFFC5A633B7D923D0EC12F764036F13",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32300-RussianChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32300-RussianChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "59cd51b0b09ffa439abf8e35e83a73c4",
       "key": "0xC99A0B616769D60A0DDBC25908ED002E34C6AD804C940C681DB232DC0F20B7E1",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32400-RussianChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32400-RussianChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "ce22022a7df1d84a8e8570e8890f5e45",
       "key": "0xD5BD8475F441781FAA773C2623A98D2760223AB6369619F3D085DAB968ADB38F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32500-RussianChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32500-RussianChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "d1f159425eca2647b0ac1414ed100dd7",
       "key": "0x8A390635AFB7FA2E70D64091934E86E83C535E8143009AC1484250A50B4471EA",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32600-RussianChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32600-RussianChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "8c09837072baa546b174e945142bcac7",
       "key": "0x12C5685F1D60B212FAD96FFC650C49981F45BA7D8A0026971CD99CB8CBFF0CEC",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32700-RussianChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32700-RussianChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "c5b4b15facdfc44fa3ff6dbc7128fb99",
       "key": "0x0F242E50599135765D82EAFC6414ADC7A9CD2E16198FA919A903B9E260F7D20A",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32702-RussianChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32702-RussianChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "4811e58feebd38449b37be23d62c8a65",
       "key": "0x66645778FC8280AC9717F2E8CF93ACDC768C763267FDA6E5641BCD9CA6DC19E4",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32703-RussianChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32703-RussianChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "4dbf585126e608469e5172f2631c1e87",
       "key": "0x6534CF333107EF845044FF2FAF45D15FF0656F49215ADE853422D7513BB561AB",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32800-RussianChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32800-RussianChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "c6c58c36aa04fa4982ab180f1a635760",
       "key": "0x96A60C6574626E2999FF719A1D001E2D0C185DF29603548899942F94A258D02A",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32801-RussianChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32801-RussianChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "4bf0dfc5ef28dd41a3b4ac4b3457661f",
       "key": "0x42187F0A785D229C7A4EA4059838CDAD6F698E2F0E8D5FD1B3A53095AD5876AF",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32802-RussianChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32802-RussianChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "c15444a5f4189f4494b890905a848167",
       "key": "0xFB55D33EDC9770E968CCD4C8D7640A7B9B96A68800C0F0D9CAD50D497D9F4088",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk32900-RussianChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk32900-RussianChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "aa84446d6c72f7489e11584e3be71317",
       "key": "0xA6115EC59D12227CA32CBBF7A31E1E24B38A9BC29AF7D9CB359683329BE03BDF",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33000-ThaiChapter000Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33000-ThaiChapter000Text-WindowsClient.pak"
     },
     {
       "guid": "2198e9090d56f448b4b252146006711e",
       "key": "0xF2FD455D8E8782D46E0D8F82B3765E3F54E189E7663E9E33FB1B356311EE210F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33001-ThaiChapter001Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33001-ThaiChapter001Text-WindowsClient.pak"
     },
     {
       "guid": "65affa05ae17314baacd07cc235cdff4",
       "key": "0xDB6389E82950B1F72E7CE5D34A050CADA0A81F9B18FFF33B7D0FCEFB15E6B028",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33300-ThaiChapter300Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33300-ThaiChapter300Text-WindowsClient.pak"
     },
     {
       "guid": "09bce22318cf2c4db42d40269ade8d6b",
       "key": "0xE00655A7330C29D489D11A0293938BBB4DCEAADB297019E533CBDBD6599A8FA8",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33400-ThaiChapter400Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33400-ThaiChapter400Text-WindowsClient.pak"
     },
     {
       "guid": "b7942c91624ca74981bf5050c78b9e36",
       "key": "0x2AA2448BCF65F5A878E1279FB45BD1C275CA71CC92E566DAFA3C136C1EB09D1D",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33500-ThaiChapter500Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33500-ThaiChapter500Text-WindowsClient.pak"
     },
     {
       "guid": "be829ab10f737e4b829e653a1efbcb96",
       "key": "0x76AA6F619F0A0D7405BC5FC2F094157E1BC55E08ED18C5D45C45159860612F3F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33600-ThaiChapter600Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33600-ThaiChapter600Text-WindowsClient.pak"
     },
     {
       "guid": "727fdcd16ed31348a18843ac953c8846",
       "key": "0x9F100A2C8861C8680D312EC60BFF15F62210B82B0C5FBD515CDC9755E8EE4A0D",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33700-ThaiChapter700Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33700-ThaiChapter700Text-WindowsClient.pak"
     },
     {
       "guid": "d849acbc82489141a1334a395c9ba35f",
       "key": "0x09C9A8E3B7439B3C7B1CA5799043149B51109B4FB72EC986A0E153E3BDF5771C",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33702-ThaiChapter702Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33702-ThaiChapter702Text-WindowsClient.pak"
     },
     {
       "guid": "0518a53b4252be46a75d121cb910be63",
       "key": "0x81A7B6B336C3A585089248A788D4228AD16DADD9649B69B03FC489B98127AEF8",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33703-ThaiChapter703Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33703-ThaiChapter703Text-WindowsClient.pak"
     },
     {
       "guid": "5fdc87890e249c469b0012d41e4f2363",
       "key": "0x57117A88CD0C9A7C18AE56DA2565F0D57CD5E6BF97B94F821761DBF374D6ED8F",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33800-ThaiChapter800Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33800-ThaiChapter800Text-WindowsClient.pak"
     },
     {
       "guid": "0a19996125ea904d8ed3c61de539fb1f",
       "key": "0xD3C5F8EE3BA4E35E14D784923236046DC35D146790A098A1443B6EE800C79D64",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33801-ThaiChapter801Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33801-ThaiChapter801Text-WindowsClient.pak"
     },
     {
       "guid": "bd2ff597bd80464791a43158fd95e3be",
       "key": "0x68B4B0B1AD935DB6947D022CCD856CA56FEB20C3FDB12EBF195B92DA95DA8244",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33802-ThaiChapter802Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33802-ThaiChapter802Text-WindowsClient.pak"
     },
     {
       "guid": "055bb330b08ff843b3d9ebadb9ac6809",
       "key": "0x1356BCB450D93FB0A057E54B27FE63BA71223A5A6199F52B3DE2709DC6E21230",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.7-Text-001/pakchunk33900-ThaiChapter900Text-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/DLC-1.0.1.9-Text-001/pakchunk33900-ThaiChapter900Text-WindowsClient.pak"
     },
     {
       "guid": "b8638c860d62e64eb64198697f773746",
@@ -2333,6 +2333,26 @@
       "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.1-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_9_P.utoc"
     },
     {
+      "guid": "39da88d4a36e5643b4ba087f98bdf3be",
+      "key": "0xA18D330AA580BD8EC3F8427EB483ADA7DEB6A3E1D5C02516626BB75E47667F36",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.10-001/pakchunk19D-ArtResCharResBoss-WindowsClient_18_P.utoc"
+    },
+    {
+      "guid": "291ac65d23c5de42b4bc5de30b1b8467",
+      "key": "0x5B411D04F2A3011DFF2D56AFE403A769F1D6E55CF88775CB62DD94D2553C3D22",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.10-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_18_P.utoc"
+    },
+    {
+      "guid": "a266cc115abf5a40ba526cba12637ceb",
+      "key": "0x13764EBB490966B0A8A6D6DB1BA7D3B2FDF185317FEF4D7081A5B392EB45A2CD",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.11-001/pakchunk19D-ArtResCharResBoss-WindowsClient_19_P.utoc"
+    },
+    {
+      "guid": "6d5ffe53b8c30e47baa321ad946b082f",
+      "key": "0x34FCF193FE6D1B5C0B3E07C7D474F19441065A49F03D55360A2911F7BE80A125",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.11-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_19_P.utoc"
+    },
+    {
       "guid": "a612aed359fd424b901dc0b451ef2dc4",
       "key": "0x291009779D25DFA404F3527C4521473DC084CF215C3DFBA5DF9A2A6883241E2D",
       "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.2-001/pakchunk19D-ArtResCharResBoss-WindowsClient_10_P.utoc"
@@ -2418,65 +2438,75 @@
       "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.8-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_16_P.utoc"
     },
     {
+      "guid": "a121c1cbf09eea4680d1c0cee18d93b8",
+      "key": "0xB0CFEBB04F7A0C697D824B865D69EE3B021A8DC9551EA59DC099581B34FBF4B5",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.9-001/pakchunk19D-ArtResCharResBoss-WindowsClient_17_P.utoc"
+    },
+    {
+      "guid": "33f0e145a9c4db43be2496b7d231df6f",
+      "key": "0x494CDD06E7A160C376617961446B96AE999CCBE7C5C6190F3B3DBE61B796B973",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.9-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_17_P.utoc"
+    },
+    {
       "guid": "bbea8bdd89728343a1bd29f3f5ee8e9b",
       "key": "0x1CECEF80C4C10B1958C8E9B91C271948334A73AF6B65C7575728FA3D62B71247",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk80-ChineseText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk80-ChineseText-WindowsClient.pak"
     },
     {
       "guid": "e845be48f34717458980cf0c7e810f9e",
       "key": "0x7C0B1518FA6BF2D3BB56C20C622A7C7EEE330EAB4F8BC4C576474B76FC072710",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk81-EnglishText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk81-EnglishText-WindowsClient.pak"
     },
     {
       "guid": "38c04ca16415474583cdac53776239ae",
       "key": "0x6AF6658172CAEA723B2B257C8CE648C3645C4A5E59A644BE9AF265E00CAD4467",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk82-JapaneseText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk82-JapaneseText-WindowsClient.pak"
     },
     {
       "guid": "34905a8a6bae4941bf9dbf22aac9467d",
       "key": "0x3AC814469C2A57B67C067768B31A077F3330FA0AF1521973EBA5FD1625F37487",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk83-KoreanText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk83-KoreanText-WindowsClient.pak"
     },
     {
       "guid": "77aac67d8b56414ebed82932677ef835",
       "key": "0x36790CBE472F3529B468A1EABBD5C3D29EB2031C0FC28E1A87A40BBEB3A36879",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk84-ChineseTWText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk84-ChineseTWText-WindowsClient.pak"
     },
     {
       "guid": "edcf792aea7f194d8a12b3188efc31c7",
       "key": "0xA9FA045F538D3CDCF20F31DBE19311C32D6E95A815E355DDF34133485AB1F660",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk87-GermanText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk87-GermanText-WindowsClient.pak"
     },
     {
       "guid": "7db107123862544bb16a272a9f84d62e",
       "key": "0xB6EDB9F5F7C92F231707F19258C039EF047C9317318CFCA9CEE9BC98962BAFFE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk88-SpanishText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk88-SpanishText-WindowsClient.pak"
     },
     {
       "guid": "f3af20fe1da68441be254308d44203c8",
       "key": "0xA3B0ED41A307103B9A17CCF119E35A354AE6C2987A51A1E989A5BB99F551B858",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk89-FrenchText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk89-FrenchText-WindowsClient.pak"
     },
     {
       "guid": "5d116c4e73806a4288ba0ceaa70c202e",
       "key": "0x77EE01B6397F0E177E4408535A1741BE44B39E7CB2CBE5ECA941F02B1CB706FB",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk90-IndonesianText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk90-IndonesianText-WindowsClient.pak"
     },
     {
       "guid": "4d7646ea1d2b144e9491e87578311ac1",
       "key": "0x9EFDD4B283B4FC26EE4A3D73FB249A1525BC258BCD5DA20795C3B6FEAA3D1329",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk91-PortugueseText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk91-PortugueseText-WindowsClient.pak"
     },
     {
       "guid": "e0f19e036e1a1945b74097a65d797037",
       "key": "0x5F2A2498FE5AAE4F0DB35A4BBD2D64E1C51C1305F617833BD83CF2A56A3316FE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk92-RussianText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk92-RussianText-WindowsClient.pak"
     },
     {
       "guid": "7c67ce98ff49a944b2093387a7899a17",
       "key": "0x09E2AC32203DFE19C0C537679B12E3DC57542B9638D3CD2E92246774C416A166",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.7-001/pakchunk93-ThaiText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk93-ThaiText-WindowsClient.pak"
     }
   ],
-  "updatedAt": "2026-12-16T13:16:20.066Z"
+  "updatedAt": "2026-12-17T11:43:59.515Z"
 }
