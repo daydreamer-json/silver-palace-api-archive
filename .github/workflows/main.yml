@@ -51,6 +51,15 @@ jobs:
       - name: Git commit and push
         working-directory: data
         run: |
-          git add output/api/ output/raw/
-          git commit -m "[Auto] API update" || echo "No changes to commit"
-          git push origin archive
+          mkdir -p output/mirror
+          git add output/api/ output/raw/ output/mirror/
+          if ! git commit -m "[Auto] API update"; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          if git pull --rebase origin archive; then
+            git push origin archive
+          else
+            git rebase --abort
+            echo "rebase conflict; skipping push this run"
+          fi

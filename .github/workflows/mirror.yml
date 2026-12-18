@@ -1,0 +1,73 @@
+name: Mirror heavy binaries to GitHub Releases
+permissions:
+  contents: write
+'on':
+  repository_dispatch:
+    types: ['mirror']
+  workflow_dispatch:
+concurrency:
+  group: mirror-release
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout repository (branch main)
+        uses: actions/checkout@v7
+
+      - name: Checkout data (branch archive)
+        uses: actions/checkout@v7
+        with:
+          ref: archive
+          path: data
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: bun install
+
+      - name: Configure git
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Write account auth config (optional)
+        env:
+          CONFIG_AUTH_YAML: ${{ secrets.CONFIG_AUTH_YAML }}
+        run: |
+          if [ -n "$CONFIG_AUTH_YAML" ]; then
+            mkdir -p config
+            printf '%s' "$CONFIG_AUTH_YAML" > config/config_auth.yaml
+          fi
+
+      - name: Run mirror script
+        run: bun run src/main.ts mirror --output-dir data/output
+
+      - name: Commit and push leftover mirror state
+        if: always()
+        working-directory: data
+        run: |
+          mkdir -p output/mirror
+          git add output/mirror/
+          if git diff --cached --quiet; then
+            echo "No mirror state changes"
+            exit 0
+          fi
+          git commit -m "[Auto] Mirror state"
+          for attempt in 1 2 3; do
+            if git push origin archive; then
+              exit 0
+            fi
+            git fetch origin archive
+            if git rebase origin/archive; then
+              continue
+            fi
+            git rebase --abort
+            git reset --hard origin/archive
+            echo "mirror state conflict; discarded (next run reconciles from GitHub Releases)"
+            exit 0
+          done
+          echo "mirror state push did not converge; next run reconciles from GitHub Releases"

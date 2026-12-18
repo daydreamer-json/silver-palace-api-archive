@@ -90,8 +90,11 @@ const ConfigFileSchema = z.object({
   threadCount: z
     .object({
       network: z.number().int().positive().default(4),
+      // GitHub-hosted runners have limited disk/RAM; mirror uploads are
+      // capped at 2 parallel slots by schema.
+      mirror: z.number().int().min(1).max(2).default(2),
     })
-    .default({ network: 4 }),
+    .default({ network: 4, mirror: 2 }),
   logger: z
     .object({
       logLevel: LogLevelSchema.default('info'),
@@ -126,7 +129,7 @@ export interface Config {
     readonly udid: string;
     readonly launchId: string;
   };
-  readonly threadCount: { readonly network: number };
+  readonly threadCount: { readonly network: number; readonly mirror: number };
   readonly logger: { readonly logLevel: LogLevelString };
 }
 
@@ -166,7 +169,7 @@ function toConfig(file: ConfigFile): Config {
       udid: file.launch.udid,
       launchId: file.launch.launchId,
     },
-    threadCount: { network: file.threadCount.network },
+    threadCount: { network: file.threadCount.network, mirror: file.threadCount.mirror },
     logger: { logLevel: file.logger.logLevel },
   };
 }

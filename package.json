@@ -9,6 +9,8 @@
   "module": "src/main.ts",
   "scripts": {
     "archive": "bun src/main.ts archive",
+    "mirror": "bun src/main.ts mirror",
+    "test": "bun test",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint src config",
     "fmt": "oxfmt",

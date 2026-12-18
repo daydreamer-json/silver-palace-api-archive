@@ -14,3 +14,11 @@ account:
   # config.yaml. Tokens are bound to the udid used at login; renewing with a
   # different udid fails with PASSPORT_DEVICE_NOT_TRUSTED_ERROR(1028).
   # udid: "<36 hex chars>"
+# Mirror destination for heavy binaries (package zip chunks, hotfix zips).
+# The token needs release/asset write access on that repo (fine-grained PAT:
+# contents write). The destination repo must already have a commit on its
+# default branch, otherwise release creation (tag auto-create) fails.
+mirror:
+  owner: "<github user or org>"
+  repo: "<mirror repository name>"
+  token: "<PAT with contents write on the mirror repo>"

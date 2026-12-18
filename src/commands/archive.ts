@@ -2,18 +2,11 @@ import path from 'node:path';
 import type { CommandModule } from 'yargs';
 import { Archiver } from '../lib/archiver.js';
 import { loadConfig } from '../lib/config.js';
-import logger, { setLogLevel, type LogLevelString } from '../lib/logger.js';
+import logger, { LOG_LEVEL_CHOICES, parseLogLevel, setLogLevel } from '../lib/logger.js';
 
 export interface ArchiveArgs {
   readonly 'output-dir': string;
   readonly 'log-level'?: string | undefined;
-}
-
-const LOG_LEVEL_CHOICES: readonly LogLevelString[] = ['trace', 'debug', 'info', 'warn', 'error', 'fatal'];
-
-function parseLogLevel(input: string | undefined, fallback: LogLevelString): LogLevelString {
-  if (input === undefined) return fallback;
-  return (LOG_LEVEL_CHOICES as readonly string[]).includes(input) ? (input as LogLevelString) : fallback;
 }
 
 export const archiveCommand: CommandModule<{}, ArchiveArgs> = {

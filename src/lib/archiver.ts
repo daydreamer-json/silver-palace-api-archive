@@ -9,6 +9,7 @@ import type { Config } from './config.js';
 import { loadAccountAuth } from './configAuth.js';
 import { downloadRawFile, saveSnapshot } from './io.js';
 import logger from './logger.js';
+import { discoverAndEnqueueMirror } from './mirrorDiscovery.js';
 import { decryptAes192Cbc } from './lys.js';
 
 export interface ArchiverOptions {
@@ -174,6 +175,17 @@ export class Archiver {
     await this.archiveHotUpdatesAuth(gameApi, gameData.rsp.version?.current);
 
     await this.archiveManifests(gameData.rsp, mainPackage.rsp, diffGameDatas);
+
+    // Queue heavy binaries (package zip chunks, hotfix zips) for the mirror
+    // command. Discovery re-scans the stored manifests/decrypted files and
+    // dedupes against the queue + mirrored records, so a failure here only
+    // delays mirroring until the next run.
+    try {
+      const queued = await discoverAndEnqueueMirror(outputDir);
+      logger.info(`mirror queue: added=${String(queued)}`);
+    } catch (error) {
+      logger.warn(`mirror discovery failed: ${error instanceof Error ? error.message : String(error)}`);
+    }
   }
 
   // Probe every known old version (ak-endfield style): only versions that

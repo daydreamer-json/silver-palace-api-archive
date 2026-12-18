@@ -22,4 +22,11 @@ export function setLogLevel(level: LogLevelString): void {
   logger.level = level;
 }
 
+export const LOG_LEVEL_CHOICES: readonly LogLevelString[] = ['trace', 'debug', 'info', 'warn', 'error', 'fatal'];
+
+export function parseLogLevel(input: string | undefined, fallback: LogLevelString): LogLevelString {
+  if (input === undefined) return fallback;
+  return (LOG_LEVEL_CHOICES as readonly string[]).includes(input) ? (input as LogLevelString) : fallback;
+}
+
 export default logger;
