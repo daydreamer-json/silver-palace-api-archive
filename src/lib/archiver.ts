@@ -117,6 +117,7 @@ export class Archiver {
       rsp: localization.rsp,
     });
     logger.info(`api/launchServer/v2/localization/getCurrentVersion: wrote=${String(localizationSaved.wrote)}`);
+    await this.archiveLocalization(localization.rsp);
 
     const checkUpdate = await api.launchCheckUpdate();
     const checkUpdateSaved = await saveSnapshot({
@@ -521,6 +522,43 @@ export class Archiver {
       else versions.delete(currentVersion);
     }
     return [...versions].toSorted(compareVersionsDesc);
+  }
+
+  // localization/getCurrentVersion only returns a CDN URL to the translations
+  // XML. The file body is the base64-encoded AES-192-CBC ciphertext itself
+  // (no JSON encryptData envelope like the manifests), so decoding the whole
+  // body and decrypting with the same key/IV yields the plaintext XML,
+  // stored next to the encrypted download as <name>.dec.xml under raw/.
+  private async archiveLocalization(rsp: launchServerSchemas.Localization): Promise<void> {
+    const url = rsp.cdnUrl;
+    if (url === undefined || url === '') {
+      logger.warn('localization xml skipped: no cdnUrl in getCurrentVersion response');
+      return;
+    }
+    try {
+      const downloaded = await downloadRawFile(url, this.options.outputDir, {
+        userAgent: this.config.network.userAgent.minimum,
+        timeout: this.config.network.timeout,
+        retryCount: this.config.network.retryCount,
+      });
+      if (!(await Bun.file(downloaded.localPath).exists())) {
+        logger.warn(`localization xml not found: ${url}`);
+        return;
+      }
+      const derivedPath = downloaded.localPath.endsWith('.xml')
+        ? `${downloaded.localPath.slice(0, -'.xml'.length)}.dec.xml`
+        : `${downloaded.localPath}.dec.xml`;
+      if (await Bun.file(derivedPath).exists()) {
+        logger.info(`localization dec exists: ${path.basename(derivedPath)}`);
+        return;
+      }
+      const rawText = Buffer.from(await Bun.file(downloaded.localPath).arrayBuffer()).toString('utf8');
+      const decrypted = decryptAes192Cbc(this.config, Buffer.from(rawText, 'base64'));
+      await Bun.write(derivedPath, decrypted);
+      logger.info(`localization decrypted: ${path.basename(derivedPath)}`);
+    } catch (error) {
+      logger.warn(`localization xml archive failed: ${url}: ${error instanceof Error ? error.message : String(error)}`);
+    }
   }
 
   private async archiveManifests(
