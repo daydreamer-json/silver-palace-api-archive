@@ -13,40 +13,36 @@
       {
         "ver": "1.0.0.0",
         "addr": "https://spcdnprod.happyelement.com.cn",
-        "addrs": [
-          "https://spcdnprod.happyelement.com.cn",
-          "https://spcdnob.leyuansu.com",
-          "https://spcdnob.happyelement.cn"
-        ],
+        "addrs": ["https://spcdnprod.happyelement.com.cn"],
         "enableAuth": false,
         "hot_update": true,
         "audit": false,
         "hasPreDownload": false,
-        "totalsize": 254875,
+        "totalsize": 421853,
         "fileinfo": [
           {
-            "filename": "pakchunk1-Android_ASTCClient_8_P.pak",
+            "filename": "pakchunk1-Android_ASTCClient_21_P.pak",
             "path": "",
-            "MD5": "16d78740fef6cb79f4a5af4811b954f1",
-            "full_md5": "16d78740fef6cb79f4a5af4811b954f1",
-            "size": 254875,
+            "MD5": "66a477468ff8445b46019dac522f58ab",
+            "full_md5": "66a477468ff8445b46019dac522f58ab",
+            "size": 421853,
             "language": "StartUp",
-            "hash": "fde1218ac94ad1b3",
+            "hash": "2ef0dfaa5a30d822",
             "id": 0
           }
         ],
         "zipinfo": [
           {
             "zip_name": "Normal-1.0.0.0-UrgentPatch-001.zip",
-            "path": "cli/res/20261207122939_VMfSLgzt43XXxDw5/455e3a437a96159561ec3c8654873ef4/hot-update-upload-s6i2k58e/Normal-1.0.0.0-UrgentPatch-001.zip",
+            "path": "cli/res/20261207122939_VMfSLgzt43XXxDw5/03d82d4513516b1d2973d3f6b04343ce/hot-update-upload-esfiym1u/Normal-1.0.0.0-UrgentPatch-001.zip",
             "version": "1.0.0.0",
-            "size": 255045,
-            "full_md5": "455e3a437a96159561ec3c8654873ef4",
-            "paks": ["pakchunk1-Android_ASTCClient_8_P.pak"]
+            "size": 422025,
+            "full_md5": "03d82d4513516b1d2973d3f6b04343ce",
+            "paks": ["pakchunk1-Android_ASTCClient_21_P.pak"]
           }
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-13T12:10:06.107+09:00"
+  "updatedAt": "2026-12-19T04:55:40.889+00:00"
 }

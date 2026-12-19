@@ -22,31 +22,31 @@
         "hot_update": true,
         "audit": false,
         "hasPreDownload": false,
-        "totalsize": 255127,
+        "totalsize": 422057,
         "fileinfo": [
           {
-            "filename": "pakchunk1-WindowsClient_8_P.pak",
+            "filename": "pakchunk1-WindowsClient_20_P.pak",
             "path": "",
-            "MD5": "90b9ce0af9dc56fafadf858b4d895091",
-            "full_md5": "90b9ce0af9dc56fafadf858b4d895091",
-            "size": 255127,
+            "MD5": "c52fdcb541b7ab5d212ed1b4d78f09b5",
+            "full_md5": "c52fdcb541b7ab5d212ed1b4d78f09b5",
+            "size": 422057,
             "language": "StartUp",
-            "hash": "d7beccd51b49293e",
+            "hash": "4b480b4bf3dee82f",
             "id": 0
           }
         ],
         "zipinfo": [
           {
             "zip_name": "Normal-1.0.0.0-UrgentPatch-001.zip",
-            "path": "cli/res/20261207123355_ymRx70GwkPEJatAw/6298580a5fb3ca271d187f10a7dd43b9/hot-update-upload-umnjt2dz/Normal-1.0.0.0-UrgentPatch-001.zip",
+            "path": "cli/res/20261207123355_ymRx70GwkPEJatAw/8fb6f51ac88405d69ab22881b98b4130/hot-update-upload-47gltdgi/Normal-1.0.0.0-UrgentPatch-001.zip",
             "version": "1.0.0.0",
-            "size": 255287,
-            "full_md5": "6298580a5fb3ca271d187f10a7dd43b9",
-            "paks": ["pakchunk1-WindowsClient_8_P.pak"]
+            "size": 422219,
+            "full_md5": "8fb6f51ac88405d69ab22881b98b4130",
+            "paks": ["pakchunk1-WindowsClient_20_P.pak"]
           }
         ]
       }
     ]
   },
-  "updatedAt": "2026-12-13T12:10:05.673+09:00"
+  "updatedAt": "2026-12-19T04:55:39.928+00:00"
 }

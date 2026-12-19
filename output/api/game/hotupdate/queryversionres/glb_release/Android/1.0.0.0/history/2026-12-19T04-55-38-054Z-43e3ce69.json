@@ -1,0 +1,48 @@
+{
+  "req": {
+    "ver": "1.0.0.0",
+    "env": "Release",
+    "plat": "Android",
+    "region": "glb_release"
+  },
+  "rsp": {
+    "ReqResult": "OK",
+    "ErrorCode": "",
+    "Ext": "userid:",
+    "Data": [
+      {
+        "ver": "1.0.0.0",
+        "addr": "https://spcdnprod.silverpalacegame.com",
+        "addrs": ["https://spcdnprod.silverpalacegame.com"],
+        "enableAuth": false,
+        "hot_update": true,
+        "audit": false,
+        "hasPreDownload": false,
+        "totalsize": 421837,
+        "fileinfo": [
+          {
+            "filename": "pakchunk1-Android_ASTCClient_21_P.pak",
+            "path": "",
+            "MD5": "e344ad6ea2ada9c40311e56caf7b47c3",
+            "full_md5": "e344ad6ea2ada9c40311e56caf7b47c3",
+            "size": 421837,
+            "language": "StartUp",
+            "hash": "33ce6b92a21fb200",
+            "id": 0
+          }
+        ],
+        "zipinfo": [
+          {
+            "zip_name": "Normal-1.0.0.0-UrgentPatch-001.zip",
+            "path": "cli/res/20261207124241_v6Lwxytnj37pB4hR/bdafc82ec2393d6ff7551cb7d95ea15e/hot-update-upload-1actlw0g/Normal-1.0.0.0-UrgentPatch-001.zip",
+            "version": "1.0.0.0",
+            "size": 422009,
+            "full_md5": "bdafc82ec2393d6ff7551cb7d95ea15e",
+            "paks": ["pakchunk1-Android_ASTCClient_21_P.pak"]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedAt": "2026-12-19T04:55:38.052+00:00"
+}

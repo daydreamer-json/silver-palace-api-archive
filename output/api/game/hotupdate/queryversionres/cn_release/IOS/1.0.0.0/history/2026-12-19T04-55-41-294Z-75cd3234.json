@@ -1,0 +1,52 @@
+{
+  "req": {
+    "ver": "1.0.0.0",
+    "env": "Release",
+    "plat": "IOS",
+    "region": "cn_release"
+  },
+  "rsp": {
+    "ReqResult": "OK",
+    "ErrorCode": "",
+    "Ext": "userid:",
+    "Data": [
+      {
+        "ver": "1.0.0.0",
+        "addr": "https://spcdnprod.happyelement.com.cn",
+        "addrs": [
+          "https://spcdnprod.happyelement.com.cn",
+          "https://spcdnob.leyuansu.com",
+          "https://spcdnob.happyelement.cn"
+        ],
+        "enableAuth": false,
+        "hot_update": true,
+        "audit": false,
+        "hasPreDownload": false,
+        "totalsize": 421853,
+        "fileinfo": [
+          {
+            "filename": "pakchunk1-iosclient_20_p.pak",
+            "path": "",
+            "MD5": "7d19eb5ea9b5653a764e03f9616b8130",
+            "full_md5": "7d19eb5ea9b5653a764e03f9616b8130",
+            "size": 421853,
+            "language": "StartUp",
+            "hash": "10b9e52a8772170e",
+            "id": 0
+          }
+        ],
+        "zipinfo": [
+          {
+            "zip_name": "Normal-1.0.0.0-UrgentPatch-001.zip",
+            "path": "cli/res/20261207123500_QrXGIOSMkKOvqyzP/b5d41d0a55a46cbaa0a8891f290502a1/hot-update-upload-ueymn1td/Normal-1.0.0.0-UrgentPatch-001.zip",
+            "version": "1.0.0.0",
+            "size": 422007,
+            "full_md5": "b5d41d0a55a46cbaa0a8891f290502a1",
+            "paks": ["pakchunk1-iosclient_20_p.pak"]
+          }
+        ]
+      }
+    ]
+  },
+  "updatedAt": "2026-12-19T04:55:41.294+00:00"
+}
