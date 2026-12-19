@@ -4,6 +4,7 @@ permissions:
 'on':
   workflow_dispatch:
   repository_dispatch:
+    types: ['auto_update']
 jobs:
   run:
     runs-on: ubuntu-latest
