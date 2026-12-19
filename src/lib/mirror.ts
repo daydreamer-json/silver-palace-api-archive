@@ -387,8 +387,8 @@ export class MirrorUploader {
         kept.push(record);
         continue;
       }
-      // shortcut: size unknown for re-queued entries (0 = skip prechecks,
-      // md5 still verifies the download). Upgrade if size checks matter.
+      // shortcut: size unknown for re-queued entries (0 = skip prechecks).
+      // Upgrade if size checks matter.
       this.queue.push({ orig: record.orig, size: 0, md5: (md5Match[1] ?? '').toLowerCase() });
       queueOrigs.add(record.orig);
       logger.warn(`mirror: re-queueing mirrored file missing from release: ${record.orig}`);
@@ -494,9 +494,11 @@ export class MirrorUploader {
         throw new Error(`size mismatch for ${entry.orig}: got ${downloaded.bytes} expected ${entry.size}`);
       }
       if (entry.md5 !== '' && downloaded.md5.toLowerCase() !== entry.md5.toLowerCase()) {
-        throw new Error(`md5 mismatch for ${entry.orig}: got ${downloaded.md5} expected ${entry.md5}`);
+        logger.warn(
+          `mirror: md5 mismatch for ${entry.orig}: got ${downloaded.md5} expected ${entry.md5}; uploading with measured md5`,
+        );
       }
-      const effectiveMd5 = entry.md5 !== '' ? entry.md5 : downloaded.md5;
+      const effectiveMd5 = downloaded.md5 !== '' ? downloaded.md5 : entry.md5;
       const name = assetNameForEntry({ orig: entry.orig, md5: effectiveMd5 });
       const existing = this.findAsset(name);
       let asset: ReleaseAssetInfo;

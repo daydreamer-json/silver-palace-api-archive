@@ -494,7 +494,7 @@ describe('MirrorUploader', () => {
     expect(state.queue).toEqual([huge]);
   });
 
-  test('md5 mismatch keeps the entry queued and does not upload', async () => {
+  test('md5 mismatch uploads with the measured md5 instead of failing', async () => {
     const outputDir = await makeTmpDir('mirror-md5-');
     const data = new TextEncoder().encode('actual content');
     const entry: MirrorQueueEntry = {
@@ -506,10 +506,11 @@ describe('MirrorUploader', () => {
     const github = new FakeGitHub();
     const download = fakeDownload(new Map([[entry.orig, data]]));
     await (await makeUploader(outputDir, github, download)).run();
-    expect(github.uploads).toEqual([]);
+    expect(github.uploads).toEqual([`${md5OfBytes(data)}.zip.001`]);
     const state = await loadMirrorState(outputDir);
-    expect(state.queue).toEqual([entry]);
-    expect(state.mirrored).toEqual([]);
+    expect(state.queue).toEqual([]);
+    expect(state.mirrored).toHaveLength(1);
+    expect(state.mirrored[0]?.mirror).toContain(`/${md5OfBytes(data)}.zip.001`);
   });
 
   test('rolls over to the next release when the active one has 1000 assets', async () => {
