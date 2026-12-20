@@ -2353,6 +2353,51 @@
       "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.11-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_19_P.utoc"
     },
     {
+      "guid": "f21f2b331377a04a8c6ed4fe1c8650df",
+      "key": "0xF458939E8D03FEC242868558CED70317A8B1375D4E98B4F0BFDD2273264C2E51",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.13-001/pakchunk19D-ArtResCharResBoss-WindowsClient_20_P.utoc"
+    },
+    {
+      "guid": "96ffca6cb2f3964fa32d0943d3b8a924",
+      "key": "0x7D571FA312BDA7DCB3BEC55091D9D1F520DB33E1B21A651C451448D4A679E063",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.13-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_20_P.utoc"
+    },
+    {
+      "guid": "14c71ea22be5fb45a8a0f7a32045a825",
+      "key": "0xBEFD6B9362D5BFD6C6D069A02663CCB1B65374F0C78A8D02C7B9FB41EE2ADE4D",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.13-001/pakchunk51-Extra-WindowsClient_20_P.utoc"
+    },
+    {
+      "guid": "0b39c3fd9992684ba35a4cb5e1618c7f",
+      "key": "0x2C291445399CD856D2A31BCE4F2AF5592EDF120D911FC6B4EB3537F8CCEF8621",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.14-001/pakchunk19D-ArtResCharResBoss-WindowsClient_21_P.utoc"
+    },
+    {
+      "guid": "9ca5666db775da4a976466b59bc3f9e8",
+      "key": "0xFB3B9B5D0F9095D64F81B48A3A4C3C9EE386470F80FC3AF02770396F69DF536D",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.14-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_21_P.utoc"
+    },
+    {
+      "guid": "c72695b3e44a414db0421af7440268c1",
+      "key": "0xA2686CE576002233C6C1A578AAE9C61F1DF34238D5376011CD9C3B8723AB6BE7",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.15-001/pakchunk19D-ArtResCharResBoss-WindowsClient_22_P.utoc"
+    },
+    {
+      "guid": "16f6a58f97f4604c974d3d770336df39",
+      "key": "0xC964D58D729507E0298C3E6A119E60151F3A818B4463E18A1DE4D2B0BD84797B",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.15-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_22_P.utoc"
+    },
+    {
+      "guid": "23f1a61bbf5e314389ba9a068a71c563",
+      "key": "0x621F0527DCE714C81E34E7A2725499CB367FDD54E9D46A3691CB0203DF0C9047",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.16-001/pakchunk19D-ArtResCharResBoss-WindowsClient_23_P.utoc"
+    },
+    {
+      "guid": "2920ecf50d6feb45922f464454946dff",
+      "key": "0x1348B2279B26FE9250D990CA9730A8C567B5501372B5CFBB986E1C090ED9DABD",
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.16-001/pakchunk27AB-ArtResEnvOpenWorldStaticMeshPOIItoQSplit03-WindowsClient_23_P.utoc"
+    },
+    {
       "guid": "a612aed359fd424b901dc0b451ef2dc4",
       "key": "0x291009779D25DFA404F3527C4521473DC084CF215C3DFBA5DF9A2A6883241E2D",
       "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Normal-1.0.1.2-001/pakchunk19D-ArtResCharResBoss-WindowsClient_10_P.utoc"
@@ -2450,63 +2495,63 @@
     {
       "guid": "bbea8bdd89728343a1bd29f3f5ee8e9b",
       "key": "0x1CECEF80C4C10B1958C8E9B91C271948334A73AF6B65C7575728FA3D62B71247",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk80-ChineseText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk80-ChineseText-WindowsClient.pak"
     },
     {
       "guid": "e845be48f34717458980cf0c7e810f9e",
       "key": "0x7C0B1518FA6BF2D3BB56C20C622A7C7EEE330EAB4F8BC4C576474B76FC072710",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk81-EnglishText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk81-EnglishText-WindowsClient.pak"
     },
     {
       "guid": "38c04ca16415474583cdac53776239ae",
       "key": "0x6AF6658172CAEA723B2B257C8CE648C3645C4A5E59A644BE9AF265E00CAD4467",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk82-JapaneseText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk82-JapaneseText-WindowsClient.pak"
     },
     {
       "guid": "34905a8a6bae4941bf9dbf22aac9467d",
       "key": "0x3AC814469C2A57B67C067768B31A077F3330FA0AF1521973EBA5FD1625F37487",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk83-KoreanText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk83-KoreanText-WindowsClient.pak"
     },
     {
       "guid": "77aac67d8b56414ebed82932677ef835",
       "key": "0x36790CBE472F3529B468A1EABBD5C3D29EB2031C0FC28E1A87A40BBEB3A36879",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk84-ChineseTWText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk84-ChineseTWText-WindowsClient.pak"
     },
     {
       "guid": "edcf792aea7f194d8a12b3188efc31c7",
       "key": "0xA9FA045F538D3CDCF20F31DBE19311C32D6E95A815E355DDF34133485AB1F660",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk87-GermanText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk87-GermanText-WindowsClient.pak"
     },
     {
       "guid": "7db107123862544bb16a272a9f84d62e",
       "key": "0xB6EDB9F5F7C92F231707F19258C039EF047C9317318CFCA9CEE9BC98962BAFFE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk88-SpanishText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk88-SpanishText-WindowsClient.pak"
     },
     {
       "guid": "f3af20fe1da68441be254308d44203c8",
       "key": "0xA3B0ED41A307103B9A17CCF119E35A354AE6C2987A51A1E989A5BB99F551B858",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk89-FrenchText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk89-FrenchText-WindowsClient.pak"
     },
     {
       "guid": "5d116c4e73806a4288ba0ceaa70c202e",
       "key": "0x77EE01B6397F0E177E4408535A1741BE44B39E7CB2CBE5ECA941F02B1CB706FB",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk90-IndonesianText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk90-IndonesianText-WindowsClient.pak"
     },
     {
       "guid": "4d7646ea1d2b144e9491e87578311ac1",
       "key": "0x9EFDD4B283B4FC26EE4A3D73FB249A1525BC258BCD5DA20795C3B6FEAA3D1329",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk91-PortugueseText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk91-PortugueseText-WindowsClient.pak"
     },
     {
       "guid": "e0f19e036e1a1945b74097a65d797037",
       "key": "0x5F2A2498FE5AAE4F0DB35A4BBD2D64E1C51C1305F617833BD83CF2A56A3316FE",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk92-RussianText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk92-RussianText-WindowsClient.pak"
     },
     {
       "guid": "7c67ce98ff49a944b2093387a7899a17",
       "key": "0x09E2AC32203DFE19C0C537679B12E3DC57542B9638D3CD2E92246774C416A166",
-      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.9-001/pakchunk93-ThaiText-WindowsClient.pak"
+      "filePath": "SilverPalace/Saved/PersistentDownloadDir/Paks/Text-1.0.1.14-001/pakchunk93-ThaiText-WindowsClient.pak"
     }
   ],
-  "updatedAt": "2026-12-17T11:43:59.515Z"
+  "updatedAt": "2026-12-20T18:27:34.097Z"
 }
