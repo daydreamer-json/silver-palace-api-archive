@@ -1,0 +1,98 @@
+{
+  "req": {
+    "branch": "1.0",
+    "tag": "Release",
+    "plat": "Win64",
+    "env": "Release",
+    "ver": "1.0.0.0",
+    "region": "glb_release"
+  },
+  "rsp": {
+    "ReqResult": "OK",
+    "ErrorCode": "",
+    "Ext": "",
+    "Data": {
+      "configured": true,
+      "audit": false,
+      "ea": false,
+      "region": "glb_release",
+      "urls": {
+        "ASIA": {
+          "urls": {
+            "AnnouncementUrl": "https://pd-release-asia-notice.silverpalacegame.com",
+            "GachaRecordUrl": "https://pd-release-asia-gacha.silverpalacegame.com/gacha/redirect",
+            "HotUpdateUrl": "https://pd-release-asia-hotupdate.silverpalacegame.com",
+            "ServerUrl": "https://pd-release-asia-dir.silverpalacegame.com/server_info"
+          },
+          "worlds": [
+            {
+              "world": 976,
+              "name": "Asia"
+            },
+            {
+              "world": 982,
+              "name": "eo_test"
+            }
+          ]
+        },
+        "CN": {
+          "urls": {
+            "AnnouncementUrl": "https://pd-release-cn-notice.happyelement.com.cn",
+            "GachaRecordUrl": "https://pd-release-cn-gacha.happyelement.com.cn/gacha/redirect",
+            "HotUpdateUrl": "https://pd-release-cn-hotupdate.happyelement.com.cn",
+            "ServerUrl": "https://pd-release-cn-dir.happyelement.com.cn/server_info"
+          },
+          "worlds": [
+            {
+              "world": 975,
+              "name": "prod_official_cn"
+            }
+          ]
+        },
+        "EU": {
+          "urls": {
+            "AnnouncementUrl": "https://pd-release-eu-notice.silverpalacegame.com",
+            "GachaRecordUrl": "https://pd-release-eu-gacha.silverpalacegame.com/gacha/redirect",
+            "HotUpdateUrl": "https://pd-release-eu-hotupdate.silverpalacegame.com",
+            "ServerUrl": "https://pd-release-eu-dir.silverpalacegame.com/server_info"
+          },
+          "worlds": [
+            {
+              "world": 978,
+              "name": "Europe"
+            }
+          ]
+        },
+        "HMT": {
+          "urls": {
+            "AnnouncementUrl": "https://pd-release-hmt-notice.silverpalacegame.com",
+            "GachaRecordUrl": "https://pd-release-hmt-gacha.silverpalacegame.com/gacha/redirect",
+            "HotUpdateUrl": "https://pd-release-hmt-hotupdate.silverpalacegame.com",
+            "ServerUrl": "https://pd-release-hmt-dir.silverpalacegame.com/server_info"
+          },
+          "worlds": [
+            {
+              "world": 977,
+              "name": "HK,MO,TW"
+            }
+          ]
+        },
+        "NA": {
+          "urls": {
+            "AnnouncementUrl": "https://pd-release-na-notice.silverpalacegame.com",
+            "GachaRecordUrl": "https://pd-release-na-gacha.silverpalacegame.com/gacha/redirect",
+            "HotUpdateUrl": "https://pd-release-na-hotupdate.silverpalacegame.com",
+            "ServerUrl": "https://pd-release-na-dir.silverpalacegame.com/server_info"
+          },
+          "worlds": [
+            {
+              "world": 979,
+              "name": "Americas"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "updatedAt": "2026-12-22T10:55:35.139+00:00"
+}
