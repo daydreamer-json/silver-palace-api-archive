@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { readdir } from 'node:fs/promises';
 import path from 'node:path';
 import PQueue from 'p-queue';
 import { AccountApi } from './api/account.js';
@@ -7,7 +8,7 @@ import { LaunchServerApi } from './api/launchServer.js';
 import { launchServer as launchServerSchemas } from './api/schemas/index.js';
 import type { Config } from './config.js';
 import { loadAccountAuth } from './configAuth.js';
-import { downloadRawFile, saveSnapshot } from './io.js';
+import { collectNoticeFileUrls, downloadRawFile, saveSnapshot } from './io.js';
 import logger from './logger.js';
 import { discoverAndEnqueueMirror } from './mirrorDiscovery.js';
 import { decryptAes192Cbc } from './lys.js';
@@ -278,6 +279,53 @@ export class Archiver {
         logger.warn(`notice failed area=${target.area}: ${error instanceof Error ? error.message : String(error)}`);
       }
     }
+    await this.archiveNoticeFiles();
+  }
+
+  // Archive static files linked from notices (PDFs and other standalone
+  // files) into raw/, so the pages viewer can link to the archived copy
+  // instead of the origin. HTML pages are skipped by isStaticFileUrl.
+  // Snapshot histories already on disk are scanned too, so files linked only
+  // from older notices are picked up on the next run.
+  private async archiveNoticeFiles(): Promise<void> {
+    const urls = new Set<string>();
+    for (const area of NOTICE_AREAS) {
+      const dir = path.join(this.options.outputDir, 'api/game/notice', area);
+      const historyDir = path.join(dir, 'history');
+      let historyFiles: string[] = [];
+      try {
+        historyFiles = (await readdir(historyDir)).filter((name) => name.endsWith('.json') && name !== 'index.json');
+      } catch {
+        historyFiles = [];
+      }
+      const files = [path.join(dir, 'latest.json'), ...historyFiles.map((name) => path.join(historyDir, name))];
+      for (const file of files) {
+        if (!(await Bun.file(file).exists())) continue;
+        try {
+          const snapshot = (await Bun.file(file).json()) as unknown;
+          for (const url of collectNoticeFileUrls(snapshot)) urls.add(url);
+        } catch (error) {
+          logger.warn(`notice file scan failed: ${file}: ${error instanceof Error ? error.message : String(error)}`);
+        }
+      }
+    }
+    logger.info(`notice static files: ${String(urls.size)} unique links`);
+    await Promise.all(
+      [...urls].map(async (url) =>
+        this.queue.add(async () => {
+          try {
+            const downloaded = await downloadRawFile(url, this.options.outputDir, {
+              userAgent: this.config.network.userAgent.minimum,
+              timeout: this.config.network.timeout,
+              retryCount: this.config.network.retryCount,
+            });
+            logger.info(`notice file: ${downloaded.isWrote ? 'downloaded' : 'exists'} ${url}`);
+          } catch (error) {
+            logger.warn(`notice file failed: ${url}: ${error instanceof Error ? error.message : String(error)}`);
+          }
+        }),
+      ),
+    );
   }
 
   private async collectNoticeTargets(): Promise<Array<{ area: string; baseUrl: string }>> {

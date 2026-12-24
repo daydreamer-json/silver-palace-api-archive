@@ -199,3 +199,47 @@ export async function downloadRawFile(
     throw error;
   }
 }
+
+export function isStaticFileUrl(rawUrl: string): boolean {
+  let url: URL;
+  try {
+    url = new URL(rawUrl);
+  } catch {
+    return false;
+  }
+  if (url.protocol !== 'http:' && url.protocol !== 'https:') return false;
+  const match = /\.([a-zA-Z0-9]{1,10})$/.exec(url.pathname);
+  if (match === null) return false;
+  const ext = (match[1] ?? '').toLowerCase();
+  return ext !== 'html' && ext !== 'htm';
+}
+
+export function extractHyperlinkUrls(content: string): string[] {
+  const pattern = /<hyperlink\b[^>]*?(?:href|url)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi;
+  const urls: string[] = [];
+  for (const match of content.matchAll(pattern)) {
+    const url = match[1] ?? match[2] ?? match[3];
+    if (url !== undefined && url !== '') urls.push(url);
+  }
+  return urls;
+}
+
+// Static standalone files linked from a notice snapshot
+// (rsp.ret.data[].contentList[].noticeContent). Keep the URL criterion in
+// sync with isStaticFileUrl in pages/src/data/endpoints.ts.
+export function collectNoticeFileUrls(snapshot: unknown): string[] {
+  const items = fieldOf(fieldOf(fieldOf(snapshot, 'rsp'), 'ret'), 'data');
+  if (!Array.isArray(items)) return [];
+  const urls: string[] = [];
+  for (const item of items) {
+    const contentList = fieldOf(item, 'contentList');
+    if (!Array.isArray(contentList)) continue;
+    for (const entry of contentList) {
+      const content = fieldOf(entry, 'noticeContent');
+      if (typeof content === 'string') {
+        urls.push(...extractHyperlinkUrls(content).filter(isStaticFileUrl));
+      }
+    }
+  }
+  return urls;
+}
