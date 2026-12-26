@@ -1,0 +1,31 @@
+{
+  "req": {
+    "appId": "silver",
+    "clientIp": "127.0.0.1",
+    "launchPlatform": "official",
+    "udid": "<REDACTED>"
+  },
+  "rsp": {
+    "templateVersion": "v20261226001",
+    "cdnPath": "https://sdk-static.elementagames.com/launch/template-v2-zip/template_v2_27_v20261226001_1798277588218.zip",
+    "zipMd5": "0bc490ca6fdad910f6eef5ffc86fedf4",
+    "serverCurrentTimeMs": 1798285537857,
+    "templateId": 27,
+    "appId": "silver",
+    "launchPlatform": "official",
+    "parentTemplateVersion": "v20261224001",
+    "minClientVersion": "1.0.0",
+    "templateName": "1.0境外官服_0107乐次元周边",
+    "templateDesc": "草稿模板 (复制自: 境外12语启动器) (复制自: 境外12语启动器_最终) (复制自: 境外12语启动器_最终_改通行证盲盒灰姑娘动机卡图和标题) (复制自: 境外12语启动器_15点发布充值入口) (复制自: 境外12语启动器_追资源) (复制自: 境外12语启动器_追资源_稳定剂) (复制自: 境外12语启动器_追信笺) (复制自: 境外12语启动器_新增热更公告)",
+    "supportedLangs": "zh_CN,zh_TW,en_US,ja_JP,ko_KR,th_TH,fr_FR,de_DE,es_LA,ru_RU,pt_BR,id_ID",
+    "zipFileName": "template_v2_27_v20261226001_1798277588218.zip",
+    "templateStatus": 2,
+    "createUser": "yalin.song",
+    "createTime": 1798271185000,
+    "updateTime": 1798285120000,
+    "deleted": 0,
+    "manifestJsonHash": "8f443c94ac3280a189128f7f36207d2197cae3d8519313575d4a7df92553923d",
+    "enabledModules": null
+  },
+  "updatedAt": "2026-12-26T11:45:37.889+00:00"
+}
