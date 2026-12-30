@@ -1055,9 +1055,87 @@
           "updateTime": 1798545636611,
           "priority": 0,
           "redDotPush": false
+        },
+        {
+          "noticeId": 585,
+          "contentList": [
+            {
+              "languageType": "zh_CN",
+              "shortTitle": "「短途旅行指南」活动说明",
+              "noticeContent": "<Title1>「短途旅行指南」：完成任务获得奖励</>\n <img id=\"announcement_49_CN\"/>\n \n <Title2>◇【开放时间】</>\n <Text>◆ 2026年12月31日 4:00:00（服务器时间） ~ 2027年1月14日 3:59:59（服务器时间）</>\n <Text>◆ 不同地区的具体时间请以游戏内显示为准。</>\n \n <Title2>◇【活动奖励】</>\n <Text>◆ 反应釜晶体，《万物研究》拓展篇，演绎的镀金书签，盎司</>\n \n <Title2>◇【参与条件】</>\n <Text>◆ 完成「焚尽灰姑娘」·第一幕「旧识与新交」·第三节「助手」</>\n <Text>◆【待办事项】功能解锁后</>\n \n <Title2>◇【活动说明】</>\n <Text>◆ 活动期间，侦探可在页面中查看当前可完成的全部任务。完成任务后，即可在相应页面领取奖励。</>\n <Text>◆ 活动开始的前7天，将开启部分任务，该部分任务将在活动开始的第8天关闭，已关闭任务无法完成并领取奖励，请侦探合理安排时间挑战。</>\n <Text>◆ 活动开始的第8天至活动结束期间，将开启剩余任务，该部分任务将在活动结束后关闭。</>"
+            },
+            {
+              "languageType": "en_US",
+              "shortTitle": "\"Handbook to Short Jaunts\" Event Details",
+              "noticeContent": "<Title1>\"Handbook to Short Jaunts\": Complete quests to receive rewards</>\n <img id=\"announcement_49_EN\"/>\n \n <Title2>◇ Event Duration</>\n <Text>◆ 2026/12/31 04:00:00 (Server Time) – 2027/01/14 03:59:59 (Server Time)</>\n <Text>◆ The exact times for different regions are subject to the in-game display.</>\n \n <Title2>◇ Event Rewards</>\n <Text>◆ Reactor Crystals, The Science of All Things: Volume III, Gold Bookmark of Simulation, and Ounces</>\n \n <Title2>◇ Eligibility Criteria</>\n <Text>◆ Complete \"Burned to Cinders\", Act I \"Old Friends and New Acquaintances\", Scene III: \"Assistant\".</>\n <Text>◆ After unlocking the Agenda feature</>\n \n <Title2>◇ Event Details</>\n <Text>◆ During the event, Detectives can view all currently available quests on the event page. After completing a quest, rewards can be claimed on the corresponding page.</>\n <Text>◆ During the first 7 days of the event, certain quests will be available. These quests will end on the 8th day of the event. Once they end, they can no longer be completed, and their rewards can no longer be claimed. Please plan your time accordingly.</>\n <Text>◆ From the 8th day of the event until its conclusion, the remaining quests will become available. These quests will no longer be available once the event ends.</>"
+            },
+            {
+              "languageType": "ja_JP",
+              "shortTitle": "「小旅行ガイド」について",
+              "noticeContent": "<Title1>「小旅行ガイド」：ミッションをクリアして報酬を獲得</>\n <img id=\"announcement_49_JP\"/>\n \n <Title2>◇【開催期間】</>\n <Text>◆ 2026/12/31 4:00:00（サーバー時間） ~ 2027/1/14 3:59:59（サーバー時間）</>\n <Text>◆ 地域によって時刻が異なります。詳しくはゲーム内表示をご確認ください。</>\n \n <Title2>◇【イベント報酬】</>\n <Text>◆ リアクター結晶、『万物の研究』発展、推理の金張りしおり、オンス</>\n \n <Title2>◇【参加条件】</>\n <Text>◆ 「灰へと還るシンデレラ」第一幕「旧知の仲と新たな友人」第三節「アシスタント」をクリア</>\n <Text>◆【アジェンダ】機能解放後</>\n \n <Title2>◇【イベント説明】</>\n <Text>◆ イベント期間中、イベント画面で現在挑戦できるミッションをすべて確認できます。ミッションをクリアすると、該当する画面で報酬を受け取れます。</>\n <Text>◆ イベント開始から7日間は、一部のミッションが開放されます。これらのミッションはイベント開始8日目に終了し、終了後はミッションのクリアも報酬の受け取りもできなくなります。お早めに挑戦し、報酬をお受け取りください。</>\n <Text>◆ イベント開始から8日目以降は、残りのミッションに挑戦できます。これらのミッションはイベント終了と同時に終了します。</>"
+            },
+            {
+              "languageType": "ko_KR",
+              "shortTitle": "「가벼운 여행 가이드」 이벤트 안내",
+              "noticeContent": "<Title1>「가벼운 여행 가이드」: 퀘스트 완료 시 보상 획득</>\n <img id=\"announcement_49_KR\"/>\n \n <Title2>◇ [오픈 기간]</>\n <Text>◆ 2026년 12월 31일 04:00:00 (서버 시간) ~ 2027년 1월 14일 03:59:59 (서버 시간)</>\n <Text>◆ 지역별 정확한 시간은 게임 내 표시를 기준으로 합니다.</>\n \n <Title2>◇ [이벤트 보상]</>\n <Text>◆ 리액터 결정, <만물 연구> 확장편, 재연의 도금 책갈피, 온스</>\n \n <Title2>◇ [참가 조건]</>\n <Text>◆ 「잿더미 신데렐라」·제1막 「옛 친구와 새 인연」·제3절 「조수」 완료</>\n <Text>◆ [어젠다] 기능 해제</>\n \n <Title2>◇ [이벤트 안내]</>\n <Text>◆ 이벤트 기간 중 페이지에서 현재 완료 가능한 모든 퀘스트를 확인할 수 있습니다. 퀘스트를 완료하면 해당 페이지에서 보상을 수령할 수 있습니다.</>\n <Text>◆ 이벤트 시작 후 첫 7일간 일부 퀘스트가 개방되며, 해당 퀘스트는 이벤트 시작 8일 차에 종료됩니다. 종료된 퀘스트는 완료하거나 보상을 수령할 수 없으니, 일정을 고려해 도전해 주시기 바랍니다.</>\n <Text>◆ 이벤트 시작 8일 차부터 이벤트 종료 시까지 나머지 퀘스트가 개방됩니다. 해당 퀘스트는 이벤트 종료와 함께 종료됩니다.</>"
+            },
+            {
+              "languageType": "zh_TW",
+              "shortTitle": "「短途旅行指南」活動說明",
+              "noticeContent": "<Title1>「短途旅行指南」：完成任務即可獲得獎勵</>\n <img id=\"announcement_49_TW_CN\"/>\n \n <Title2>◇【開放時間】</>\n <Text>◆ 2026年12月31日 4:00:00（伺服器時間）至2027年1月14日 3:59:59（伺服器時間）</>\n <Text>◆ 不同地區的具體時間請以遊戲內顯示為準。</>\n \n <Title2>◇【活動獎勵】</>\n <Text>◆ 反應釜晶體、《萬物研究》拓展篇、演繹的鍍金書籤、盎司</>\n \n <Title2>◇【參與條件】</>\n <Text>◆ 完成〈焚盡灰姑娘〉・第一幕〈舊識與新交〉・第三節〈助手〉</>\n <Text>◆ 解鎖【待辦事項】功能</>\n \n <Title2>◇【活動說明】</>\n <Text>◆ 活動期間，偵探可在活動頁面查看目前可完成的所有任務。完成任務後，即可在對應頁面領取獎勵。</>\n <Text>◆ 活動前七天將開放部分任務，這些任務將於活動第八天關閉。任務關閉後，將無法再完成任務或領取獎勵，請偵探妥善安排挑戰時間。</>\n <Text>◆ 其餘任務將於活動第八天開放，並於活動結束後關閉。</>"
+            },
+            {
+              "languageType": "id_ID",
+              "shortTitle": "Detail Event \"Panduan Perjalanan Singkat\"",
+              "noticeContent": "<Title1>Panduan Perjalanan Singkat: Selesaikan misi dan dapatkan hadiah</>\n <img id=\"announcement_49_IN\"/>\n \n <Title2>◇ Waktu Event</>\n <Text>◆ 31/12/2026 04:00:00 (waktu server) - 14/01/2027 03:59:59 (waktu server)</>\n <Text>◆ Waktu untuk setiap wilayah mengikuti waktu yang ditampilkan dalam game.</>\n \n <Title2>◇ Hadiah Event</>\n <Text>◆ Reactor Crystal, The Science of All Things: Volume III, Gold Bookmark of Simulation, Ounce</>\n \n <Title2>◇ Syarat Partisipasi</>\n <Text>◆ Menyelesaikan Hingga Menjadi Abu: Babak I \"Teman Lama dan Kenalan Baru\", Adegan III \"Asisten\"</>\n <Text>◆ Sudah membuka fitur \"Agenda\"</>\n \n <Title2>◇ Penjelasan Event</>\n <Text>◆ Selama event berlangsung, Detektif dapat melihat seluruh misi yang tersedia di halaman event. Setelah menyelesaikan misi, Detektif dapat mengklaim hadiah di halaman terkait.</>\n <Text>◆ Sejumlah misi akan dibuka selama 7 hari pertama event dan ditutup pada hari ke-8. Misi yang telah ditutup tidak dapat diselesaikan, dan hadiahnya tidak dapat diklaim. Pastikan Detektif mengatur waktu dengan baik untuk menyelesaikan misi tersebut.</>\n <Text>◆ Misi lainnya akan tersedia mulai hari ke-8 event dan akan ditutup setelah event berakhir.</>"
+            },
+            {
+              "languageType": "th_TH",
+              "shortTitle": "รายละเอียดกิจกรรม \"คู่มือท่องเที่ยวระยะสั้น\"",
+              "noticeContent": "<Title1>\"คู่มือท่องเที่ยวระยะสั้น\": สำเร็จภารกิจเพื่อรับรางวัล</>\n <img id=\"announcement_49_TH\"/>\n \n <Title2>◇ [เวลาเปิดกิจกรรม]</>\n <Text>◆ 31 ธ.ค. 2026 เวลา 04:00:00 น. (ตามเวลาเซิร์ฟเวอร์) ~ 14 ม.ค. 2027 เวลา 3:59:59 น. (ตามเวลาเซิร์ฟเวอร์)</>\n <Text>◆ โปรดอ้างอิงเวลาที่แสดงภายในเกมสำหรับเวลาที่แน่นอนของแต่ละภูมิภาค</>\n \n <Title2>◇ [รางวัลกิจกรรม]</>\n <Text>◆ คริสตัลเครื่องปฏิกรณ์, บทเสริม \"สำรวจสรรพสิ่ง\", ที่คั่นชุบทองย้อนเหตุการณ์ และออนซ์</>\n \n <Title2>◇ เงื่อนไขการเข้าร่วม</>\n <Text>◆ สำเร็จ \"ซินเดอเรลลาเพลิงผลาญ\" ฉากที่ 1 \"รอยสัมพันธ์เก่า มิตรภาพใหม่\" ตอนที่ 3 \"ผู้ช่วย\"</>\n <Text>◆ หลังจากปลดล็อกฟังก์ชัน [สิ่งที่ต้องทำ] แล้ว</>\n \n <Title2>◇ [คำอธิบายกิจกรรม]</>\n <Text>◆ ในช่วงกิจกรรม นักสืบสามารถดูภารกิจทั้งหมดที่สามารถทำได้ในขณะนั้นบนหน้ากิจกรรม เมื่อทำภารกิจสำเร็จแล้ว จะสามารถรับรางวัลได้ที่หน้าที่เกี่ยวข้อง</>\n <Text>◆ ในช่วง 7 วันแรกของกิจกรรม จะเปิดให้ทำภารกิจบางส่วน โดยภารกิจเหล่านี้จะปิดในวันที่ 8 ของกิจกรรม เมื่อภารกิจปิดแล้ว จะไม่สามารถทำภารกิจและรับรางวัลได้อีก โปรดวางแผนเวลาในการทำภารกิจให้เหมาะสมด้วยนะ</>\n <Text>◆ ตั้งแต่วันที่ 8 ของกิจกรรมจนถึงสิ้นสุดกิจกรรม จะเปิดให้ทำภารกิจที่เหลือ โดยภารกิจเหล่านี้จะปิดเมื่อกิจกรรมสิ้นสุดลง</>"
+            },
+            {
+              "languageType": "de_DE",
+              "shortTitle": "Event-Details zu „Handbuch für Kurzausflüge“",
+              "noticeContent": "<Title1>„Handbuch für Kurzausflüge“: Quests abschließen und Belohnungen erhalten</>\n <img id=\"announcement_49_DE\"/>\n \n <Title2>◇ [Event-Zeitraum]</>\n <Text>◆ 31.12.2026, 04:00:00 Uhr (Serverzeit) bis 14.01.2027, 03:59:59 Uhr (Serverzeit)</>\n <Text>◆ Für die genauen Zeiten in den jeweiligen Regionen ist die Anzeige im Spiel maßgeblich.</>\n \n <Title2>◇ [Event-Belohnungen]</>\n <Text>◆ Reaktorkristall, Die Wissenschaft aller Dinge: Band III, Goldenes Lesezeichen der Simulation, Unze</>\n \n <Title2>◇ [Teilnahmebedingungen]</>\n <Text>◆ Abschluss von „Zu Asche verbrannt“, Akt I „Alte Freundschaften und neue Bekanntschaften“, Szene III „Assistenz“</>\n <Text>◆ Freischaltung der Funktion [Agenda]</>\n \n <Title2>◇ [Event-Details]</>\n <Text>◆ Während des Events können Sie auf der Event-Seite alle derzeit verfügbaren Quests einsehen. Nach Abschluss der Quests können Sie die Belohnungen auf der jeweiligen Seite abholen.</>\n <Text>◆ In den ersten 7 Tagen des Events wird ein Teil der Quests freigeschaltet. Ab dem 8. Tag des Events sind diese Quests nicht mehr verfügbar. Sie können dann weder die Quests abschließen noch die zugehörigen Belohnungen abholen. Bitte planen Sie Ihre Zeit entsprechend ein.</>\n <Text>◆ Ab dem 8. Tag des Events werden die restlichen Quests freigeschaltet. Diese bleiben bis zum Ende des Events verfügbar.</>"
+            },
+            {
+              "languageType": "fr_FR",
+              "shortTitle": "Détails de « Guide des petites escapades »",
+              "noticeContent": "<Title1>« Guide des petites escapades » : Terminez des quêtes pour obtenir des récompenses</>\n <img id=\"announcement_49_FR\"/>\n \n <Title2>◇ [Période]</>\n <Text>◆ Du 31/12/2026 à 04:00:00 (heure du serveur) au 14/01/2027 à 03:59:59 (heure du serveur)</>\n <Text>◆ Le temps affiché en jeu fait foi.</>\n \n <Title2>◇ [Récompenses]</>\n <Text>◆ Cristal de réacteur, Science universelle, volume III, Marque-page en or de simulation et onces</>\n \n <Title2>◇ [Conditions de participation]</>\n <Text>◆ Une fois : « Le grand incendie » - Acte I « Vieux amis et nouvelles connaissances » - Scène 3 : « L'assistante » terminé</>\n <Text>◆ Une fois la fonction Agenda débloquée</>\n \n <Title2>◇ [Détails sur l'événement]</>\n <Text>◆ Pendant l'événement, les détectives peuvent vérifier les missions restant à accomplir, puis récupérer les récompenses correspondantes lorsqu'elles sont terminées.</>\n <Text>◆ Une partie des missions ne sera disponible que dans les 7 jours suivant le lancement de l'événement, et seront indisponibles dès le 8e jour. Vous ne pourrez plus les terminer ni les récupérer.</>\n <Text>◆ Les missions restantes seront disponibles à partir du 8e jour de l'événement et jusqu'à la fin.</>"
+            },
+            {
+              "languageType": "es_LA",
+              "shortTitle": "Detalles del evento “Guía de viajes cortos”",
+              "noticeContent": "<Title1>\"Guía de viajes cortos\": Completa misiones para obtener recompensas</>\n <img id=\"announcement_49_ES\"/>\n \n <Title2>◇ Duración del evento</>\n <Text>◆ 31/12/2026, 04:00:00 (hora del servidor) – 14/01/2027, 03:59:59 (hora del servidor)</>\n <Text>◆ Consulta en el juego el horario exacto de tu región.</>\n \n <Title2>◇ Recompensas del evento</>\n <Text>◆ Cristales de reactor, La ciencia de todas las cosas: volumen III, Marcapáginas dorado de simulación y Onzas</>\n \n <Title2>◇ Requisitos de participación</>\n <Text>◆ Completa Fuego y ceniza Acto I, escena III: \"Asistente\"</>\n <Text>◆ Tras desbloquear la función Agenda</>\n \n <Title2>◇ Detalles del evento</>\n <Text>◆ Durante el evento, puedes consultar todas las misiones disponibles en la página del evento. Una vez completada una misión, podrás reclamar las recompensas en la página correspondiente.</>\n <Text>◆ Durante los primeros 7 días del evento, estarán disponibles determinadas misiones. Estas finalizarán el octavo día del evento. Una vez finalizadas, ya no podrás completarlas ni reclamar sus recompensas. Planifica bien tu tiempo.</>\n <Text>◆ A partir del octavo día del evento y hasta su finalización, estarán disponibles las misiones restantes. Estas dejarán de estar disponibles cuando finalice el evento.</>"
+            },
+            {
+              "languageType": "pt_BR",
+              "shortTitle": "Detalhes do Evento \"Guia de Breves Passeios\"",
+              "noticeContent": "<Title1>\"Guia de Breves Passeios\": Conclua missões para receber recompensas</>\n <img id=\"announcement_49_PT\"/>\n \n <Title2>◇ Duração do Evento</>\n <Text>◆ 31/12/2026 04:00:00 (Horário do Servidor) – 14/01/2027 03:59:59 (Horário do Servidor)</>\n <Text>◆ Os horários exatos de cada região são os exibidos no jogo</>\n \n <Title2>◇ Recompensas do Evento</>\n <Text>◆ Cristais de Reator, A Ciência de Todas as Coisas: Volume III, Marcador Dourado da Dedução e Onças</>\n \n <Title2>◇ Elegibilidade</>\n <Text>◆ Ter concluído Cinderela em Cinzas, Ato I, Cena III: \"Assistente\"</>\n <Text>◆ Ter desbloqueado a função Agenda</>\n \n <Title2>◇ Detalhes do Evento</>\n <Text>◆ Durante o evento, os Detetives podem ver todas as missões disponíveis atualmente na página do evento. Após concluir uma missão, as recompensas podem ser resgatadas na página correspondente.</>\n <Text>◆ Durante os primeiros 7 dias do evento, certas missões estarão disponíveis. Essas missões serão encerradas no 8º dia do evento. Após o encerramento, elas não poderão mais ser concluídas e suas recompensas não poderão mais ser resgatadas. Planeje seu tempo para não perder o prazo.</>\n <Text>◆ Do 8º dia do evento até a sua conclusão, as missões restantes ficarão disponíveis. Essas missões não estarão mais disponíveis após o término do evento.</>"
+            },
+            {
+              "languageType": "ru_RU",
+              "shortTitle": "Описание события «Путеводитель по вылазкам»",
+              "noticeContent": "<Title1>«Путеводитель по вылазкам» — выполняйте задания и получайте награды</>\n <img id=\"announcement_49_RU\"/>\n \n <Title2>◇ Сроки события</>\n <Text>◆ 31 декабря 2026 года 04:00:00 (время сервера) — 14 января 2027 года 03:59:59 (время сервера)</>\n <Text>◆ Точное время для вашего региона указано в игре.</>\n \n <Title2>◇ Награды события</>\n <Text>◆ Кристаллы реактора, «Наука обо всем», том III, золотые закладки симуляции и унции</>\n \n <Title2>◇ Условия участия</>\n <Text>◆ Завершите сцену III «Помощница» акта I «Старые друзья и новые знакомства» главы «Осталась лишь зола».</>\n <Text>◆ Разблокируйте раздел «Повестка дня».</>\n \n <Title2>◇ Правила события</>\n <Text>◆ На странице события вы увидите все доступные на данный момент задания. Награду за каждое выполненное задание можно забрать на соответствующей странице.</>\n <Text>◆ Часть заданий будет доступна только в первые 7 дней события. С 8-го дня вы уже не сможете выполнить эти задания или забрать награды за них. Заранее рассчитайте время.</>\n <Text>◆ На 8-й день откроются остальные задания. Они будут доступны до конца события.</>"
+            }
+          ],
+          "noticeType": 2,
+          "noticeTimerType": 2,
+          "pushTime": 1798660800000,
+          "endTimeType": 2,
+          "endTime": 1799870399000,
+          "loginForcePopup": 0,
+          "noticeStatus": 0,
+          "isDelete": 0,
+          "createTime": 1798007016427,
+          "updateTime": 1798628355220,
+          "priority": 7,
+          "redDotPush": false,
+          "showPositions": [2]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-29T12:01:00.184+00:00"
+  "updatedAt": "2026-12-30T20:01:02.456+00:00"
 }
