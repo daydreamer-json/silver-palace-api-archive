@@ -1210,9 +1210,86 @@
           "updateTime": 1798700456103,
           "priority": 8,
           "redDotPush": false
+        },
+        {
+          "noticeId": 591,
+          "contentList": [
+            {
+              "languageType": "zh_CN",
+              "shortTitle": "游戏异常修复说明",
+              "noticeContent": "<Title1>游戏异常修复说明</>\n<img id=\"announcement_44_CN\"/>\n<Text>亲爱的侦探：</>\n<Text>2026/12/31 15:00（UTC+8）更新后，部分侦探在主线任务「重案追踪」-「焚尽灰姑娘」第五幕第一节「脱轨」、「希尔伯特旅馆」部分房间内、部分悬赏令战斗等场景遇到了敌人未正常出现的问题。现在该问题已修复。</>\n\n<Text>遇到问题的侦探可重启游戏以解决问题。</>\n<Text>对于此次给侦探带来的不便，我们深表歉意。感谢侦探的耐心等待和谅解。</>\n<Text>感谢侦探一直以来的关注和支持。</>\n<Text>《白银之城》项目组</>"
+            },
+            {
+              "languageType": "en_US",
+              "shortTitle": "Issue Resolution Details",
+              "noticeContent": "<Title1>Issue Resolution Details</>\n<img id=\"announcement_44_EN\"/>\n<Text>Dear Detective,</>\n<Text>Following the update on 2026/12/31 15:00 (UTC+8), some Detectives encountered an issue where enemies failed to appear correctly in certain scenarios, including \"Burned to Cinders\" Act V, Scene I: \"Off the Rails\" of the main quest \"Major Cases\", certain rooms in \"Hilbert's Hotel\", and some Bounty Writ battles. This issue has now been fixed.</>\n\n<Text>Detectives affected by this issue can restart the game to resolve the problem.</>\n<Text>We sincerely apologize for any inconvenience caused. Thank you for your patience and understanding, Detective.</>\n<Text>Thank you for your continued support.</>\n<Text>Silver Palace Operations Team</>"
+            },
+            {
+              "languageType": "ja_JP",
+              "shortTitle": "一部不具合の修正に関するお知らせ",
+              "noticeContent": "<Title1>一部不具合の修正に関するお知らせ</>\n<img id=\"announcement_44_JP\"/>\n<Text>ご利用いただきありがとうございます。</>\n<Text>2026/12/31 16:00（JST）の更新以降、一部のプレイヤーにおいて、メインストーリー「重大事件」-「灰へと還るシンデレラ」第五幕 第一節「脱線」や、「ヒルベルトホテル」の一部の部屋、一部の賞金任務の戦闘などで、敵が出現しない不具合が発生していました。本不具合は現在、修正が完了しております。</>\n\n<Text>この不具合が発生した場合は、ゲームを再起動してください。</>\n<Text>この度はご不便をおかけし、誠に申し訳ございません。ご理解とご協力に、心より感謝申し上げます。</>\n<Text>日頃より『白銀の城』をご応援いただき、誠にありがとうございます。</>\n<Text>『白銀の城』運営チーム</>"
+            },
+            {
+              "languageType": "ko_KR",
+              "shortTitle": "게임 내 일부 오류 수정 안내",
+              "noticeContent": "<Title1>게임 내 일부 오류 수정 안내</>\n<img id=\"announcement_44_KR\"/>\n<Text>To. 탐정님,</>\n<Text>2026년 12월 31일 16:00(KST) 업데이트 후 일부 탐정님들에게 메인 퀘스트 「중대 사건」-「잿더미 신데렐라」 제5막 제1절 「탈선」, 「힐베르트 호텔」 내 일부 객실 및 일부 수배서 전투 등에서 적이 정상적으로 등장하지 않는 문제가 발생했습니다. 현재 해당 문제는 수정되었습니다.</>\n\n<Text>해당 문제를 겪으신 탐정님께서는 게임을 재시작해 주세요.</>\n<Text>이로 인해 불편을 끼쳐 드린 점 진심으로 사과드리며, 탐정님의 양해에 다시 한번 감사드립니다.</>\n<Text>탐정님께서 보내주신 관심과 성원에 감사드립니다.</>\n<Text>〈실버 팰리스〉 운영팀</>"
+            },
+            {
+              "languageType": "zh_TW",
+              "shortTitle": "遊戲部分異常修復說明",
+              "noticeContent": "<Title1>遊戲部分異常修復說明</>\n<img id=\"announcement_44_TW_CN\"/>\n<Text>親愛的偵探：</>\n<Text>2026/12/31 15:00（UTC+8）更新後，部分偵探在主線任務「重案追蹤」-〈焚盡灰姑娘〉第五幕第一節〈脫軌〉、「希爾伯特旅館」的部分房間內、部分懸賞令戰鬥等場景中，遇到敵人未正常出現的問題。目前該問題已修正。</>\n\n<Text>遇到問題的偵探可重新啟動遊戲以解決問題。</>\n<Text>對於此次向偵探帶來的不便，我們深表歉意。感謝偵探的耐心等待和諒解。</>\n<Text>感謝偵探一直以來的關注和支持。</>\n<Text>《白銀之城》營運團隊</>"
+            },
+            {
+              "languageType": "id_ID",
+              "shortTitle": "Informasi Perbaikan Sejumlah Masalah dalam Game",
+              "noticeContent": "<Title1>Informasi Perbaikan Sejumlah Masalah dalam Game</>\n<img id=\"announcement_44_IN\"/>\n<Text>Dear Detektif:</>\n<Text>Following the update on 2026/12/31 15:00 (UTC+8), some Detectives encountered an issue where enemies failed to appear correctly in certain scenarios, including \"Burned to Cinders\" Act V, Scene I: \"Off the Rails\" of the main quest \"Major Cases\", certain rooms in \"Hilbert's Hotel\", and some Bounty Writ battles. This issue has now been fixed.</>\n\n<Text>Detectives affected by this issue can restart the game to resolve the problem.</>\n<Text>Kami mohon maaf atas ketidaknyamanan yang dialami Detektif akibat masalah ini. Terima kasih atas kesabaran dan pengertian Detektif.</>\n<Text>Terima kasih atas perhatian dan dukungan Detektif selama ini.</>\nTim Operasional Silver Palace"
+            },
+            {
+              "languageType": "th_TH",
+              "shortTitle": "แจ้งการแก้ไขปัญหาผิดปกติบางส่วนในเกม",
+              "noticeContent": "<Title1>แจ้งการแก้ไขปัญหาผิดปกติบางส่วนในเกม</>\n<img id=\"announcement_44_TH\"/>\n<Text>เรียน คุณนักสืบที่รัก:</>\n<Text>Following the update on 2026/12/31 15:00 (UTC+8), some Detectives encountered an issue where enemies failed to appear correctly in certain scenarios, including \"Burned to Cinders\" Act V, Scene I: \"Off the Rails\" of the main quest \"Major Cases\", certain rooms in \"Hilbert's Hotel\", and some Bounty Writ battles. This issue has now been fixed.</>\n\n<Text>Detectives affected by this issue can restart the game to resolve the problem.</>\n<Text>เราขออภัยอย่างยิ่งในความไม่สะดวกครั้งนี้ และขอขอบคุณคุณนักสืบที่อดทนรอและเข้าใจ</>\n<Text>ขอขอบคุณคุณนักสืบที่ติดตามและสนับสนุนเรามาโดยตลอด</>\n<Text>ทีมงาน Silver Palace</>"
+            },
+            {
+              "languageType": "de_DE",
+              "shortTitle": "Hinweise zur Behebung aktueller Probleme im Spiel",
+              "noticeContent": "<Title1>Hinweise zur Behebung aktueller Probleme im Spiel</>\n<img id=\"announcement_44_DE\"/>\n<Text>Liebe/r Detektiv/in,</>\n<Text>Following the update on 2026/12/31 15:00 (UTC+8), some Detectives encountered an issue where enemies failed to appear correctly in certain scenarios, including \"Burned to Cinders\" Act V, Scene I: \"Off the Rails\" of the main quest \"Major Cases\", certain rooms in \"Hilbert's Hotel\", and some Bounty Writ battles. This issue has now been fixed.</>\n\n<Text>Detectives affected by this issue can restart the game to resolve the problem.</>\n<Text>Wir entschuldigen uns aufrichtig für die entstandenen Unannehmlichkeiten und danken Ihnen für Ihre Geduld und Ihr Verständnis.</>\n<Text>Vielen Dank für Ihre anhaltende Aufmerksamkeit und Unterstützung.</>\n<Text>Ihr Silver-Palace-Team</>"
+            },
+            {
+              "languageType": "fr_FR",
+              "shortTitle": "Correction de certains problèmes en jeu",
+              "noticeContent": "<Title1>Correction de certains problèmes en jeu</>\n<img id=\"announcement_44_FR\"/>\n<Text>Détective,</>\n<Text>Following the update on 2026/12/31 15:00 (UTC+8), some Detectives encountered an issue where enemies failed to appear correctly in certain scenarios, including \"Burned to Cinders\" Act V, Scene I: \"Off the Rails\" of the main quest \"Major Cases\", certain rooms in \"Hilbert's Hotel\", and some Bounty Writ battles. This issue has now been fixed.</>\n\n<Text>Detectives affected by this issue can restart the game to resolve the problem.</>\n<Text>Nous vous présentons nos excuses pour la gêne occasionnée. Merci de votre patience et de votre compréhension.</>\n<Text>Merci de votre soutien et de l'intérêt que vous portez au jeu.</>\n<Text>L'équipe de Silver Palace</>"
+            },
+            {
+              "languageType": "es_LA",
+              "shortTitle": "Detalles de la resolución de problemas",
+              "noticeContent": "<Title1>Detalles de la resolución de problemas</>\n<img id=\"announcement_44_ES\"/>\n<Text><Gender M=Estimado F=Estimada> detective:</>\n<Text>Following the update on 2026/12/31 15:00 (UTC+8), some Detectives encountered an issue where enemies failed to appear correctly in certain scenarios, including \"Burned to Cinders\" Act V, Scene I: \"Off the Rails\" of the main quest \"Major Cases\", certain rooms in \"Hilbert's Hotel\", and some Bounty Writ battles. This issue has now been fixed.</>\n\n<Text>Detectives affected by this issue can restart the game to resolve the problem.</>\n<Text>Lamentamos sinceramente las molestias ocasionadas. Gracias por tu paciencia y comprensión, detective.</>\n<Text>Gracias por tu constante apoyo.</>\n<Text>Equipo de operaciones de Silver Palace</>"
+            },
+            {
+              "languageType": "pt_BR",
+              "shortTitle": "Detalhes da resolução dos problemas",
+              "noticeContent": "<Title1>Detalhes da resolução dos problemas</>\n<img id=\"announcement_44_PT\"/>\n<Text><Gender M={Prezado} F={Prezada}> Detetive,</>\n<Text>Following the update on 2026/12/31 15:00 (UTC+8), some Detectives encountered an issue where enemies failed to appear correctly in certain scenarios, including \"Burned to Cinders\" Act V, Scene I: \"Off the Rails\" of the main quest \"Major Cases\", certain rooms in \"Hilbert's Hotel\", and some Bounty Writ battles. This issue has now been fixed.</>\n\n<Text>Detectives affected by this issue can restart the game to resolve the problem.</>\n<Text>Pedimos sinceras desculpas pelo transtorno. Agradecemos sua paciência e compreensão, Detetive.</>\n<Text>Agradecemos seu apoio contínuo.</>\n<Text>Equipe de Operações de Silver Palace</>"
+            },
+            {
+              "languageType": "ru_RU",
+              "shortTitle": "Сведения об устранении неполадок",
+              "noticeContent": "<Title1>Сведения об устранении неполадок</>\n<img id=\"announcement_44_RU\"/>\n<Text>Уважаемый Детектив!</>\n<Text>Following the update on 2026/12/31 15:00 (UTC+8), some Detectives encountered an issue where enemies failed to appear correctly in certain scenarios, including \"Burned to Cinders\" Act V, Scene I: \"Off the Rails\" of the main quest \"Major Cases\", certain rooms in \"Hilbert's Hotel\", and some Bounty Writ battles. This issue has now been fixed.</>\n\n<Text>Detectives affected by this issue can restart the game to resolve the problem.</>\n<Text>Приносим искренние извинения за доставленные неудобства. Спасибо за терпение и понимание, Детектив!</>\n<Text>Благодарим за постоянную поддержку.</>\n<Text>Команда Silver Palace</>"
+            }
+          ],
+          "noticeType": 1,
+          "noticeTimerType": 1,
+          "pushTime": 1798709298301,
+          "endTimeType": 1,
+          "endTime": 0,
+          "loginForcePopup": 0,
+          "noticeStatus": 0,
+          "isDelete": 0,
+          "createTime": 1798706991312,
+          "updateTime": 1798709300106,
+          "priority": 11,
+          "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2026-12-31T09:01:17.429+00:00"
+  "updatedAt": "2026-12-31T09:30:52.428+00:00"
 }
