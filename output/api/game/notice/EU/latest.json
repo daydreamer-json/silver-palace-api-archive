@@ -1210,9 +1210,31 @@
           "updateTime": 1798700457265,
           "priority": 8,
           "redDotPush": false
+        },
+        {
+          "noticeId": 590,
+          "contentList": [
+            {
+              "languageType": "zh_CN",
+              "shortTitle": "游戏异常问题说明",
+              "noticeContent": "<Title1>游戏异常问题说明</>\n<img id=\"announcement_44_CN\"/>\n<Text>亲爱的侦探：</>\n<Text>2026/12/31 15:00（UTC+8）更新后，部分侦探在主线任务「重案追踪」-「焚尽灰姑娘」第五幕第一节「脱轨」、「希尔伯特旅馆」部分房间内、部分悬赏令战斗等场景遇到了敌人未正常出现的问题。技术人员正在紧急排查与修复中。</>\n\n<Text>项目组将在问题修复完成后，第一时间通过游戏内公告进行通知，请侦探留意。</>\n<Text>《白银之城》项目组</>"
+            }
+          ],
+          "noticeType": 1,
+          "noticeTimerType": 1,
+          "pushTime": 1798706422298,
+          "endTimeType": 2,
+          "endTime": 1798732800000,
+          "loginForcePopup": 0,
+          "noticeStatus": 0,
+          "isDelete": 0,
+          "createTime": 1798706315929,
+          "updateTime": 1798706423436,
+          "priority": 11,
+          "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2026-12-31T07:05:39.977+00:00"
+  "updatedAt": "2026-12-31T08:40:41.769+00:00"
 }
