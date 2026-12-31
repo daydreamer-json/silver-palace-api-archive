@@ -1081,19 +1081,19 @@
           ],
           "noticeType": 1,
           "noticeTimerType": 1,
-          "pushTime": 1798706422298,
+          "pushTime": 1798706490937,
           "endTimeType": 2,
           "endTime": 1798732800000,
           "loginForcePopup": 0,
           "noticeStatus": 0,
           "isDelete": 0,
           "createTime": 1798706315929,
-          "updateTime": 1798706423634,
+          "updateTime": 1798706490957,
           "priority": 11,
           "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2026-12-31T08:40:45.949+00:00"
+  "updatedAt": "2026-12-31T08:45:43.820+00:00"
 }
