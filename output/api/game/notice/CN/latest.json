@@ -1121,12 +1121,12 @@
             {
               "languageType": "es_LA",
               "shortTitle": "Detalles de la resolución de problemas",
-              "noticeContent": "<Title1>Detalles de la resolución de problemas</>\n<img id=\"announcement_44_ES\"/>\n<Text><Gender M=Estimado F=Estimada> detective:</>\n<Text>Tras la actualización del 31/12/2026 a las 15:00 (UTC+8), algunos detectives tuvieron un problema que impedía que los enemigos aparecieran correctamente en determinadas situaciones, como en \"Fuego y ceniza\", Acto V, escena I: \"Descarrilamiento\", de la misión principal \"Casos importantes\", en algunas habitaciones del \"Hotel Hilbert\" y en ciertos combates de encargos de recompensa. Este problema ya se corrigió.</>\n\n<Text>Los detectives afectados pueden reiniciar el juego para solucionar el problema.</>\n<Text>Lamentamos sinceramente las molestias ocasionadas. Gracias por tu paciencia y comprensión, detective.</>\n<Text>Gracias por tu constante apoyo.</>\n<Text>Equipo de operaciones de Silver Palace</>"
+              "noticeContent": "<Title1>Detalles de la resolución de problemas</>\n<img id=\"announcement_44_ES\"/>\n<Text>Saludos, detective:</>\n<Text>Tras la actualización del 31/12/2026 a las 15:00 (UTC+8), algunos detectives experimentaron un problema por el que los enemigos no aparecían correctamente en ciertas situaciones, como el Acto V, escena I: \"Descarrilamiento\" de \"Fuego y ceniza\", en la misión principal \"Casos importantes\"; algunas habitaciones del \"Hotel Hilbert\"; y algunos combates de Encargos de recompensa. Este problema ya se corrigió.</>\n\n<Text>Los detectives afectados por este problema pueden reiniciar el juego para solucionarlo.</>\n<Text>Lamentamos sinceramente las molestias ocasionadas. Gracias por tu paciencia y comprensión, detective.</>\n<Text>Gracias por tu constante apoyo.</>\n<Text>Equipo de operaciones de Silver Palace</>"
             },
             {
               "languageType": "pt_BR",
               "shortTitle": "Detalhes da resolução dos problemas",
-              "noticeContent": "<Title1>Detalhes da resolução dos problemas</>\n<img id=\"announcement_44_PT\"/>\n<Text><Gender M={Prezado} F={Prezada}> Detetive,</>\n<Text>Após a atualização de 31/12/2026 às 15:00 (UTC+8), alguns Detetives encontraram um problema em que os inimigos não apareciam corretamente em certos cenários, incluindo \"Cinderela em Cinzas\", Ato V, Cena I: \"Fora dos Trilhos\", da missão principal \"Casos Importantes\", certos quartos do \"Hotel Hilbert\" e algumas batalhas de Mandado de Caçada. Esse problema já foi corrigido.</>\n\n<Text>Os Detetives afetados por esse problema podem reiniciar o jogo para resolver o problema.</>\n<Text>Pedimos sinceras desculpas pelo transtorno. Agradecemos sua paciência e compreensão, Detetive.</>\n<Text>Agradecemos seu apoio contínuo.</>\n<Text>Equipe de Operações de Silver Palace</>"
+              "noticeContent": "<Title1>Detalhes da resolução dos problemas</>\n<img id=\"announcement_44_PT\"/>\n<Text>Olá, Detetive,</>\n<Text>Após a atualização de 31/12/2026 às 15:00 (UTC+8), alguns Detetives encontraram um problema em que os inimigos não apareciam corretamente em certos cenários, incluindo \"Cinderela em Cinzas\", Ato V, Cena I: \"Fora dos Trilhos\", da missão principal \"Casos Importantes\", certos quartos do \"Hotel Hilbert\" e algumas batalhas de Mandado de Caçada. Esse problema já foi corrigido.</>\n\n<Text>Os Detetives afetados por esse problema podem reiniciar o jogo para resolver o problema.</>\n<Text>Pedimos sinceras desculpas pelo transtorno. Agradecemos sua paciência e compreensão, Detetive.</>\n<Text>Agradecemos seu apoio contínuo.</>\n<Text>Equipe de Operações de Silver Palace</>"
             },
             {
               "languageType": "ru_RU",
@@ -1136,19 +1136,19 @@
           ],
           "noticeType": 1,
           "noticeTimerType": 1,
-          "pushTime": 1798795033012,
+          "pushTime": 1798877921555,
           "endTimeType": 2,
           "endTime": 1798905599000,
           "loginForcePopup": 0,
           "noticeStatus": 0,
           "isDelete": 0,
           "createTime": 1798706991312,
-          "updateTime": 1798795033172,
+          "updateTime": 1798877921702,
           "priority": 11,
           "redDotPush": false
         }
       ]
     }
   },
-  "updatedAt": "2027-01-01T09:20:41.202+00:00"
+  "updatedAt": "2027-01-02T08:20:55.531+00:00"
 }
